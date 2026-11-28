@@ -3,29 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0B0C10">
-    <meta name="description" content="Avatar Transmute — SHIKI™。VRChat向けアバターをVRM 0.x / 1.0へ変換するUnity Editor拡張。診断、最適化、マテリアル・表情・揺れ物・コライダー変換、プレビューとエクスポートをひとつのツールで。">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="SHIKI™">
-    <meta property="og:title" content="Avatar Transmute — SHIKI™">
-    <meta property="og:description" content="Your avatar. Beyond platforms. VRChat向けアバターをVRMへ。診断から最適化、エクスポートまでをひとつのツールで。">
-    <meta property="og:url" content="https://shikielectronics.github.io/shiki-avatar-tools-site/tools/avatar-transmute.html">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Avatar Transmute — SHIKI™">
-    <meta name="twitter:description" content="VRChat向けアバターをVRMへ変換するUnity Editor拡張。診断・最適化・変換・プレビュー・エクスポート。">
-    <link rel="canonical" href="https://shikielectronics.github.io/shiki-avatar-tools-site/tools/avatar-transmute.html">
+    <meta name="theme-color" content="#212121">
+    <meta name="description" content="SHIKI Avatar Tools。Unity 向けアバター制作ツールの概要、ニュース、ドキュメント、ライセンス、VCC インストール。">
     <title>Avatar Transmute — SHIKI™</title>
     <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=M+PLUS+1p:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/avatar-transmute.css">
     <script src="../assets/js/translations.js" defer>
     </script>
     <script src="../assets/js/script.js" defer>
-    </script>
-    <script src="../assets/js/avatar-transmute.js" defer>
     </script>
   </head>
   <body data-page="avatar_transmute">
@@ -226,307 +214,69 @@
           </a>
         </div>
       </header>
-      <main id="main" class="at-main">
-        <!-- Section 01 — Product navigation -->
-        <div class="at-nav" id="at-nav">
-          <div class="at-nav-in">
-            <a class="at-nav-brand" href="#main" aria-label="Avatar Transmute">
-              <img src="../assets/svg/avatar-transmute.svg" alt="">
-              <span>Avatar Transmute</span><small>SHIKI™</small>
-            </a>
-            <nav class="at-nav-links" aria-label="Product">
-              <a href="#features"><span data-i18n="at_nav_features">機能</span></a>
-              <a href="#workflow"><span data-i18n="at_nav_flow">ワークフロー</span></a>
-              <a href="#compat"><span data-i18n="at_nav_compat">対応環境</span></a>
-              <a href="#install"><span data-i18n="at_nav_install">導入手順</span></a>
-            </nav>
-            <a class="btn btn-primary" href="https://shikielectronics.github.io/vpm-repository/">
-              <span data-i18n="button_install">VCC から導入</span>
-              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#external"/></svg>
-            </a>
+      <main id="main">
+        <section class="page-section tool-detail">
+          <div class="section-head">
+            <div>
+              <a class="inline-link" href="../index.html">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="../assets/svg/icons.svg#right"/>
+                </svg>
+                <span data-i18n="back_overview" >概要に戻る</span>
+              </a>
+              <div class="section-index">PRODUCT 01 / BETA</div>
+              <h1 id="page-title">Avatar Transmute</h1>
+            </div>
           </div>
-        </div>
-
-        <!-- Section 02 — Hero -->
-        <section class="at-hero">
-          <div class="at-wrap at-hero-grid">
-            <div data-at-reveal>
-              <p class="at-eyebrow"><span data-i18n="at_hero_kicker">Unity Editor Extension — VRChat → VRM</span>&nbsp;<span class="at-beta">BETA</span></p>
-              <h1>Your avatar.<br>Beyond platforms.<span class="at-h1-ja">大切なアバターを、次の世界へ。</span></h1>
-              <p class="at-lead" data-i18n="at_hero_lead">VRChat向けアバターをVRMへ。診断から最適化、エクスポートまでをひとつのツールで。大切なアバターの見た目と構成を可能な限り保ちながら、次のプラットフォームへの移行を支援します。</p>
+          <div class="detail-hero card" data-reveal>
+            <div>
+              <p class="kicker">UNITY EDITOR EXTENSION</p>
+              <p data-i18n="detail_lead" class="detail-lead">診断から軽量化、VRM 出力まで。アバターの変換作業をひとつの流れで進められます。</p>
               <div class="intro-actions">
                 <a class="btn btn-primary" href="https://shikielectronics.github.io/vpm-repository/">
-                  <span data-i18n="button_install">VCC から導入</span>
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#external"/></svg>
+                  <span data-i18n="button_install" >VCC から導入</span>
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="../assets/svg/icons.svg#external"/>
+                  </svg>
                 </a>
                 <a class="btn btn-secondary" href="../docs/avatar-transmute.html">
-                  <span data-i18n="button_docs">使い方を見る</span>
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#right"/></svg>
+                  <span data-i18n="button_docs" >使い方を見る</span>
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <use href="../assets/svg/icons.svg#right"/>
+                  </svg>
                 </a>
               </div>
-              <div class="at-meta">
-                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="at_meta_unity">Unity 2022.3</span></span>
-                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="at_meta_vrm">VRM 0.x / 1.0 出力</span></span>
-                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="at_meta_license">MIT License</span></span>
-              </div>
             </div>
-            <div class="at-hero-visual at-float" data-at-reveal style="--d:120ms">
-              <div class="at-vhead"><span>AVATAR TRANSMUTE</span><span data-i18n="at_visual_title">変換パイプライン（概念図）</span></div>
-              <div class="at-glyph"><img src="../assets/svg/avatar-transmute.svg" alt="Avatar Transmute"></div>
-              <div class="at-pipe">
-                <div class="at-pipe-node">
-                  <strong data-i18n="at_visual_vrc">VRChat アバター</strong>
-                  <ul><li>lilToon</li><li>BlendShape</li><li>揺れ物 / コライダー</li></ul>
-                </div>
-                <div class="at-pipe-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
-                <div class="at-pipe-node">
-                  <strong data-i18n="at_visual_vrm">VRM アバター</strong>
-                  <ul><li>MToon</li><li>VRM Expressions</li><li>SpringBone / Collider</li></ul>
-                </div>
-              </div>
-              <p class="at-vfoot" data-i18n="at_visual_note">実画面ではなく、変換の流れを示す概念図です。</p>
+            <div class="product-glyph" aria-hidden="true">
+              <img src="../assets/svg/avatar-transmute.svg" alt="">
             </div>
           </div>
+          <div class="detail-grid">
+            <article class="card detail-card" data-reveal>
+              <h2 data-i18n="detail_diagnose" >01 / 診断</h2>
+              <p data-i18n="detail_diagnose_body" >変換前にアバターの構成、衣装、表情や揺れ物の状態を確認します。</p>
+            </article>
+            <article class="card detail-card" data-reveal>
+              <h2 data-i18n="detail_optimize" >02 / 軽量化</h2>
+              <p data-i18n="detail_optimize_body" >メッシュ削減や隠れた面の整理を選択し、出力結果をプレビューします。</p>
+            </article>
+            <article class="card detail-card" data-reveal>
+              <h2 data-i18n="detail_convert" >03 / VRM 変換</h2>
+              <p data-i18n="detail_convert_body" >VRM 0.x / 1.0 に出力し、表情、揺れ物、コライダー、マテリアルの変換結果を確認します。</p>
+            </article>
+          </div>
+          <article class="card detail-card detail-note" data-reveal>
+            <h2 data-i18n="detail_before" >使う前に</h2>
+            <p data-i18n="detail_before_body" >Unity 2022.3 のプロジェクトで利用します。β版の変換前にはプロジェクトをバックアップし、出力後に見た目と動作を確認してください。</p>
+            <a class="inline-link" href="../docs/avatar-transmute.html">
+              <span data-i18n="button_docs" >使い方を見る</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <use href="../assets/svg/icons.svg#right"/>
+              </svg>
+            </a>
+          </article>
         </section>
-
-        <!-- Section 03 — Transformation Showcase -->
-        <section class="at-sec" id="showcase">
-          <div class="at-wrap">
-            <div class="at-sec-head" data-at-reveal>
-              <span class="at-index">03 — TRANSFORMATION</span>
-              <h2 data-i18n="at_showcase_h">変換前と、変換後。</h2>
-              <p data-i18n="at_showcase_p">VRChat向けの構成が、VRMの仕様にどう置き換わるか。スライダーで切り替えながら確認できます。これは構成の概念図であり、見た目の完全な一致を保証するものではありません。</p>
-            </div>
-            <div class="at-ba" data-at-reveal>
-              <div class="at-ba-layer at-ba-before">
-                <span class="at-ba-tag" data-i18n="at_ba_before">Before — VRChat 構成</span>
-                <h3>VRChat</h3>
-                <div class="at-ba-cols">
-                  <div class="at-ba-item"><strong data-i18n="at_ba_mat">マテリアル</strong><p data-i18n="at_ba_mat_b">lilToon など VRChat 向けシェーダーの設定</p></div>
-                  <div class="at-ba-item"><strong data-i18n="at_ba_exp">表情</strong><p data-i18n="at_ba_exp_b">BlendShape による表情設定</p></div>
-                  <div class="at-ba-item"><strong data-i18n="at_ba_phy">揺れ物・コライダー</strong><p data-i18n="at_ba_phy_b">揺れ物とコライダーの構成</p></div>
-                </div>
-              </div>
-              <div class="at-ba-layer at-ba-after" aria-hidden="true">
-                <span class="at-ba-tag" data-i18n="at_ba_after">After — VRM 構成</span>
-                <h3>VRM</h3>
-                <div class="at-ba-cols">
-                  <div class="at-ba-item"><strong data-i18n="at_ba_mat">マテリアル</strong><p data-i18n="at_ba_mat_a">MToon へ変換し、色と質感の設定を引き継ぐ</p></div>
-                  <div class="at-ba-item"><strong data-i18n="at_ba_exp">表情</strong><p data-i18n="at_ba_exp_a">VRM の表情プリセットへ対応付け</p></div>
-                  <div class="at-ba-item"><strong data-i18n="at_ba_phy">揺れ物・コライダー</strong><p data-i18n="at_ba_phy_a">VRM の揺れ物・コライダーとして再構成</p></div>
-                </div>
-              </div>
-              <div class="at-ba-handle" aria-hidden="true"></div>
-              <input class="at-ba-range" id="at-ba-range" type="range" min="12" max="88" value="50" step="1" aria-label="Before / After comparison slider">
-            </div>
-            <p class="at-ba-note" data-i18n="at_ba_note">※ 構成の概念図です。実際の変換結果はアバターの構成ごとに異なります。出力後に各プラットフォームで確認してください。</p>
-          </div>
-        </section>
-
-        <!-- Section 04 — Core Features -->
-        <section class="at-sec" id="features">
-          <div class="at-wrap">
-            <div class="at-sec-head" data-at-reveal>
-              <span class="at-index">04 — CORE FEATURES</span>
-              <h2 data-i18n="at_feat_h">変換に必要なものを、ひとつの窓に。</h2>
-              <p data-i18n="at_feat_p">診断、最適化、変換、プレビュー。実装済みの機能だけを、ドキュメントに基づいて紹介します。</p>
-            </div>
-            <div class="at-bento">
-              <article class="at-cell at-span4 at-cell-hero" data-at-reveal>
-                <span class="at-cell-num">01</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6M11 8v6"/></svg>
-                <h3 data-i18n="at_f_diag">アバター診断</h3>
-                <p data-i18n="at_f_diag_p">変換前にアバターの構成、衣装、表情、揺れ物の状態を確認。問題のある箇所を出力前に把握できます。</p>
-                <div class="at-tags"><span>Avatar</span><span>Outfit</span><span>Expressions</span><span>Dynamics</span></div>
-              </article>
-              <article class="at-cell at-span2" data-at-reveal style="--d:60ms">
-                <span class="at-cell-num">02</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>
-                <h3 data-i18n="at_f_mesh">メッシュ最適化</h3>
-                <p data-i18n="at_f_mesh_p">メッシュ削減やポリゴン数の調整で、移行先に合わせた軽量化を支援します。</p>
-              </article>
-              <article class="at-cell at-span2" data-at-reveal>
-                <span class="at-cell-num">03</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.6 11.6 0 0 1-2.9 3.7M6.6 6.6A11.5 11.5 0 0 0 2 12c1 2.5 5 7 10 7 1.5 0 2.9-.4 4.1-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
-                <h3 data-i18n="at_f_hidden">隠面削除</h3>
-                <p data-i18n="at_f_hidden_p">衣装の下など、見えない面や不要なメッシュを整理します。</p>
-              </article>
-              <article class="at-cell at-span2" data-at-reveal style="--d:60ms">
-                <span class="at-cell-num">04</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18 4.5 4.5 0 0 1 0-9 4.5 4.5 0 0 0 0-9Z"/></svg>
-                <h3 data-i18n="at_f_mat">マテリアル変換</h3>
-                <p data-i18n="at_f_mat_p">lilToon から MToon への変換に対応。</p>
-              </article>
-              <article class="at-cell at-span2" data-at-reveal style="--d:120ms">
-                <span class="at-cell-num">05</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8M9 9.5h.01M15 9.5h.01"/></svg>
-                <h3 data-i18n="at_f_exp">表情変換</h3>
-                <p data-i18n="at_f_exp_p">表情の BlendShape を VRM の表情として引き継ぎます。</p>
-              </article>
-              <article class="at-cell at-span2" data-at-reveal>
-                <span class="at-cell-num">06</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h9a3 3 0 1 0-3-3M2 12h13a3 3 0 1 1-3 3M4 16h6"/></svg>
-                <h3 data-i18n="at_f_spring">揺れ物変換</h3>
-                <p data-i18n="at_f_spring_p">揺れ物の設定を VRM 側の構成へ変換します。</p>
-              </article>
-              <article class="at-cell at-span2" data-at-reveal style="--d:60ms">
-                <span class="at-cell-num">07</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="8.5" stroke-dasharray="3.5 3.5"/></svg>
-                <h3 data-i18n="at_f_col">コライダー変換</h3>
-                <p data-i18n="at_f_col_p">コライダーを VRM の仕様に合わせて変換します。</p>
-              </article>
-              <article class="at-cell at-span3" data-at-reveal style="--d:120ms">
-                <span class="at-cell-num">08</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>
-                <h3 data-i18n="at_f_out">VRM 0.x / 1.0 出力</h3>
-                <p data-i18n="at_f_out_p">用途に合わせて出力形式を選択できます。</p>
-              </article>
-              <article class="at-cell at-span3" data-at-reveal>
-                <span class="at-cell-num">09</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c1-2.5 5-7 10-7s9 4.5 10 7c-1 2.5-5 7-10 7S3 14.5 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
-                <h3 data-i18n="at_f_prev">アバタープレビュー</h3>
-                <p data-i18n="at_f_prev_p">変換結果を出力前にプレビューで確認できます。</p>
-              </article>
-              <article class="at-cell at-span6" data-at-reveal style="--d:60ms">
-                <span class="at-cell-num">10</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4M13 4l-2 16"/></svg>
-                <h3 data-i18n="at_f_api">公開 API</h3>
-                <p data-i18n="at_f_api_p">他の Editor 拡張から呼び出せる公開 API を備えます。</p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 05 — Workflow -->
-        <section class="at-sec" id="workflow">
-          <div class="at-wrap">
-            <div class="at-sec-head" data-at-reveal>
-              <span class="at-index">05 — WORKFLOW</span>
-              <h2 data-i18n="at_flow_h">5つのステップで、VRMへ。</h2>
-              <p data-i18n="at_flow_p">実際の作業の流れに沿って、各ステップで何を確認するかを紹介します。</p>
-            </div>
-            <div class="at-flow">
-              <div class="at-flow-stage" data-at-reveal>
-                <div class="at-stage-num" id="at-stage-num">01</div>
-                <h3 id="at-stage-title">アバターを選択</h3>
-                <p id="at-stage-body">Unity プロジェクト内の対象アバターを選びます。</p>
-                <div class="at-flow-bar" aria-hidden="true"><i id="at-stage-bar"></i></div>
-              </div>
-              <div>
-                <div class="at-step" data-num="01" data-title="アバターを選択" data-body="Unity プロジェクト内の対象アバターを選びます。">
-                  <span class="at-step-num">STEP 01</span><h3 data-i18n="at_s1">アバターを選択</h3><p data-i18n="at_s1_p">Unity プロジェクト内の対象アバターを選びます。</p>
-                </div>
-                <div class="at-step" data-num="02" data-title="構成を診断" data-body="衣装、表情、揺れ物、マテリアルの状態を変換前に確認します。">
-                  <span class="at-step-num">STEP 02</span><h3 data-i18n="at_s2">構成を診断</h3><p data-i18n="at_s2_p">衣装、表情、揺れ物、マテリアルの状態を変換前に確認します。</p>
-                </div>
-                <div class="at-step" data-num="03" data-title="変換・最適化設定" data-body="メッシュ削減や隠面の処理など、必要な設定を選びます。">
-                  <span class="at-step-num">STEP 03</span><h3 data-i18n="at_s3">変換・最適化設定</h3><p data-i18n="at_s3_p">メッシュ削減や隠面の処理など、必要な設定を選びます。</p>
-                </div>
-                <div class="at-step" data-num="04" data-title="プレビュー" data-body="変換結果の見た目と構成を、出力前に確認します。">
-                  <span class="at-step-num">STEP 04</span><h3 data-i18n="at_s4">プレビュー</h3><p data-i18n="at_s4_p">変換結果の見た目と構成を、出力前に確認します。</p>
-                </div>
-                <div class="at-step" data-num="05" data-title="VRM エクスポート" data-body="VRM 0.x / 1.0 を出力し、移行先で動作を確認します。">
-                  <span class="at-step-num">STEP 05</span><h3 data-i18n="at_s5">VRM エクスポート</h3><p data-i18n="at_s5_p">VRM 0.x / 1.0 を出力し、移行先で動作を確認します。</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 06 — Quality & Compatibility -->
-        <section class="at-sec" id="compat">
-          <div class="at-wrap">
-            <div class="at-sec-head" data-at-reveal>
-              <span class="at-index">06 — QUALITY &amp; COMPATIBILITY</span>
-              <h2 data-i18n="at_compat_h">対応環境と、知っておくべきこと。</h2>
-              <p data-i18n="at_compat_p">検証済みの情報だけを掲載します。未確認の対応環境や機能は載せていません。</p>
-            </div>
-            <dl class="at-spec" data-at-reveal>
-              <div class="at-spec-row"><dt data-i18n="at_spec_unity">対応 Unity</dt><dd>Unity 2022.3</dd></div>
-              <div class="at-spec-row"><dt data-i18n="at_spec_vrm">出力形式</dt><dd>VRM 0.x / VRM 1.0</dd></div>
-              <div class="at-spec-row"><dt data-i18n="at_spec_mat">マテリアル変換</dt><dd data-i18n="at_spec_mat_v">lilToon → MToon</dd></div>
-              <div class="at-spec-row"><dt data-i18n="at_spec_avatar">対応する構成</dt><dd data-i18n="at_spec_avatar_v">表情・揺れ物・コライダーを備えた VRChat 向けアバター</dd></div>
-              <div class="at-spec-row"><dt data-i18n="at_spec_limits">既知の制限事項</dt><dd data-i18n="at_spec_limits_v">アバターの構成によっては、変換後に調整が必要な場合があります。見た目や動作の完全な一致は保証されません。</dd></div>
-              <div class="at-spec-row at-warn"><dt data-i18n="at_spec_beta">ベータ版について</dt><dd data-i18n="at_spec_beta_v">β版です。変換前にプロジェクトをバックアップし、出力後に衣装の追従、表情、透明部分、揺れ物とコライダーを実機で確認してください。</dd></div>
-              <div class="at-spec-row"><dt data-i18n="at_spec_license">ライセンス</dt><dd><span data-i18n="at_spec_license_v">Avatar Transmute のコードは MIT ライセンスです。アバターや衣装など第三者の素材には、それぞれの利用条件が適用されます。</span> <a class="inline-link" href="../license.html"><span data-i18n="nav_license">ライセンス</span></a></dd></div>
-            </dl>
-          </div>
-        </section>
-
-        <!-- Section 07 — Installation -->
-        <section class="at-sec" id="install">
-          <div class="at-wrap">
-            <div class="at-sec-head" data-at-reveal>
-              <span class="at-index">07 — INSTALLATION</span>
-              <h2 data-i18n="at_inst_h">VCCから、3ステップで。</h2>
-              <p data-i18n="at_inst_p">VRChat Creator Companion に SHIKI のリポジトリを追加し、プロジェクトへ導入します。</p>
-            </div>
-            <div class="at-install">
-              <article class="at-cell" data-at-reveal>
-                <h3 data-i18n="install_one">SHIKI のリポジトリを VCC に追加</h3>
-                <ol>
-                  <li><strong data-i18n="at_inst_step1">VCC にリポジトリを追加</strong></li>
-                  <li><strong data-i18n="at_inst_step2">Manage Project から Avatar Transmute を追加</strong></li>
-                  <li><strong data-i18n="at_inst_step3">Unity Editor から起動</strong></li>
-                </ol>
-                <div class="intro-actions" style="margin-top:20px">
-                  <a class="btn btn-primary" href="https://shikielectronics.github.io/vpm-repository/">
-                    <span data-i18n="open_vpm">VCC インストールページを開く</span>
-                    <svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#external"/></svg>
-                  </a>
-                </div>
-                <p style="color:var(--at-sub);font-size:13px" data-i18n="install_beta">β版が見えない場合は Settings → Packages → Show Pre-Release Packages を有効にしてください。</p>
-              </article>
-              <article class="at-cell" data-at-reveal style="--d:80ms">
-                <h3 data-i18n="install_manual">ボタンで開けない場合</h3>
-                <p style="color:var(--at-sub);font-size:14px;line-height:1.9" data-i18n="install_manual_body">VCC の Settings → Packages → Add Repository に次の URL を入力してください。</p>
-                <div class="copy-row">
-                  <code id="repo-url">https://shikielectronics.github.io/vpm-repository/vpm.json</code>
-                  <button id="copy-url" type="button"><span data-i18n="copy">コピー</span></button>
-                </div>
-                <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
-                <p style="color:var(--at-sub);font-size:13px" data-i18n="install_after">追加後、対象プロジェクトの Manage Project から Avatar Transmute を追加します。</p>
-                <a class="inline-link" href="../docs/install.html"><span data-i18n="docs_install_link">VCC インストール手順</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#right"/></svg></a>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 08 — Final CTA -->
-        <section class="at-final">
-          <div class="at-wrap" data-at-reveal>
-            <h2 data-i18n="at_final_h">Your next world awaits.</h2>
-            <p data-i18n="at_final_p">大切なアバターを、次の世界へ。まずはドキュメントで作業の流れを確認するか、VCCから導入してください。</p>
-            <div class="intro-actions">
-              <a class="btn btn-primary" href="https://shikielectronics.github.io/vpm-repository/">
-                <span data-i18n="button_install">VCC から導入</span>
-                <svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#external"/></svg>
-              </a>
-              <a class="btn btn-secondary" href="../docs/avatar-transmute.html">
-                <span data-i18n="button_docs">使い方を見る</span>
-                <svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/svg/icons.svg#right"/></svg>
-              </a>
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 09 — Footer links -->
-        <div class="at-foot">
-          <div class="at-wrap at-foot-grid">
-            <strong>SHIKI™ — Avatar Transmute</strong>
-            <nav aria-label="Footer">
-              <a href="../index.html"><span data-i18n="nav_overview">概要</span></a>
-              <a href="../docs/avatar-transmute.html"><span data-i18n="nav_docs">ドキュメント</span></a>
-              <a href="https://github.com/ShikiElectronics/shiki-avatar-tools-site">GitHub</a>
-              <a href="../license.html"><span data-i18n="nav_license">ライセンス</span></a>
-              <a href="../support.html"><span data-i18n="nav_support">サポート</span></a>
-              <a href="../donate.html"><span data-i18n="nav_donate">寄付</span></a>
-            </nav>
-            <p data-i18n="at_foot_note">Avatar Transmute は SHIKI™ の Unity Editor 拡張です。本ページの図は、変換の流れと構成を示す概念図です。</p>
-          </div>
-        </div>
       </main>
-
       <footer class="footer">
         <span class="footer-brand">SHIKI™</span>
         <span>© 2026 zukki</span>
