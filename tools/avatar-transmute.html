@@ -10,12 +10,13 @@
   <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; if (localStorage.getItem('shiki-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch {}</script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
-  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=engine-physics-1">
+  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=cc0-walk-20261204">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=export-benchmark-avatars-4" defer></script>
+  <script src="../assets/js/translations.js?v=cc0-walk-20261204" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
+  <script src="../assets/js/motion-demo.js?v=walk-capture-1" defer></script>
 
 </head>
 <body data-page="tools">
@@ -132,8 +133,16 @@
       <p class="lede" data-i18n="transmute_motion_intro">PhysBoneの設定をVRM SpringBoneへ。髪や衣装の動きを保ち、身体コライダーで体へのめり込みを抑えます。</p>
     </div>
     <figure class="motion-feature-visual">
-      <img src="../assets/images/transmute-physics.webp" alt="Avatar Transmuteの揺れもの・コライダー設定画面" data-i18n-alt="transmute_motion_image_alt" width="1180" height="759" loading="lazy" decoding="async">
-      <figcaption data-i18n="transmute_motion_image_caption">Unity上でPhysBoneのチェーンとコライダーを確認</figcaption>
+      <div class="motion-video-frame">
+        <video class="motion-demo-video" data-motion-demo autoplay loop muted playsinline controls preload="metadata" poster="../assets/images/manuka-walk-poster.webp?v=cc0-walk-20261204" aria-label="変換前後のManukaに同じ歩行サイクルを適用した比較映像" data-i18n-label="transmute_motion_video_alt">
+          <source src="../assets/videos/manuka-walk-comparison.mp4?v=cc0-walk-20261204" type="video/mp4">
+        </video>
+        <div class="comparison-labels motion-video-labels" aria-hidden="true">
+          <span data-i18n="transmute_motion_before_label">変換前 · VRC / PhysBone</span>
+          <span data-i18n="transmute_motion_after_label">変換後 · VRM 1.0 / SpringBone</span>
+        </div>
+      </div>
+      <figcaption><span data-i18n="transmute_motion_video_caption">同じ歩行クリップを再生し、カメラ・照明を固定してUnityで別々に撮影</span> · <a data-i18n="transmute_motion_video_credit" href="https://github.com/Kinemiq/free-game-animations" target="_blank" rel="noreferrer">歩行モーション：Quaternius / KinemIQ · CC0 1.0</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
     </figure>
     <div class="motion-feature-points">
       <article>
@@ -146,7 +155,7 @@
         <h3 data-i18n="transmute_motion_point_two_title">身体との接触を保つ</h3>
         <p data-i18n="transmute_motion_point_two_body">対応するコライダーを変換し、身体用コライダーも設定。髪や衣装が体に貫通しにくいSpringBone構成にします。</p>
       </article>
-      <p class="motion-capture-note" data-i18n="transmute_motion_capture_note">実際の歩行アニメーションによる変換前後の比較映像は、Unityでの撮影後に掲載します。</p>
+      <p class="motion-capture-note" data-i18n="transmute_motion_runtime_note">VRMのSpringBoneの動きは、再生アプリや物理演算の実装によって異なる場合があります。</p>
     </div>
   </section>
   <section class="wrap section workflow transmute-highlights" aria-labelledby="transmute-features-title">
