@@ -85,6 +85,28 @@
   </div>
 
 
+  <section class="wrap conversion-comparison" aria-labelledby="comparison-title">
+    <div class="comparison-copy">
+      <h2 id="comparison-title" data-i18n="comparison_title">見た目を保って、VRMへ。</h2>
+      <p class="lede" data-i18n="comparison_body">同じポーズと照明で撮影したManukaを比較できます。髪や衣装、瞳の質感を見比べてください。</p>
+      <p class="comparison-hint" id="comparison-hint" data-i18n="comparison_hint" data-enhanced hidden>境界線をドラッグするか、矢印キーで動かしてください。</p>
+    </div>
+    <figure>
+      <div class="comparison-frame" data-comparison>
+        <img src="../assets/images/manuka-vrc.webp" alt="変換前のManuka（VRChatアバター）" data-i18n-alt="comparison_before_alt" width="1200" height="1280" loading="lazy" decoding="async">
+        <img class="comparison-after" src="../assets/images/manuka-vrm.webp" alt="変換後のManuka（VRM 1.0）" data-i18n-alt="comparison_after_alt" width="1200" height="1280" loading="lazy" decoding="async">
+        <div class="comparison-labels" aria-hidden="true">
+          <span data-i18n="comparison_before">変換前 · VRC</span>
+          <span data-i18n="comparison_after">変換後 · VRM 1.0</span>
+        </div>
+        <div class="comparison-divider" aria-hidden="true">
+          <span class="comparison-handle" data-enhanced hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 8l-4 4 4 4m6-8 4 4-4 4"/></svg></span>
+        </div>
+        <input class="comparison-range" type="range" min="0" max="100" value="50" data-i18n-label="comparison_control" aria-label="変換前の画像を表示する割合" aria-describedby="comparison-hint" data-enhanced hidden>
+      </div>
+      <figcaption class="comparison-credit"><a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
+    </figure>
+  </section>
   <section class="wrap section workflow" aria-labelledby="flow-title">
     <div class="section-intro"><h2 data-i18n="product_workflow" id="flow-title">基本のワークフロー</h2></div>
     <ol class="steps">

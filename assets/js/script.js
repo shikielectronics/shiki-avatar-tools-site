@@ -132,5 +132,14 @@
     link.href = target.href;
   }
 
+  for (const comparison of document.querySelectorAll('[data-comparison]')) {
+    const range = comparison.querySelector('.comparison-range');
+    function updateSplit() {
+      comparison.style.setProperty('--split', range.value + '%');
+    }
+    range.addEventListener('input', updateSplit);
+    updateSplit();
+  }
+
   document.querySelectorAll('[data-enhanced]').forEach(node => node.hidden = false);
 })();
