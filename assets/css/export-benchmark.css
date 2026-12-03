@@ -1,0 +1,60 @@
+.export-benchmark {
+  margin: 0;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.export-benchmark figcaption {
+  display: grid;
+  gap: .25rem;
+  margin-bottom: 1rem;
+}
+
+.export-benchmark__profile,
+.export-benchmark__scale,
+.export-benchmark__value,
+.export-benchmark__results dd { font-family: var(--mono); }
+
+.export-benchmark__value {
+  font-size: clamp(2.8rem, 9vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+
+.export-benchmark__value small { font-size: .45em; }
+
+.export-benchmark__track {
+  display: flex;
+  height: 1rem;
+  border: 1px solid var(--control-rule);
+  background: var(--wash);
+}
+
+.export-benchmark__fill {
+  width: 100%;
+  background: var(--ink);
+  transform: scaleX(var(--export-ratio, .00208));
+  transform-origin: left;
+}
+
+.export-benchmark__scale {
+  display: flex;
+  justify-content: space-between;
+  margin-top: .5rem;
+  font-size: .75rem;
+  white-space: nowrap;
+}
+
+.export-benchmark p { margin-block: 1rem; }
+.export-benchmark summary { cursor: pointer; width: fit-content; }
+.export-benchmark__results { margin: .75rem 0 0; }
+.export-benchmark__results div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: .5rem;
+  border-top: 1px solid var(--rule);
+}
+.export-benchmark__results dd { margin: 0; }
