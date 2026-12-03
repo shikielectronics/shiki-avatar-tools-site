@@ -2,11 +2,11 @@
   const figure = document.querySelector('.export-benchmark');
   if (!figure || !('IntersectionObserver' in window)) return;
 
-  const rows = Array.from(figure.querySelectorAll('.export-benchmark__row'), (row) => {
+  const rows = Array.from(figure.querySelectorAll('.export-benchmark__version ~ .export-benchmark__row'), (row) => {
     const value = row.querySelector('[data-benchmark-value]');
     return { row, value, result: Number(value.textContent) };
   });
-  const scale = 100;
+  const scale = Number(figure.dataset.benchmarkMax);
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const motionOff = () => reducedMotion.matches || document.documentElement.dataset.motion === 'off';
 

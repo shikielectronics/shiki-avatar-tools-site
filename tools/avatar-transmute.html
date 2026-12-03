@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=engine-physics-1">
-  <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-1">
-  <script src="../assets/js/translations.js?v=export-benchmark-avatars-1" defer></script>
-  <script src="../assets/js/export-benchmark.js?v=avatars-1" defer></script>
+  <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-2">
+  <script src="../assets/js/translations.js?v=export-benchmark-avatars-2" defer></script>
+  <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
 
@@ -176,13 +176,25 @@
   </section>
   <section class="wrap section workflow" id="benchmark" aria-labelledby="benchmark-title">
     <div class="section-intro">
-      <h2 id="benchmark-title" data-i18n="benchmark_title">最適化されたエンジンによる超高速なVRM出力</h2>
-      <p class="muted" data-i18n="benchmark_method">Manuka、Linne、Yumekaの3体で、VRM 1.0の出力時間の中央値が5秒を切りました。</p>
+      <h2 id="benchmark-title" data-i18n="benchmark_title">最適化されたエンジンによる高速なVRM出力</h2>
+      <p class="muted" data-i18n="benchmark_method">Avatar Transmute 2.0.0では、VRM出力エンジンを見直しました。同じアバターの記録では、旧版の約45秒から3.606秒へ、出力時間が約92%短くなりました。</p>
+      <p class="muted" data-i18n="benchmark_under_five">Manuka、Linne、Yumekaの3体で、VRM 1.0の出力時間の中央値が5秒を切りました。</p>
     </div>
-    <figure class="export-benchmark" aria-labelledby="benchmark-title">
-      <div class="export-benchmark__row" style="--export-ratio: 0.03914">
+    <figure class="export-benchmark" aria-labelledby="benchmark-title" data-benchmark-max="50">
+      <div class="export-benchmark__row export-benchmark__row--legacy" style="--export-ratio: 0.9">
         <div class="export-benchmark__reading">
-          <span class="export-benchmark__profile">Manuka</span>
+          <span class="export-benchmark__profile">Avatar Transmute V1</span>
+          <span class="sr-only">≈45 s</span>
+          <span class="export-benchmark__value" aria-hidden="true">≈<span data-benchmark-value>45</span> <small>s</small></span>
+        </div>
+        <div class="export-benchmark__track" aria-hidden="true">
+          <div class="export-benchmark__fill"></div>
+        </div>
+      </div>
+      <h3 class="export-benchmark__version">Avatar Transmute V2</h3>
+      <div class="export-benchmark__row" style="--export-ratio: 0.07828">
+        <div class="export-benchmark__reading">
+          <span class="export-benchmark__identity"><span class="export-benchmark__profile">Manuka</span> <a href="https://jingo1016.booth.pm/items/5058077">©ジンゴ / STUDIO JINGO</a></span>
           <span class="sr-only">3.914 s</span>
           <span class="export-benchmark__value" aria-hidden="true"><span data-benchmark-value>3.914</span> <small>s</small></span>
         </div>
@@ -190,9 +202,9 @@
           <div class="export-benchmark__fill" data-benchmark-fill></div>
         </div>
       </div>
-      <div class="export-benchmark__row" style="--export-ratio: 0.03606">
+      <div class="export-benchmark__row" style="--export-ratio: 0.07212">
         <div class="export-benchmark__reading">
-          <span class="export-benchmark__profile">Linne</span>
+          <span class="export-benchmark__identity"><span class="export-benchmark__profile">Linne</span> <a href="https://liriririope.booth.pm/items/8355117">©LiRIOPE</a></span>
           <span class="sr-only">3.606 s</span>
           <span class="export-benchmark__value" aria-hidden="true"><span data-benchmark-value>3.606</span> <small>s</small></span>
         </div>
@@ -200,9 +212,9 @@
           <div class="export-benchmark__fill" data-benchmark-fill></div>
         </div>
       </div>
-      <div class="export-benchmark__row" style="--export-ratio: 0.04031">
+      <div class="export-benchmark__row" style="--export-ratio: 0.08062">
         <div class="export-benchmark__reading">
-          <span class="export-benchmark__profile">Yumeka</span>
+          <span class="export-benchmark__identity"><span class="export-benchmark__profile">Yumeka</span> <a href="https://arkax.booth.pm/items/8672657">©Arka_X</a></span>
           <span class="sr-only">4.031 s</span>
           <span class="export-benchmark__value" aria-hidden="true"><span data-benchmark-value>4.031</span> <small>s</small></span>
         </div>
@@ -210,8 +222,8 @@
           <div class="export-benchmark__fill" data-benchmark-fill></div>
         </div>
       </div>
-      <div class="export-benchmark__scale" aria-hidden="true"><span>0 s</span><span>25 s</span><span>50 s</span><span>75 s</span><span>100 s</span></div>
-      <figcaption class="muted" data-i18n="benchmark_scope">Avatar Transmute 2.0.0-alpha.1 · Unity 2022.3.22f1 · VRM 1.0。初回を除外し、出力を読み戻せた各5試行の中央値です。Modular Avatarの自動ベイクを無効にし、エクスポート処理の時間を計測しました。</figcaption>
+      <div class="export-benchmark__scale" aria-hidden="true"><span>0 s</span><span>10 s</span><span>20 s</span><span>30 s</span><span>40 s</span><span>50 s</span></div>
+      <figcaption class="muted" data-i18n="benchmark_scope">旧版は1.0.0-beta.33の高速化前の概算です。V2の各バーは2.0.0-alpha.1で初回を除いた成功5試行の中央値です（Unity 2022.3.22f1、VRM 1.0、Modular Avatarの自動ベイクなし）。旧版とV2では測定手順が異なります。</figcaption>
     </figure>
   </section>
   <section class="start-band" aria-labelledby="start-heading">

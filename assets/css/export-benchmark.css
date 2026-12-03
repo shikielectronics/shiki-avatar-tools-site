@@ -52,3 +52,28 @@
 }
 
 .export-benchmark figcaption { margin-top: 1rem; }
+
+.export-benchmark__row--legacy .export-benchmark__fill {
+  background: color-mix(in srgb, var(--ink) 55%, var(--surface));
+}
+
+.export-benchmark__version {
+  margin: 1.25rem 0 .75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  font: inherit;
+  font-weight: 700;
+}
+
+.export-benchmark__identity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .65rem;
+}
+
+.export-benchmark__identity a {
+  font-size: .82rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
