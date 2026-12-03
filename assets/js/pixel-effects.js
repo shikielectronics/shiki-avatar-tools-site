@@ -163,11 +163,40 @@
     }
   }
 
+  function dynamics(surface, time, input, progress) {
+    const { width, height } = surface;
+    const scale = Math.min(width * 0.32, height * 0.85);
+    const pulse = Math.sin(progress * Math.PI);
+    const phase = time * 1.4;
+    const tilt = -0.21 + pulse * 0.10;
+    const cosine = Math.cos(tilt);
+    const sine = Math.sin(tilt);
+
+    for (let ribbon = 0; ribbon < 3; ribbon += 1) {
+      const direction = ribbon === 1 ? -1 : 1;
+      for (let lane = 0; lane < 5; lane += 1) {
+        const radius = 0.76 + ribbon * 0.14 + lane * 0.036;
+        for (let step = 0; step < 112; step += 1) {
+          const angle = step / 112 * tau;
+          const signal = Math.sin(angle * 2 - phase * direction + ribbon * 2.1);
+          const sweep = smooth(-0.21, 1, signal);
+          const flare = pulse * 0.06 + sweep * 0.065;
+          const x = Math.cos(angle) * (radius + flare) * 1.25;
+          const y = Math.sin(angle) * (radius + flare) * 0.46 + Math.sin(angle * 2 + ribbon) * 0.12;
+          const alpha = 0.08 + sweep * (0.36 + pulse * 0.17) + (4 - lane) * 0.018;
+          point(surface, width * 0.5 + (x * cosine - y * sine + input.x * 0.03) * scale,
+            height * 0.51 + (x * sine + y * cosine) * scale, 1 + sweep, alpha);
+        }
+      }
+    }
+  }
+
   const scenes = {
     hero: { draw: (surface, time, input) => terrain(surface, time, input, 'hero'), continuous: true },
     ambient: { draw: (surface, time, input) => field(surface, time, input, false), continuous: true },
     transmute: { draw: transmute, duration: 960 },
     fitter: { draw: fitter, duration: 850, palette: 'periwinkle' },
+    dynamics: { draw: dynamics, duration: 860, continuous: true },
     footer: { draw: (surface, time, input) => terrain(surface, time, input, 'footer'), continuous: true },
     quiet: { draw: (surface, time, input) => field(surface, time, input, true) },
     error: { draw: (surface, time, input) => terrain(surface, time, input, 'error'), continuous: true },

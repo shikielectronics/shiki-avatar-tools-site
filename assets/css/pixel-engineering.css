@@ -214,6 +214,10 @@ main { position: relative; }
   object-fit: contain;
 }
 
+.extension-card[data-tool="dynamics"] .product-mark {
+  width: min(82%, clamp(13.4rem, 26vw, 20rem));
+  height: clamp(8.4rem, 16.25vw, 12.5rem);
+}
 .product-head {
   min-height: 5.35rem;
   gap: .75rem;
@@ -231,7 +235,7 @@ main { position: relative; }
   .product-head h3 { font-size: clamp(1.2rem,1.75vw,1.55rem); }
 }
 @media (min-width: 47.501rem) and (max-width: 59.999rem) {
-  .extension-card[data-tool="dynamics"] { grid-column: 1 / -1; border-inline-start: 0; border-top: 1px solid var(--rule); }
+  .extension-card:last-child { grid-column: 1 / -1; border-inline-start: 0; border-top: 1px solid var(--rule); }
 }
 
 [data-page="home"] .start-band { border-top: 0; background: var(--paper); }

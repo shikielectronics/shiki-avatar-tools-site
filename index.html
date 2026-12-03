@@ -9,10 +9,10 @@
   <link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml">
   <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; if (localStorage.getItem('shiki-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch {}</script>
   <link rel="stylesheet" href="./assets/css/style.css">
-  <link rel="stylesheet" href="./assets/css/pixel-engineering.css?v=dynamics-1">
-  <script src="./assets/js/translations.js?v=dynamics-1" defer></script>
+  <link rel="stylesheet" href="./assets/css/pixel-engineering.css?v=dynamics-2">
+  <script src="./assets/js/translations.js?v=dynamics-2" defer></script>
   <script src="./assets/js/script.js" defer></script>
-  <script src="./assets/js/pixel-effects.js" defer></script>
+  <script src="./assets/js/pixel-effects.js?v=dynamics-2" defer></script>
 
 </head>
 <body data-page="home">
@@ -97,24 +97,8 @@
       </div>
     </article>
 
-    <article class="extension-card" data-tool="fitter" data-pixel-interaction>
-      <div class="product-art"><div class="product-particles" data-pixel-effect="fitter" aria-hidden="true"></div><img class="product-mark" src="./assets/svg/omni-fitter.svg" width="1559" height="976" alt=""></div>
-      <header class="product-head">
-        <div><h3>Omni Fitter</h3><span class="tool-chip">Modular Avatar</span></div>
-        <div class="card-index"><span aria-hidden="true">02</span><span class="beta">BETA</span></div>
-      </header>
-      <div class="product-copy">
-        <p class="product-tagline" data-i18n="omni_fitter_title">非対応衣装を、もっと手軽に。</p>
-        <p class="muted" data-i18n="omni_fitter_panel_description">アバターの非対応衣装を対応衣装に変換する Unity Editor 拡張。</p>
-      </div>
-      <div class="actions card-actions">
-        <a class="btn btn-primary" href="./tools/omni-fitter.html"><span data-i18n="button_detail">詳しくみる</span><svg class="icon action-arrow" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="./assets/svg/icons.svg#right"></use></svg></a>
-        <a class="btn btn-secondary" href="./docs/omni-fitter.html"><svg class="icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="./assets/svg/icons.svg#book"></use></svg><span data-i18n="nav_docs">ドキュメント</span></a>
-      </div>
-    </article>
-
-    <article class="extension-card" data-tool="dynamics">
-      <div class="product-art"><div class="product-particles" data-pixel-effect="quiet" aria-hidden="true"></div><img class="product-mark" src="./assets/images/avatar-dynamics-optimizer.png" width="1586" height="992" alt="" loading="lazy"></div>
+    <article class="extension-card" data-tool="dynamics" data-pixel-interaction>
+      <div class="product-art"><div class="product-particles" data-pixel-effect="dynamics" aria-hidden="true"></div><img class="product-mark" src="./assets/images/avatar-dynamics-optimizer.png" width="1586" height="992" alt="" loading="lazy"></div>
       <header class="product-head">
         <div><h3>Avatar Dynamics Optimizer</h3><span class="tool-chip">Unity 2022.3</span></div>
         <div class="card-index"><span class="beta">ALPHA</span></div>
@@ -124,7 +108,22 @@
         <p class="muted" data-i18n="dynamics_description">メッシュ、テクスチャ、ボーン、PhysBone の負荷を分析し、必要な項目を軽量化する Unity Editor 拡張。</p>
       </div>
       <div class="actions card-actions">
-        <p class="product-availability" data-i18n="dynamics_availability">配布準備中</p>
+        <p class="product-availability" data-i18n="product_release_pending">配布準備中</p>
+      </div>
+    </article>
+
+    <article class="extension-card" data-tool="fitter" data-pixel-interaction>
+      <div class="product-art"><div class="product-particles" data-pixel-effect="fitter" aria-hidden="true"></div><img class="product-mark" src="./assets/svg/omni-fitter.svg" width="1559" height="976" alt=""></div>
+      <header class="product-head">
+        <div><h3>Omni Fitter</h3><span class="tool-chip">Modular Avatar</span></div>
+        <div class="card-index"><span class="beta">BETA</span></div>
+      </header>
+      <div class="product-copy">
+        <p class="product-tagline" data-i18n="omni_fitter_title">非対応衣装を、もっと手軽に。</p>
+        <p class="muted" data-i18n="omni_fitter_panel_description">アバターの非対応衣装を対応衣装に変換する Unity Editor 拡張。</p>
+      </div>
+      <div class="actions card-actions">
+        <p class="product-availability" data-i18n="product_release_pending">配布準備中</p>
       </div>
     </article>
     </div>
