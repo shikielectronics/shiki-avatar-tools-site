@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=cc0-walk-20261204">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=avatar-copy-20261204" defer></script>
+  <script src="../assets/js/translations.js?v=avatar-copy-short-20261204" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -132,7 +132,7 @@
     <div class="section-intro">
       <p class="eyebrow" data-i18n="transmute_motion_eyebrow">VRC AVATAR / VRM CONVERSION</p>
       <h2 id="transmute-motion-title" data-i18n="transmute_motion_title">VRCアバターを、そのままVRMへ。</h2>
-      <p class="lede" data-i18n="transmute_motion_intro">VRCで見慣れたアバターの姿を、そのままVRMへ。髪や衣装、表情、揺れものまで、変換前後を同じ歩行アニメーションで見比べられます。</p>
+      <p class="lede" data-i18n="transmute_motion_intro">揺れものとコライダーを自然な形で変換。</p>
     </div>
     <figure class="motion-feature-visual">
       <div class="motion-video-frame">
@@ -148,14 +148,14 @@
     </figure>
     <div class="motion-feature-points">
       <article>
-        <p class="motion-point-label" data-i18n="transmute_motion_point_one_label">01 / APPEARANCE</p>
-        <h3 data-i18n="transmute_motion_point_one_title">見慣れた姿と質感を、そのままに</h3>
-        <p data-i18n="transmute_motion_point_one_body">lilToonなどの色や質感をMToonへ引き継ぎ、VRCで仕上げたアバターの印象を保ってVRMに変換します。</p>
+        <p class="motion-point-label" data-i18n="transmute_motion_point_one_label">01 / MOTION</p>
+        <h3 data-i18n="transmute_motion_point_one_title">歩行中の揺れも、自然に。</h3>
+        <p data-i18n="transmute_motion_point_one_body">合成リグで揺れ幅と収まり方を検証し、PhysBoneからSpringBoneへの変換を調整。動画で変換前後を比べられます。</p>
       </article>
       <article>
-        <p class="motion-point-label" data-i18n="transmute_motion_point_two_label">02 / DYNAMICS</p>
-        <h3 data-i18n="transmute_motion_point_two_title">揺れものも、VRMへ引き継ぐ</h3>
-        <p data-i18n="transmute_motion_point_two_body">PhysBoneの揺れを合成リグで検証してSpringBoneへ調整し、身体コライダーも設定。歩行中の髪や衣装の動きと接触を比べられます。</p>
+        <p class="motion-point-label" data-i18n="transmute_motion_point_two_label">02 / COLLISION</p>
+        <h3 data-i18n="transmute_motion_point_two_title">身体への貫通を抑える</h3>
+        <p data-i18n="transmute_motion_point_two_body">対応するコライダーを変換し、身体用コライダーも加えます。髪や衣装の動きと身体との接触を比べられます。</p>
       </article>
       <p class="motion-capture-note" data-i18n="transmute_motion_runtime_note">VRMのSpringBoneの動きは、再生アプリや物理演算の実装によって異なる場合があります。</p>
     </div>
