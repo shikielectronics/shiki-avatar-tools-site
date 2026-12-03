@@ -478,35 +478,8 @@ summary::-webkit-details-marker { display: none; }
 }
 .beta { color: var(--ink); background: var(--surface-hover); }
 .tool-chip { color: var(--muted); }
-.pipeline {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: .45rem;
-  padding: .9rem clamp(.55rem,1.7vw,1.2rem);
-  margin: 0;
-  border-block: 1px dashed var(--rule);
-  background: var(--paper);
-}
-.pipeline li { position: relative; display: grid; gap: .45rem; justify-items: center; align-content: start; color: var(--muted); font-size: .86rem; text-align: center; }
-.pipeline li:not(:last-child)::after {
-  content: "";
-  position: absolute;
-  top: .9rem;
-  inset-inline-start: calc(100% - .72rem);
-  width: 1.85rem;
-  height: .22rem;
-  background: repeating-linear-gradient(90deg,var(--meta) 0 2px,transparent 2px 5px);
-}
-.pipeline-symbol { display: flex; gap: .2rem; align-items: center; justify-content: center; width: 3.1rem; height: 2rem; border: 1px solid var(--strong-rule); background: var(--surface); color: var(--ink); }
 .product-copy { padding: 1.15rem clamp(.9rem,2.5vw,1.65rem) .55rem; }
 .product-tagline { font-size: clamp(1.1rem,2.55vw,1.55rem); font-weight: 670; margin-bottom: .45rem; color: var(--ink); }
-.feature-list { display: grid; gap: .6rem; list-style: none; margin: .9rem 0 0; padding: 0; }
-.feature-list li { display: grid; grid-template-columns: 2ch 1rem minmax(0,1fr); gap: .5rem; align-items: start; border-top: 1px solid var(--rule); padding-top: .48rem; }
-.feature-list .icon { margin-top: .2rem; color: var(--muted); }
-.step-number { font: 600 .81rem/1.9 var(--mono); color: var(--muted); }
-.feature-list li div > span { font-weight: 650; }
-.feature-list p { font-size: .9rem; }
 .card-actions { padding: .75rem clamp(.9rem,2.5vw,1.65rem) 1.2rem; margin-top: auto; }
 
 .start-inner { align-items: start; flex-direction: column; }
@@ -528,11 +501,9 @@ summary::-webkit-details-marker { display: none; }
 
 @media (prefers-reduced-motion: no-preference) {
   .btn:is(:hover,:focus-visible) .action-arrow { animation: tick-arrow 145ms steps(2,end) both; }
-  .extension-card:is(:hover,:focus-within) .pipeline li:not(:last-child)::after { animation: tick-flow 360ms steps(4,end) 1; }
   .copy-button[data-copied] .copy-check { animation: tick-check 200ms steps(3,end) both; }
 }
 @keyframes tick-arrow { to { transform: translateX(3px); } }
-@keyframes tick-flow { to { background-position-x: 10px; } }
 @keyframes tick-check { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @media (max-width: 47.5rem) {
   .hero-grid, .tool-cards { grid-template-columns: minmax(0,1fr); }
@@ -603,7 +574,7 @@ summary::-webkit-details-marker { display: none; }
   height: 2px;
   background: var(--ink);
 }
-.status-led, .hero-category::before, .beta::before {
+.hero-category::before, .beta::before {
   display: inline-block;
   width: 4px;
   height: 4px;
@@ -621,89 +592,9 @@ summary::-webkit-details-marker { display: none; }
   font: .75rem/1 var(--mono);
 }
 .card-index .beta { font-size: .68rem; }
-.pipeline { border-block-style: solid; }
 .repo-type { padding-inline-end: .25rem; white-space: nowrap; }
 .install-actions .copy-row { min-height: 2.75rem; }
 
-/* An interactive example of each Unity workflow */
-.telemetry {
-  container-type: inline-size;
-  min-width: 0;
-  background: var(--surface);
-  border-color: var(--strong-rule);
-  font: .75rem/1.45 var(--mono);
-}
-.telemetry-heading, .telemetry-log {
-  padding: .66rem .82rem;
-  color: var(--muted);
-}
-.telemetry-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: .5rem;
-  border-bottom: 1px solid var(--rule);
-  font-size: .7rem;
-  letter-spacing: .045em;
-}
-.telemetry-heading .status-led { vertical-align: .17em; margin-inline-end: .35rem; }
-.telemetry-tabs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
-.telemetry-tabs button {
-  appearance: none;
-  position: relative;
-  min-height: 2.75rem;
-  padding: .35rem .35rem;
-  border: 0;
-  border-bottom: 1px solid var(--rule);
-  border-radius: 0;
-  background: transparent;
-  color: var(--muted);
-  font: 600 .75rem/1.25 var(--mono);
-}
-.telemetry-tabs button + button { border-left: 1px solid var(--rule); }
-.telemetry-tabs button:is(:hover,[aria-selected="true"]) { background: var(--surface-hover); color: var(--ink); }
-.telemetry-tabs button[aria-selected="true"] { border-bottom-color: var(--ink); }
-.telemetry-tabs button:focus-visible { outline-offset: -3px; }
-@media (forced-colors: active) {
-  .telemetry-tabs button[aria-selected="true"] { border-bottom: 3px solid Highlight; }
-}
-.telemetry-tabs button span { margin-inline-end: .25rem; color: var(--muted); }
-.telemetry-display {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  gap: .65rem;
-  block-size: 10.6rem;
-  margin: 0;
-  padding: .82rem;
-  background: var(--paper);
-}
-.telemetry-readout { display: grid; grid-template-columns: 1fr auto; gap: .45rem; }
-.telemetry-readout div { display: grid; align-content: start; gap: .1rem; color: var(--muted); }
-.telemetry-readout strong { color: var(--ink); font-size: clamp(.8rem,4.5cqi,1.2rem); white-space: nowrap; }
-.telemetry-wave { width: 100%; height: 100%; color: var(--ink); min-height: 0; }
-.telemetry-flow { grid-template-rows: repeat(3,minmax(0,1fr)); gap: .3rem; list-style: none; }
-.telemetry-flow li {
-  display: grid;
-  grid-template-columns: 2ch minmax(0,1fr) minmax(1.35rem,20%);
-  align-items: center;
-  gap: .55rem;
-  min-width: 0;
-  border-bottom: 1px solid var(--rule);
-}
-.telemetry-flow li > span { color: var(--muted); }
-.telemetry-flow li i {
-  height: 12px;
-  background: repeating-linear-gradient(90deg,var(--muted) 0 2px,transparent 2px 5px);
-  mask: repeating-linear-gradient(0deg,#000 0 2px,transparent 2px 5px);
-}
-.telemetry-log { border-top: 1px solid var(--rule); min-height: 2.65rem; }
-.telemetry-log > span:first-child { color: var(--ink); }
-@media (prefers-reduced-motion: no-preference) {
-  .telemetry-panel[data-switched] .telemetry-wave path { animation: sample-scan 440ms steps(9,end) both; }
-  .telemetry-panel[data-switched] .telemetry-flow li i { animation: sample-scan 300ms steps(6,end) both; }
-  .telemetry-panel[data-switched] .telemetry-flow li:nth-child(2) i { animation-delay: 90ms; }
-  .telemetry-panel[data-switched] .telemetry-flow li:nth-child(3) i { animation-delay: 180ms; }
-}
-@keyframes sample-scan { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @media (min-width: 47.501rem) {
   .extension-card + .extension-card { border-left: 0; }
 }

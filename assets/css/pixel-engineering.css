@@ -175,7 +175,7 @@ main { position: relative; }
   margin: 0;
   padding: 0 clamp(1rem, 4vw, 3rem) 1.45rem;
 }
-.products-heading h2, .workflow-showcase h2, .start-inner h2 {
+.products-heading h2, .start-inner h2 {
   font-weight: 640;
   font-size: clamp(1.75rem, 3.6vw, 3.25rem);
   letter-spacing: -.052em;
@@ -218,41 +218,10 @@ main { position: relative; }
 }
 .product-head h3 { font-size: clamp(1.25rem, 2.6vw, 1.85rem); letter-spacing: -.035em; }
 .card-index > span:first-child { display: none; }
-.pipeline { background: var(--surface); padding-block: .67rem; }
-.pipeline-symbol { color: var(--brand-violet-ink); }
 .product-copy, .card-actions { padding-inline: clamp(1rem, 3vw, 2rem); }
 .product-tagline { font-size: clamp(1.15rem, 2vw, 1.45rem); }
-.feature-list { gap: .5rem; }
 .card-actions { padding-block: 1.15rem 1.5rem; }
 
-.workflow-showcase {
-  position: relative;
-  border-block: 1px solid var(--rule);
-  background: var(--surface);
-}
-.workflow-showcase::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  inset: -8px 0 auto;
-  height: 16px;
-  background: var(--brand-violet);
-  opacity: .27;
-  pointer-events: none;
-  mask: url("../svg/dither.svg") center / 16px 16px repeat-x;
-}
-.workflow-showcase-grid {
-  display: grid;
-  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-  align-items: center;
-  column-gap: clamp(1.2rem, 5vw, 4rem);
-  padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem);
-  border-inline: 1px solid var(--rule);
-}
-.workflow-copy .lede { margin-top: .85rem; max-width: 29rem; }
-.telemetry { border-radius: var(--radius); }
-.telemetry-wave, .telemetry-log > span:first-child { color: var(--brand-violet-ink); }
-.telemetry-readout { font-variant-numeric: tabular-nums; }
 [data-page="home"] .start-band { border-top: 0; background: var(--paper); }
 [data-page="home"] .start-inner {
   padding: clamp(2.25rem, 5.5vw, 4.25rem) clamp(1rem, 4vw, 3rem);
@@ -309,7 +278,6 @@ main { position: relative; }
   .product-mark { transition: transform .24s cubic-bezier(.2,.7,.1,1); }
   .extension-card:is(:hover,:focus-within) .product-mark { transform: scale(1.05); }
   .footer-stage[data-in-view] .footer-wordmark { animation: logo-pixel-reveal .65s steps(10,end) both; }
-  .workflow-showcase:focus-within::before { animation: seam-dither .5s steps(8,end) both; }
   .mobile-menu[open] nav { animation: menu-pixel-open .18s steps(5,end) both; }
   .btn:active::after {
     content: "";
@@ -325,7 +293,6 @@ main { position: relative; }
   [data-motion="off"]::view-transition-old(root),
   [data-motion="off"]::view-transition-new(root) { animation: none; }
 }
-@keyframes seam-dither { from { mask-position-x: 0; opacity: .46; } to { mask-position-x: 16px; opacity: .27; } }
 @keyframes logo-pixel-reveal { from { clip-path: inset(0 72% 0 0); } to { clip-path: inset(0); } }
 @keyframes menu-pixel-open { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
 @keyframes button-pixel-wave { from { clip-path: circle(0%); opacity: .38; } to { clip-path: circle(74%); opacity: 0; } }
@@ -341,8 +308,6 @@ main { position: relative; }
     font-size: clamp(2.3rem, 7.6vw, 4.4rem);
   }
   .extension-card + .extension-card { border-inline-start: 0; border-top: 1px solid var(--rule); }
-  .workflow-showcase-grid { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
-  .workflow-copy .lede { margin-top: .6rem; }
   .footer-main nav { min-width: 0; }
 }
 @media (max-width: 26rem) {

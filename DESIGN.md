@@ -2,9 +2,9 @@
 
 ## Structure and type
 
-Vercel and Geist inform the layout grid, the single line at section boundaries, the neutral surface hierarchy and the distinction between primary and secondary actions. The home page progresses from the Unity extensions introduction to the two products, tool workflow examples and the VPM install panel. The footer brings back the hero's particle horizon.
+Vercel and Geist inform the layout grid, the single line at section boundaries, the neutral surface hierarchy and the distinction between primary and secondary actions. The home page progresses from the Unity extensions introduction to the two products and the VPM install panel. The footer brings back the hero's particle horizon.
 
-Geist Sans and Mono are self-hosted with their SIL Open Font License. System CJK fonts support Japanese, Korean and both Chinese variants. The home example uses illustrative figures. Product cards use the original Avatar Transmute and Omni Fitter logos. The footer uses the original SHIKI Electronics logo.
+Geist Sans and Mono are self-hosted with their SIL Open Font License. System CJK fonts support Japanese, Korean and both Chinese variants. Product cards use the original Avatar Transmute and Omni Fitter logos. The footer uses the original SHIKI Electronics logo.
 
 [Geist Grid](https://vercel.com/geist/grid) · [Geist Typography](https://vercel.com/geist/typography) · [Vercel](https://vercel.com/)
 
