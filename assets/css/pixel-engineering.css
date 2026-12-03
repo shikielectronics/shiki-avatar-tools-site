@@ -220,10 +220,19 @@ main { position: relative; }
   padding-inline: clamp(1rem, 3vw, 2rem);
 }
 .product-head h3 { font-size: clamp(1.25rem, 2.6vw, 1.85rem); letter-spacing: -.035em; }
-.card-index > span:first-child { display: none; }
+.card-index > [aria-hidden="true"] { display: none; }
 .product-copy, .card-actions { padding-inline: clamp(1rem, 3vw, 2rem); }
 .product-tagline { font-size: clamp(1.15rem, 2vw, 1.45rem); }
 .card-actions { padding-block: 1.15rem 1.5rem; }
+.product-availability { display: flex; align-items: center; min-height: 2.75rem; color: var(--muted); font-size: .875rem; }
+@media (min-width: 60rem) {
+  .tool-cards { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .product-head { min-height: 7.35rem; }
+  .product-head h3 { font-size: clamp(1.2rem,1.75vw,1.55rem); }
+}
+@media (min-width: 47.501rem) and (max-width: 59.999rem) {
+  .extension-card[data-tool="dynamics"] { grid-column: 1 / -1; border-inline-start: 0; border-top: 1px solid var(--rule); }
+}
 
 [data-page="home"] .start-band { border-top: 0; background: var(--paper); }
 [data-page="home"] .start-inner {
