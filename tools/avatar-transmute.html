@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="アバターの診断・軽量化・VRM 0.x / 1.0 変換を行う Unity Editor 拡張。">
+  <meta name="description" content="VRChat向けアバターの外観・表情・揺れものを確認しながら、UnityからVRM 0.x／1.0に書き出すエディター拡張。">
   <meta name="theme-color" content="#08080a">
   <title>Avatar Transmute — SHIKI Avatar Tools</title>
   <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css">
-  <script src="../assets/js/translations.js?v=manuka-1" defer></script>
+  <script src="../assets/js/translations.js?v=transmute-product-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
 
@@ -70,7 +70,7 @@
         <div>
           <div class="tool-meta"><img class="tool-glyph" src="../assets/svg/avatar-transmute.svg" alt="" width="48" height="48"><span data-i18n="beta" class="beta">β版</span></div>
           <h1 id="page-title">Avatar Transmute</h1>
-          <p data-i18n="detail_lead" class="lede">診断から軽量化、VRM 出力まで。アバターの変換作業をひとつの流れで進められます。</p>
+          <p data-i18n="detail_lead" class="lede">VRChat向けに作ったアバターを、UnityからVRMへ。見た目や表情、揺れものを確認しながら、VRM 0.x／1.0に書き出せます。</p>
           <div class="actions">
             <a class="btn btn-primary" href="../install.html"><svg class="icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="../assets/svg/icons.svg#download"></use></svg><span data-i18n="nav_install">VCC に追加</span></a>
             <a class="btn btn-secondary" href="../docs/avatar-transmute.html"><svg class="icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="../assets/svg/icons.svg#book"></use></svg><span data-i18n="button_docs">使い方を見る</span></a>
@@ -108,15 +108,30 @@
       <figcaption class="comparison-credit"><a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
     </figure>
   </section>
+  <section class="wrap section workflow" aria-labelledby="transmute-features-title">
+    <div class="section-intro"><h2 id="transmute-features-title" data-i18n="transmute_features_title">アバターらしさを、次の環境へ。</h2></div>
+    <ul class="steps">
+      <li><h3 data-i18n="transmute_material_title">髪や衣装の質感を引き継ぐ</h3><p data-i18n="transmute_material_body">lilToonの色やテクスチャをMToon向けに変換します。照明への反応や輪郭など、見え方はシェーダーとVRMビューアによって変わります。</p></li>
+      <li><h3 data-i18n="transmute_expression_title">表情を割り当てて確かめる</h3><p data-i18n="transmute_expression_body">まばたきや口の形を自動割り当てし、BlendShapeの表情をプレビューして調整できます。</p></li>
+      <li><h3 data-i18n="transmute_motion_title">髪や衣装の揺れを移す</h3><p data-i18n="transmute_motion_body">対応するPhysBoneとコライダーをVRMのSpringBone設定へ変換します。変換後は利用先のビューアで揺れ方や当たり判定を確認できます。</p></li>
+    </ul>
+  </section>
   <section class="wrap section workflow" aria-labelledby="flow-title">
-    <div class="section-intro"><h2 data-i18n="product_workflow" id="flow-title">基本のワークフロー</h2></div>
+    <div class="section-intro"><h2 data-i18n="transmute_workflow_title" id="flow-title">Unityで確認して、そのまま書き出し</h2></div>
     <ol class="steps">
-      <li><h3 data-i18n="step1">アバターを診断</h3><p data-i18n="step1_body">元のアバターと衣装、表情、揺れ物の状態を確認します。</p></li><li><h3 data-i18n="step2">必要な軽量化を選択</h3><p data-i18n="step2_body">メッシュや隠れ面の処理を設定し、変換結果をプレビューします。</p></li><li><h3 data-i18n="step3">変換して検証</h3><p data-i18n="step3_body">用途に合わせて VRM 0.x / 1.0 を出力し、マテリアル・表情・ボーンの動作を確認します。</p></li>
+      <li><h3 data-i18n="transmute_source_title">今使っているアバターから始める</h3><p data-i18n="transmute_source_body">Unity上で対象を選び、書き出し前に構成を診断します。Modular Avatarでセットアップした衣装は、対応環境でNDMFによる前処理を経て書き出せます。</p></li>
+      <li><h3 data-i18n="transmute_preview_title">変換設定をプレビューする</h3><p data-i18n="transmute_preview_body">表情の割り当てやマテリアルを確認し、必要に応じて調整します。自動割り当てを起点に、手作業を減らせます。</p></li>
+      <li><h3 data-i18n="transmute_export_title">利用先に合ったVRMを出力する</h3><p data-i18n="transmute_export_body">用途に合わせてVRM 0.xまたは1.0を選びます。書き出したファイルを利用先で開き、外観・表情・動きを確認します。</p></li>
     </ol>
     <aside class="note">
       <h3 data-i18n="detail_before">使う前に</h3>
-      <p data-i18n="detail_before_body">Unity 2022.3 のプロジェクトで利用します。β版の変換前にはプロジェクトをバックアップし、出力後に見た目と動作を確認してください。</p>
+      <p data-i18n="transmute_check_body">Unity 2022.3に対応しています。アバターを複製して処理するため、元のアバターを保持したまま書き出せます。対応しないシェーダーやPhysBoneの設定は、利用先のビューアで確認してください。</p>
       <a class="inline-link" href="../docs/avatar-transmute.html"><span data-i18n="button_docs">使い方を見る</span></a>
+    </aside>
+    <aside class="note">
+      <h3 data-i18n="transmute_opt_title">いまの軽量化フローにつなぐ</h3>
+      <p data-i18n="transmute_opt_body">Avatar Transmuteから独立パッケージのAvatar Dynamics Optimizer（ADO）を実行し、生成した軽量化コピーを書き出しに使えます。MeshiaやAvatar Optimizer（AAO）で処理を確定したアバターも入力にできます。Modular Avatarの未処理構成を軽量化する場合は、先にNDMFで処理を確定してください。</p>
+      <p data-i18n="transmute_distribution">現在VCCで配布しているのは1.0.0-beta.33です。上記のADO連携は次期版2.0.0-alpha.1の機能です。</p>
     </aside>
   </section>
   <section class="start-band" aria-labelledby="start-heading">
