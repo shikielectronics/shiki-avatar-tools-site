@@ -1,3 +1,6 @@
+/* Keep the comparison styled when its previous HTML is cached. */
+@import url("./avatar-comparison.css");
+
 /* Pixel Engineering theme, applied after the shared document layout. */
 
 @font-face {
