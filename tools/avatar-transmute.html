@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=engine-physics-1">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=export-benchmark-avatars-3" defer></script>
+  <script src="../assets/js/translations.js?v=export-benchmark-avatars-4" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -178,7 +178,6 @@
     <div class="section-intro">
       <h2 id="benchmark-title" data-i18n="benchmark_title">最適化されたエンジンによる高速なVRM出力</h2>
       <p class="muted" data-i18n="benchmark_method">Avatar Transmute 2.0.0では、VRM出力エンジンを見直しました。同じアバターの記録では、旧版の約45秒から3.606秒へ、出力時間が約92%短くなりました。</p>
-      <p class="muted" data-i18n="benchmark_under_five">Manuka、Linne、Yumekaの3体で、VRM 1.0の出力時間の中央値が5秒を切りました。</p>
     </div>
     <figure class="export-benchmark" aria-labelledby="benchmark-title" data-benchmark-max="50">
       <div class="export-benchmark__row export-benchmark__row--legacy" style="--export-ratio: 0.9">
@@ -223,7 +222,7 @@
         </div>
       </div>
       <div class="export-benchmark__scale" aria-hidden="true"><span>0 s</span><span>10 s</span><span>20 s</span><span>30 s</span><span>40 s</span><span>50 s</span></div>
-      <figcaption class="muted" data-i18n="benchmark_scope">旧版は1.0.0-beta.33の高速化前の概算です。V2の各バーは2.0.0-alpha.1で初回を除いた成功5試行の中央値です（Unity 2022.3.22f1、VRM 1.0、Modular Avatarの自動ベイクなし）。旧版とV2では測定手順が異なります。</figcaption>
+      <figcaption class="muted" data-i18n="benchmark_scope">旧版の値は、出力エンジンの高速化前に記録した概算です。2.0.0の各バーは、2.0.0-alpha.1で初回を除いた成功5試行の中央値です（Unity 2022.3.22f1、VRM 1.0、Modular Avatarの自動ベイクなし）。軽量化処理は実行せず、VRMを書き出す処理にかかった時間を計測しました。旧版とは測定手順が異なります。</figcaption>
     </figure>
   </section>
   <section class="start-band" aria-labelledby="start-heading">
