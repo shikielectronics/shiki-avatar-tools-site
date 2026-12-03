@@ -58,11 +58,15 @@
 }
 
 .export-benchmark__version {
+  margin: 0;
+  font: inherit;
+  font-weight: 700;
+}
+
+.export-benchmark > .export-benchmark__version {
   margin: 1.25rem 0 .75rem;
   padding-top: 1rem;
   border-top: 1px solid var(--rule);
-  font: inherit;
-  font-weight: 700;
 }
 
 .export-benchmark__identity {
