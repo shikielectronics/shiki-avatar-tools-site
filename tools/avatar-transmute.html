@@ -10,7 +10,7 @@
   <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; if (localStorage.getItem('shiki-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch {}</script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
-  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=cc0-walk-20261204">
+  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=compare-hint-position-20261204">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
   <script src="../assets/js/translations.js?v=avatar-copy-short-20261204" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
@@ -108,7 +108,6 @@
     <div class="comparison-copy">
       <h2 id="comparison-title" data-i18n="comparison_title">元の見た目に近づけるシェーダー変換</h2>
       <p class="lede" data-i18n="comparison_body">lilToonの色や質感設定をMToonへ自動変換し、元の印象に近づけます。特別な設定は不要です。同じポーズと照明で撮影したManukaで、髪・衣装・瞳の質感をお確かめください。</p>
-      <p class="comparison-hint" id="comparison-hint" data-i18n="comparison_hint" data-enhanced hidden>境界線をドラッグするか、矢印キーで動かしてください。</p>
       <h3 data-i18n="transmute_material_title">髪や衣装の質感を引き継ぐ</h3>
       <p class="muted" data-i18n="transmute_material_body">lilToonの多段影やリムをMToonで表現できる形に近似します。Poiyomi、UTS、Standard、URP Litの対応プロパティも読み取れます。見え方はシェーダーやビューアによって変わります。</p>
     </div>
@@ -124,6 +123,7 @@
           <span class="comparison-handle" data-enhanced hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 8l-4 4 4 4m6-8 4 4-4 4"/></svg></span>
         </div>
         <input class="comparison-range" type="range" min="0" max="100" value="50" data-i18n-label="comparison_control" aria-label="変換前の画像を表示する割合" aria-describedby="comparison-hint" data-enhanced hidden>
+        <p class="comparison-hint" id="comparison-hint" data-i18n="comparison_hint" data-enhanced hidden>境界線をドラッグするか、矢印キーで動かしてください。</p>
       </div>
       <figcaption class="comparison-credit"><a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
     </figure>

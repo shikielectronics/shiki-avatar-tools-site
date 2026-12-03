@@ -53,6 +53,23 @@
 .comparison-copy .lede { margin-top: .9rem; text-wrap: pretty; }
 :lang(ja) .comparison-copy .lede { word-break: auto-phrase; }
 .comparison-hint { margin-top: 1rem; color: var(--muted); font-size: .875rem; }
+.comparison-frame .comparison-hint {
+  position: absolute;
+  z-index: 3;
+  right: .65rem;
+  bottom: .65rem;
+  max-width: calc(100% - 1.3rem);
+  margin: 0;
+  padding: .4rem .55rem;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 2px;
+  color: #f4f4f5;
+  background: rgba(9, 9, 11, .94);
+  font-size: .75rem;
+  line-height: 1.45;
+  text-align: right;
+  pointer-events: none;
+}
 .comparison-frame {
   --split: 50%;
   position: relative;
