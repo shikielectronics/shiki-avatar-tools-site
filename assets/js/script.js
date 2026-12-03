@@ -25,7 +25,7 @@
     const label = translate(theme === 'dark' ? 'theme_light' : 'theme_dark');
     themeButton.setAttribute('aria-label', label);
     themeButton.title = label;
-    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#09090b' : '#f7f7f8';
+    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#050505' : '#f7f7f8';
   }
 
   function showGuide() {
@@ -65,6 +65,48 @@
     }
 
     document.dispatchEvent(new CustomEvent('shiki:languagechange', { detail: { locale } }));
+  }
+
+  const telemetry = document.querySelector('[data-telemetry]');
+  if (telemetry) {
+    const tablist = telemetry.querySelector('[data-telemetry-tabs]');
+    const tabs = [...tablist.querySelectorAll('button')];
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+
+    tablist.setAttribute('role', 'tablist');
+    tablist.dataset.i18nLabel = 'telemetry_tabs';
+    tabs.forEach((tab, index) => {
+      tab.setAttribute('role', 'tab');
+      panels[index].setAttribute('role', 'tabpanel');
+      panels[index].setAttribute('aria-labelledby', tab.id);
+      panels[index].tabIndex = 0;
+      tab.addEventListener('click', () => selectTab(index));
+      tab.addEventListener('keydown', event => {
+        const destinations = {
+          ArrowLeft: (index - 1 + tabs.length) % tabs.length,
+          ArrowRight: (index + 1) % tabs.length,
+          Home: 0,
+          End: tabs.length - 1,
+        };
+        if (!Object.hasOwn(destinations, event.key)) return;
+        event.preventDefault();
+        selectTab(destinations[event.key]);
+        tabs[destinations[event.key]].focus();
+      });
+    });
+
+    function selectTab(active, animate = true) {
+      tabs.forEach((tab, index) => {
+        const selected = active === index;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[index].hidden = !selected;
+        panels[index].toggleAttribute('data-switched', selected && animate);
+      });
+    }
+
+    selectTab(0, false);
+    tablist.hidden = false;
   }
 
   applyLanguage(readSetting('shiki-language'));
