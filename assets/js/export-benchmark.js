@@ -1,16 +1,21 @@
 (() => {
-  const value = document.querySelector('[data-benchmark-value]');
-  const fill = document.querySelector('[data-benchmark-fill]');
-  if (!value || !fill || !('IntersectionObserver' in window)) return;
+  const figure = document.querySelector('.export-benchmark');
+  if (!figure || !('IntersectionObserver' in window)) return;
 
-  const result = Number(value.textContent);
+  const rows = Array.from(figure.querySelectorAll('.export-benchmark__row'), (row) => {
+    const value = row.querySelector('[data-benchmark-value]');
+    return { row, value, result: Number(value.textContent) };
+  });
   const scale = 100;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const motionOff = () => reducedMotion.matches || document.documentElement.dataset.motion === 'off';
 
-  const render = (seconds) => {
-    value.textContent = seconds.toFixed(3);
-    fill.style.setProperty('--export-ratio', seconds / scale);
+  const render = (remaining) => {
+    for (const { row, value, result } of rows) {
+      const seconds = result + (scale - result) * remaining;
+      value.textContent = seconds.toFixed(3);
+      row.style.setProperty('--export-ratio', seconds / scale);
+    }
   };
 
   const observer = new IntersectionObserver(([entry]) => {
@@ -20,17 +25,17 @@
 
     const start = performance.now();
     const duration = 1500;
-    render(scale);
+    render(1);
     const tick = (now) => {
       const progress = Math.min((now - start) / duration, 1);
       if (progress === 1 || motionOff() || document.hidden) {
-        render(result);
+        render(0);
         return;
       }
-      render(result + (scale - result) * (1 - progress) ** 3);
+      render((1 - progress) ** 3);
       requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
-  }, { threshold: 0.3 });
-  observer.observe(value.closest('figure'));
+  }, { threshold: 0.25 });
+  observer.observe(figure);
 })();

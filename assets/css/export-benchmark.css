@@ -5,25 +5,29 @@
   background: var(--surface);
 }
 
-.export-benchmark figcaption {
-  display: grid;
-  gap: .25rem;
-  margin-bottom: 1rem;
+.export-benchmark__row + .export-benchmark__row { margin-top: 1rem; }
+
+.export-benchmark__reading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem 1rem;
+  margin-bottom: .35rem;
 }
 
 .export-benchmark__profile,
 .export-benchmark__scale,
-.export-benchmark__value,
-.export-benchmark__results dd { font-family: var(--mono); }
+.export-benchmark__value { font-family: var(--mono); }
 
 .export-benchmark__value {
-  font-size: clamp(2.8rem, 9vw, 5.5rem);
+  font-size: clamp(1.3rem, 4vw, 2rem);
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.15;
   font-variant-numeric: tabular-nums;
 }
 
-.export-benchmark__value small { font-size: .45em; }
+.export-benchmark__value small { font-size: .65em; }
 
 .export-benchmark__track {
   display: flex;
@@ -35,7 +39,7 @@
 .export-benchmark__fill {
   width: 100%;
   background: var(--ink);
-  transform: scaleX(var(--export-ratio, .00208));
+  transform: scaleX(var(--export-ratio));
   transform-origin: left;
 }
 
@@ -47,14 +51,4 @@
   white-space: nowrap;
 }
 
-.export-benchmark p { margin-block: 1rem; }
-.export-benchmark summary { cursor: pointer; width: fit-content; }
-.export-benchmark__results { margin: .75rem 0 0; }
-.export-benchmark__results div {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-block: .5rem;
-  border-top: 1px solid var(--rule);
-}
-.export-benchmark__results dd { margin: 0; }
+.export-benchmark figcaption { margin-top: 1rem; }
