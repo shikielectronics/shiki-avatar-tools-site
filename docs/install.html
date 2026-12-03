@@ -1,303 +1,179 @@
-<!-- Generated document shell. Edit Markdown in docs/markdown/ instead. -->
 <!doctype html>
-<html lang="ja" data-theme="dark">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#212121">
-    <meta name="description" content="SHIKI Avatar Tools。Unity 向けアバター制作ツールの概要、ニュース、ドキュメント、ライセンス、VCC インストール。">
-    <title>SHIKI Avatar Tools のインストール — SHIKI™</title>
-    <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <script src="../assets/js/translations.js" defer>
-    </script>
-    <script src="../assets/js/script.js" defer>
-    </script>
-  </head>
-  <body data-page="doc" data-doc-slug="install">
-    <a class="skip-link" href="#main">
-      <span data-i18n="skip" >本文へ移動</span>
-    </a>
-    <div class="cursor-glow" aria-hidden="true">
-    </div>
-    <aside class="sidebar" id="site-sidebar" aria-label="Site navigation">
-      <div class="sidebar-head">
-        <a class="brand" href="../index.html" aria-label="SHIKI Avatar Tools">
-          <img src="../assets/svg/shiki-logo.svg" alt="SHIKI Electronics">
-        </a>
-        <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="サイドバーを折りたたむ">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#sidebar"/>
-          </svg>
-        </button>
-      </div>
-      <nav class="side-nav" aria-label="Main navigation">
-        <a href="../index.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#home"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_overview" >概要</span>
-        </a>
-        <a href="../news.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#news"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_news" >ニュース</span>
-        </a>
-        <div class="nav-group" data-nav-group="products">
-          <button type="button" class="nav-disclosure" aria-controls="nav-products-items" aria-expanded="false" aria-label="Unity拡張">
-            <span class="nav-icon">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <use href="../assets/svg/icons.svg#cube"/>
-              </svg>
-            </span>
-            <span data-i18n="nav_products" >Unity拡張</span>
-            <svg class="nav-chevron" aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#down"/>
-            </svg>
-          </button>
-          <div class="nav-branch" id="nav-products-items" hidden>
-            <a href="../tools/avatar-transmute.html" class="nav-child" >
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#right"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_avatar_transmute" >Avatar Transmute</span>
-            </a>
-          </div>
-        </div>
-        <div class="nav-group" data-nav-group="docs">
-          <button type="button" class="nav-disclosure" aria-controls="nav-docs-items" aria-expanded="false" aria-label="ドキュメント">
-            <span class="nav-icon">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <use href="../assets/svg/icons.svg#book"/>
-              </svg>
-            </span>
-            <span data-i18n="nav_docs" >ドキュメント</span>
-            <svg class="nav-chevron" aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#down"/>
-            </svg>
-          </button>
-          <div class="nav-branch" id="nav-docs-items" hidden>
-            <a href="../docs.html" class="nav-child " >
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#book"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_docs_all" >一覧を見る</span>
-            </a>
-            <a href="../docs/install.html" class="nav-child" >
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#download"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_docs_install" >共通 / インストール</span>
-            </a>
-            <a href="../docs/avatar-transmute.html" class="nav-child">
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#book"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_docs_at" >Avatar Transmute</span>
-            </a>
-          </div>
-        </div>
-        <a href="../license.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#license"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_license" >ライセンス</span>
-        </a>
-        <a href="https://shikielectronics.github.io/vpm-repository/" class="install-nav" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#download"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_install" >VCC インストール</span>
-        </a>
-        <a href="../donate.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#heart"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_donate" >寄付</span>
-        </a>
-        <a href="../support.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#support"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_support" >サポート</span>
-        </a>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="製品に共通する VCC の導入手順">
+  <meta name="theme-color" content="#080809">
+  <title>SHIKI Avatar Tools のインストール</title>
+  <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
+  <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; } catch {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/translations.js" defer></script>
+  <script src="../assets/js/script.js" defer></script>
+
+  <script src="../assets/js/pixel-effects.js" defer></script>
+</head>
+<body data-page="docs_install">
+  <canvas class="site-field" data-pixel="ambient" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main"><span data-i18n="skip">本文へ移動</span></a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" aria-label="SHIKI Avatar Tools" href="../index.html"><img src="../assets/svg/shiki-header.svg" alt="" width="68" height="68"><span><span class="brand-detail">Avatar Tools</span></span></a>
+      <nav class="desktop-nav" data-i18n-label="nav_main" aria-label="メインナビゲーション">
+        <a class="nav-link" href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link is-active" href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="../support.html"><span data-i18n="nav_support">サポート</span></a>
       </nav>
-      <div class="sidebar-bottom">
-        <div class="settings-panel" id="settings-panel" hidden role="group" aria-label="Settings">
-          <div class="settings-heading">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#settings"/>
-            </svg>
-            <strong data-i18n="settings" >設定</strong>
-          </div>
-          <div class="lang-select-wrap">
-            <label for="language-select">
-              <span data-i18n="language" >言語</span>
-            </label>
-            <select id="language-select" aria-label="Language">
-              <option value="ja">JP</option>
-              <option value="ko">KR</option>
-              <option value="zh-CN">CN</option>
-              <option value="zh-TW">CN-TW</option>
-              <option value="en">EN</option>
-            </select>
-          </div>
-          <div class="theme-row">
-            <span>
-              <span data-i18n="appearance" >表示</span>
-            </span>
-            <button class="scene-toggle" id="theme-toggle" type="button" aria-label="ライトテーマに切り替える" aria-pressed="true">
-              <span class="toggle-sky toggle-sky-day">
-              </span>
-              <span class="toggle-sky toggle-sky-night">
-              </span>
-              <span class="toggle-cloud">
-              </span>
-              <span class="toggle-stars">
-              </span>
-              <span class="toggle-orb">
-                <svg class="orb-sun" aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#sun"/>
-                </svg>
-                <svg class="orb-moon" aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#moon"/>
-                </svg>
-              </span>
-            </button>
-          </div>
-        </div>
-        <button type="button" class="settings-button" id="settings-button" aria-controls="settings-panel" aria-expanded="false" aria-label="設定を開く">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#settings"/>
-          </svg>
-          <span data-i18n="settings" >設定</span>
+      <div class="header-controls">
+        <label class="locale-control" data-enhanced hidden>
+          <span data-i18n="language" class="sr-only">言語</span>
+          <select id="language-select">
+            <option value="ja" lang="ja">日本語</option>
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="zh-CN" lang="zh-CN">简体中文</option>
+            <option value="zh-TW" lang="zh-TW">繁體中文</option>
+          </select>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#down"></use></svg>
+        </label>
+        <button id="theme-toggle" class="icon-button theme-toggle" type="button" data-i18n-label="theme_dark" aria-label="ダークテーマに切り替える" data-enhanced hidden>
+          <span class="when-light"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#moon"></use></svg></span><span class="when-dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#sun"></use></svg></span>
         </button>
+        <button id="motion-toggle" class="icon-button motion-toggle" type="button" aria-label="アニメーションを一時停止" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+        <a class="btn btn-primary header-install" href="../install.html" ><span data-i18n="top_install">VCC に追加</span></a>
+        <details class="mobile-menu">
+          <summary class="icon-button" data-i18n-label="menu" aria-label="メニュー"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#menu"></use></svg></summary>
+          <nav data-i18n-label="nav_main" aria-label="メインナビゲーション">
+            <a class="nav-link" href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link is-active" href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+            <a class="nav-link" href="../install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+          </nav>
+        </details>
       </div>
-    </aside>
-    <div class="page-shell">
-      <header class="topbar">
-        <button class="mobile-menu-button" id="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="メニューを開く">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#menu"/>
-          </svg>
-        </button>
-        <span class="topbar-path">SHIKI™ <span>/</span> DOCUMENTATION</span>
-        <div class="topbar-tools">
-          <a class="topbar-action" href="https://shikielectronics.github.io/vpm-repository/">
-            <span data-i18n="top_install" >VCC に追加</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#external"/>
-            </svg>
-          </a>
-        </div>
-      </header>
-      <main id="main">
-        <section class="page-section markdown-page">
-          <div class="markdown-header">
-            <a class="inline-link" href="../docs.html">← <span data-i18n="nav_docs_all">一覧を見る</span>
-            </a>
-          </div>
-          <article class="markdown-body" data-doc-locale="ja">
-<h1>SHIKI Avatar Tools のインストール</h1>
-<p>製品に共通する VCC の導入手順</p>
-<h2>リポジトリを追加</h2>
-<p>VCC をインストールした PC で、SHIKI のパッケージリポジトリを追加します。ボタンで開けない場合は URL を手動で登録できます。</p>
-<p><a href="https://shikielectronics.github.io/vpm-repository/">VCC インストールページを開く</a></p>
-<h2>プロジェクトに追加</h2>
-<p>VCC の Manage Project を開き、利用する SHIKI Avatar Tools のパッケージを選んで追加します。Unity の対応バージョンは各製品のガイドで確認してください。</p>
-<h2>β版を表示する</h2>
-<p>β版が見えない場合は Settings → Packages → Show Pre-Release Packages を有効にしてください。</p>
-<h2>Avatar Transmute</h2>
-<p><a href="./avatar-transmute.html">ドキュメントを開く</a></p>
-</article>
-<article class="markdown-body" data-doc-locale="ko" hidden>
-<h1>SHIKI Avatar Tools 설치</h1>
-<p>모든 제품에 공통인 VCC 설치 방법</p>
-<h2>저장소 추가</h2>
-<p>VCC가 설치된 PC에서 SHIKI 패키지 저장소를 추가하세요. 버튼이 열리지 않으면 URL을 직접 등록할 수 있습니다.</p>
-<p><a href="https://shikielectronics.github.io/vpm-repository/">VCC 설치 페이지 열기</a></p>
-<h2>프로젝트에 추가</h2>
-<p>VCC의 Manage Project에서 사용할 패키지를 선택해 추가하세요. Unity 버전은 각 제품 가이드를 확인하세요.</p>
-<h2>베타 버전 표시</h2>
-<p>베타 패키지가 보이지 않으면 Settings → Packages → Show Pre-Release Packages를 켜세요.</p>
-<h2>Avatar Transmute</h2>
-<p><a href="./avatar-transmute.html">문서 열기</a></p>
-</article>
-<article class="markdown-body" data-doc-locale="zh-CN" hidden>
-<h1>安装 SHIKI Avatar Tools</h1>
-<p>各产品通用的 VCC 安装步骤</p>
-<h2>添加软件源</h2>
-<p>在已安装 VCC 的电脑上添加 SHIKI 软件源。若按钮无法打开，可手动输入 URL。</p>
-<p><a href="https://shikielectronics.github.io/vpm-repository/">打开 VCC 安装页面</a></p>
-<h2>添加到项目</h2>
-<p>在 VCC 的 Manage Project 中选择并添加所需软件包。请查看各产品指南了解支持的 Unity 版本。</p>
-<h2>显示测试版</h2>
-<p>如果找不到测试版，请开启 Settings → Packages → Show Pre-Release Packages。</p>
-<h2>Avatar Transmute</h2>
-<p><a href="./avatar-transmute.html">打开文档</a></p>
-</article>
-<article class="markdown-body" data-doc-locale="zh-TW" hidden>
-<h1>安裝 SHIKI Avatar Tools</h1>
-<p>各產品共通的 VCC 安裝步驟</p>
-<h2>加入套件庫</h2>
-<p>在已安裝 VCC 的電腦上加入 SHIKI 套件庫。若按鈕無法開啟，可手動輸入 URL。</p>
-<p><a href="https://shikielectronics.github.io/vpm-repository/">開啟 VCC 安裝頁面</a></p>
-<h2>加入專案</h2>
-<p>在 VCC 的 Manage Project 中選擇並加入所需套件。請參閱各產品指南確認支援的 Unity 版本。</p>
-<h2>顯示測試版</h2>
-<p>若找不到測試版，請開啟 Settings → Packages → Show Pre-Release Packages。</p>
-<h2>Avatar Transmute</h2>
-<p><a href="./avatar-transmute.html">開啟文件</a></p>
-</article>
-<article class="markdown-body" data-doc-locale="en" hidden>
-<h1>Install SHIKI Avatar Tools</h1>
-<p>VCC setup shared by all products</p>
-<h2>Add the repository</h2>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page guide-page" tabindex="-1">
+  <div class="breadcrumb"><a href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a></div>
+  <div class="guide-grid">
+    <header class="guide-heading">
+      <div data-doc-locale="ja">
+        <h1>SHIKI Avatar Tools のインストール</h1>
+        <p class="lede">製品に共通する VCC の導入手順</p>
+      </div>
+      <div data-doc-locale="ko" hidden>
+        <h1>SHIKI Avatar Tools 설치</h1>
+        <p class="lede">모든 제품에 공통인 VCC 설치 방법</p>
+      </div>
+      <div data-doc-locale="zh-CN" hidden>
+        <h1>安装 SHIKI Avatar Tools</h1>
+        <p class="lede">各产品通用的 VCC 安装步骤</p>
+      </div>
+      <div data-doc-locale="zh-TW" hidden>
+        <h1>安裝 SHIKI Avatar Tools</h1>
+        <p class="lede">各產品共通的 VCC 安裝步驟</p>
+      </div>
+      <div data-doc-locale="en" hidden>
+        <h1>Install SHIKI Avatar Tools</h1>
+        <p class="lede">VCC setup shared by all products</p>
+      </div>
+    </header>
+    <nav class="guide-toc" aria-labelledby="toc-title">
+      <p data-i18n="toc" id="toc-title">このページ</p>
+      <ul>
+        <li><a href="#repository"><span data-i18n="common_repo_title">リポジトリを追加</span></a></li>
+        <li><a href="#project"><span data-i18n="common_project_title">プロジェクトに追加</span></a></li>
+        <li><a href="#beta"><span data-i18n="common_beta_title">β版を表示する</span></a></li>
+        <li><a href="#avatar-transmute"><span data-i18n="nav_docs_at">Avatar Transmute</span></a></li>
+      </ul>
+    </nav>
+    <div class="guide-content">
+<!-- guide:start -->
+<article class="markdown-body" lang="en" data-doc-locale="en" hidden>
+<h2 data-topic="repository">Add the repository</h2>
 <p>On a PC with VCC installed, add the SHIKI package repository. If the button does not open, enter the URL manually.</p>
 <p><a href="https://shikielectronics.github.io/vpm-repository/">Open VCC installation page</a></p>
-<h2>Add to a project</h2>
+<h2 data-topic="project">Add to a project</h2>
 <p>In VCC Manage Project, select and add the package you need. Check each product guide for supported Unity versions.</p>
-<h2>Show beta versions</h2>
+<h2 data-topic="beta">Show beta versions</h2>
 <p>If you cannot see beta packages, enable Settings → Packages → Show Pre-Release Packages.</p>
-<h2>Avatar Transmute</h2>
+<h2 data-topic="avatar-transmute">Avatar Transmute</h2>
 <p><a href="./avatar-transmute.html">Open guide</a></p>
 </article>
-        </section>
-      </main>
-      <footer class="footer">
-        <span class="footer-brand">SHIKI™</span>
-        <span>© 2026 zukki</span>
-        <a href="#main">
-          <span data-i18n="back_top" >ページの先頭へ</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#up"/>
-          </svg>
-        </a>
-      </footer>
+<article class="markdown-body" lang="ja" data-doc-locale="ja">
+<h2 id="repository" data-topic="repository">リポジトリを追加</h2>
+<p>VCC をインストールした PC で、SHIKI のパッケージリポジトリを追加します。ボタンで開けない場合は URL を手動で登録できます。</p>
+<p><a href="https://shikielectronics.github.io/vpm-repository/">VCC インストールページを開く</a></p>
+<h2 id="project" data-topic="project">プロジェクトに追加</h2>
+<p>VCC の Manage Project を開き、利用する SHIKI Avatar Tools のパッケージを選んで追加します。Unity の対応バージョンは各製品のガイドで確認してください。</p>
+<h2 id="beta" data-topic="beta">β版を表示する</h2>
+<p>β版が見えない場合は Settings → Packages → Show Pre-Release Packages を有効にしてください。</p>
+<h2 id="avatar-transmute" data-topic="avatar-transmute">Avatar Transmute</h2>
+<p><a href="./avatar-transmute.html">ドキュメントを開く</a></p>
+</article>
+<article class="markdown-body" lang="ko" data-doc-locale="ko" hidden>
+<h2 data-topic="repository">저장소 추가</h2>
+<p>VCC가 설치된 PC에서 SHIKI 패키지 저장소를 추가하세요. 버튼이 열리지 않으면 URL을 직접 등록할 수 있습니다.</p>
+<p><a href="https://shikielectronics.github.io/vpm-repository/">VCC 설치 페이지 열기</a></p>
+<h2 data-topic="project">프로젝트에 추가</h2>
+<p>VCC의 Manage Project에서 사용할 패키지를 선택해 추가하세요. Unity 버전은 각 제품 가이드를 확인하세요.</p>
+<h2 data-topic="beta">베타 버전 표시</h2>
+<p>베타 패키지가 보이지 않으면 Settings → Packages → Show Pre-Release Packages를 켜세요.</p>
+<h2 data-topic="avatar-transmute">Avatar Transmute</h2>
+<p><a href="./avatar-transmute.html">문서 열기</a></p>
+</article>
+<article class="markdown-body" lang="zh-CN" data-doc-locale="zh-CN" hidden>
+<h2 data-topic="repository">添加软件源</h2>
+<p>在已安装 VCC 的电脑上添加 SHIKI 软件源。若按钮无法打开，可手动输入 URL。</p>
+<p><a href="https://shikielectronics.github.io/vpm-repository/">打开 VCC 安装页面</a></p>
+<h2 data-topic="project">添加到项目</h2>
+<p>在 VCC 的 Manage Project 中选择并添加所需软件包。请查看各产品指南了解支持的 Unity 版本。</p>
+<h2 data-topic="beta">显示测试版</h2>
+<p>如果找不到测试版，请开启 Settings → Packages → Show Pre-Release Packages。</p>
+<h2 data-topic="avatar-transmute">Avatar Transmute</h2>
+<p><a href="./avatar-transmute.html">打开文档</a></p>
+</article>
+<article class="markdown-body" lang="zh-TW" data-doc-locale="zh-TW" hidden>
+<h2 data-topic="repository">加入套件庫</h2>
+<p>在已安裝 VCC 的電腦上加入 SHIKI 套件庫。若按鈕無法開啟，可手動輸入 URL。</p>
+<p><a href="https://shikielectronics.github.io/vpm-repository/">開啟 VCC 安裝頁面</a></p>
+<h2 data-topic="project">加入專案</h2>
+<p>在 VCC 的 Manage Project 中選擇並加入所需套件。請參閱各產品指南確認支援的 Unity 版本。</p>
+<h2 data-topic="beta">顯示測試版</h2>
+<p>若找不到測試版，請開啟 Settings → Packages → Show Pre-Release Packages。</p>
+<h2 data-topic="avatar-transmute">Avatar Transmute</h2>
+<p><a href="./avatar-transmute.html">開啟文件</a></p>
+</article>
+<!-- guide:end -->
     </div>
-  </body>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="footer-field" aria-hidden="true">
+      <canvas data-pixel="horizon"></canvas>
+      <img src="../assets/svg/shiki-logo.svg" alt="" width="800" height="480">
+    </div>
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="brand" href="../index.html"><img src="../assets/svg/favicon.svg" alt="" width="24" height="30"><span>SHIKI <span class="brand-detail">Avatar Tools</span></span></a>
+        <nav data-i18n-label="nav_footer" aria-label="フッターナビゲーション">
+          <a href="../tools/avatar-transmute.html"><span data-i18n="nav_avatar_transmute">Avatar Transmute</span></a>
+<a href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+<a href="../install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+<a href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+<a href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+<a href="../license.html"><span data-i18n="nav_license">ライセンス</span></a>
+<a href="../donate.html"><span data-i18n="nav_donate">寄付</span></a>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <small>© 2026 zukki</small>
+        <a href="#main"><span data-i18n="back_top">ページの先頭へ</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

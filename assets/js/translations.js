@@ -591,3 +591,62 @@ window.SHIKI_TRANSLATIONS = {
     "vpm_step3": "Add the tool from Manage Project."
   }
 };
+// Site interface copy. Product and guide copy remain in the original dictionaries.
+const siteCopy = {
+  nav_tools: ['ツール', 'Tools', '도구', '工具', '工具'],
+  nav_main: ['メインナビゲーション', 'Main navigation', '주 메뉴', '主导航', '主導覽'],
+  nav_footer: ['フッターナビゲーション', 'Footer navigation', '하단 메뉴', '页脚导航', '頁尾導覽'],
+  menu: ['メニュー', 'Menu', '메뉴', '菜单', '選單'],
+  theme_light: ['ライトテーマに切り替える', 'Switch to light theme', '라이트 테마로 전환', '切换至浅色主题', '切換至淺色主題'],
+  theme_dark: ['ダークテーマに切り替える', 'Switch to dark theme', '다크 테마로 전환', '切换至深色主题', '切換至深色主題'],
+  hero_first: ['アバター制作を、', 'Make avatars', '아바타 제작을', '让虚拟形象制作', '讓虛擬角色製作'],
+  hero_second: ['もっと自由に。', 'your way.', '더 자유롭게.', '更自由。', '更自由。'],
+  hero_body: ['VRChat 向けアバターの診断・軽量化・VRM 変換から衣装のセットアップまで。Unity での制作を支える拡張ツールです。', 'Unity Editor tools for inspecting, optimizing and converting VRChat avatars to VRM, and adapting outfits to fit them.', 'VRChat 아바타 진단, 최적화, VRM 변환부터 의상 설정까지 지원하는 Unity 에디터 확장 도구입니다.', '从 VRChat 虚拟形象检查、优化和 VRM 转换，到服装适配，这些 Unity 编辑器扩展可辅助创作。', '從 VRChat 虛擬角色檢查、最佳化和 VRM 轉換，到服裝適配，這些 Unity 編輯器擴充工具可協助創作。'],
+  explore_tools: ['ツールを見る', 'Explore the tools', '도구 살펴보기', '浏览工具', '瀏覽工具'],
+  tools_heading: ['Unity 拡張ツール', 'Tools for Unity', 'Unity 확장 도구', 'Unity 扩展工具', 'Unity 擴充工具'],
+  topology_caption: ['アバターのメッシュ構造を表現したイメージ', 'Concept illustration of avatar mesh topology', '아바타 메시 구조를 표현한 콘셉트 이미지', '虚拟形象网格拓扑概念图', '虛擬角色網格拓撲概念圖'],
+  beta: ['β版', 'Beta', '베타', '测试版', '測試版'],
+  coming_soon: ['詳細ページは準備中', 'Product page in preparation', '제품 페이지 준비 중', '产品页面准备中', '產品頁面準備中'],
+  start_heading: ['Unity プロジェクトに追加する', 'Add to a Unity project', 'Unity 프로젝트에 추가하기', '添加到 Unity 项目', '加入 Unity 專案'],
+  release_notes: ['配布・バージョン情報', 'Packages and versions', '패키지 및 버전 정보', '软件包与版本', '套件與版本'],
+  gallery_heading: ['実際の画面で見る', 'Inside the editor', '에디터 화면 살펴보기', '查看编辑器界面', '查看編輯器畫面'],
+  gallery_body: ['タブを切り替えると、Avatar Transmute の各機能を Unity Editor の実画面で確認できます。', 'Select a tab to see how each feature looks in the Unity Editor.', '탭을 선택해 Unity 에디터에서 각 기능의 실제 화면을 확인할 수 있습니다.', '切换标签页即可查看各功能在 Unity 编辑器内的实际界面。', '切換分頁即可查看各功能在 Unity 編輯器內的實際畫面。'],
+  screen_setup: ['出力前の確認', 'Export checklist', '내보내기 전 확인', '导出前检查', '匯出前檢查'],
+  screen_setup_body: ['変換前に、出力に必要な設定とアバターの構成を確認できます。', 'Review the avatar setup and required settings before exporting.', '내보내기 전에 아바타 구성과 필수 설정을 확인합니다.', '导出前检查虚拟形象的结构和必需设置。', '匯出前檢查虛擬角色的結構和必要設定。'],
+  screen_reduce: ['ポリゴン削減', 'Polygon reduction', '폴리곤 축소', '多边形减面', '多邊形減面'],
+  screen_reduce_body: ['目標ポリゴン数を設定し、Scene ビューで軽量化結果を確認できます。', 'Set a polygon target and preview the result in the Scene view.', '목표 폴리곤 수를 지정하고 Scene 뷰에서 결과를 미리 봅니다.', '设定目标多边形数，在 Scene 视图中预览减面结果。', '設定目標多邊形數，在 Scene 檢視中預覽減面結果。'],
+  screen_expr: ['表情', 'Expressions', '표정', '表情', '表情'],
+  screen_expr_body: ['VRM に出力する表情に使う BlendShape と、その値を確認できます。', 'Review which BlendShapes and weights are assigned to exported VRM expressions.', 'VRM 표정에 할당된 BlendShape와 값을 확인합니다.', '查看用于 VRM 表情的 BlendShape 及其权重。', '查看用於 VRM 表情的 BlendShape 及其權重。'],
+  screen_mat: ['マテリアル', 'Materials', '머티리얼', '材质', '材質'],
+  screen_mat_body: ['MToon への変換やマテリアルの統合設定を確認できます。', 'Review MToon conversion and material merge settings.', 'MToon 변환과 머티리얼 병합 설정을 확인합니다.', '查看 MToon 转换和材质合并设置。', '查看 MToon 轉換和材質合併設定。'],
+  screen_physics: ['揺れ物とコライダー', 'Physics and colliders', '흔들리는 파츠와 콜라이더', '物理与碰撞体', '物理與碰撞體'],
+  screen_physics_body: ['PhysBone から変換する揺れ物やコライダーの設定を確認できます。', 'Review settings for converting PhysBone dynamics and colliders.', 'PhysBone에서 변환할 흔들리는 파츠와 콜라이더 설정을 확인합니다.', '查看从 PhysBone 转换动态部件和碰撞体的设置。', '查看從 PhysBone 轉換動態部件和碰撞體的設定。'],
+  zoom: ['画像を拡大', 'Enlarge image', '이미지 확대', '放大图片', '放大圖片'],
+  close: ['閉じる', 'Close', '닫기', '关闭', '關閉'],
+  image_error: ['画像を表示できませんでした。', 'The image could not be displayed.', '이미지를 표시할 수 없습니다.', '无法显示图片。', '無法顯示圖片。'],
+  toc: ['このページ', 'On this page', '이 페이지', '本页内容', '本頁內容'],
+  docs_search: ['ドキュメントを検索', 'Search documentation', '문서 검색', '搜索文档', '搜尋文件'],
+  docs_clear: ['検索をクリア', 'Clear search', '검색 지우기', '清除搜索', '清除搜尋'],
+  docs_empty: ['一致するガイドが見つかりません。別の語句で検索してください。', 'No guides match. Try another search term.', '일치하는 문서가 없습니다. 다른 검색어를 입력하세요.', '未找到匹配的指南。请尝试其他关键词。', '找不到相符的指南。請嘗試其他關鍵字。'],
+  docs_result_single: ['1 件のガイド', '1 guide', '가이드 1개', '1 篇指南', '1 篇指南'],
+  docs_results: ['{count} 件のガイド', '{count} guides', '가이드 {count}개', '{count} 篇指南', '{count} 篇指南'],
+  support_docs: ['使い方をドキュメントで確認する', 'Find answers in the documentation', '문서에서 사용 방법 확인하기', '在文档中查找使用方法', '在文件中查找使用方式'],
+  product_workflow: ['基本のワークフロー', 'The workflow', '기본 작업 흐름', '基本工作流程', '基本工作流程']
+};
+['ja', 'en', 'ko', 'zh-CN', 'zh-TW'].forEach((locale, index) => {
+  Object.entries(siteCopy).forEach(([key, values]) => {
+    window.SHIKI_TRANSLATIONS[locale][key] = values[index];
+  });
+});
+const editorialCopy = {
+  not_found_title: ['ページが見つかりません', 'Page not found', '페이지를 찾을 수 없습니다', '找不到页面', '找不到頁面'],
+  not_found_body: ['ホームやドキュメントから目的のページを探せます。', 'Find the tool or guide you need from the home page or documentation.', '홈이나 문서에서 필요한 페이지를 찾아보세요.', '从首页或文档查找所需的页面。', '從首頁或文件尋找所需的頁面。'],
+  motion_resume: ['アニメーションを再開', 'Resume animation', '애니메이션 다시 시작', '继续动画', '繼續動畫'],
+  motion_pause: ['アニメーションを一時停止', 'Pause animation', '애니메이션 일시 정지', '暂停动画', '暫停動畫'],
+  installation: ['インストール', 'Install', '설치', '安装', '安裝'],
+};
+['ja', 'en', 'ko', 'zh-CN', 'zh-TW'].forEach((locale, index) => {
+  Object.entries(editorialCopy).forEach(([key, values]) => {
+    window.SHIKI_TRANSLATIONS[locale][key] = values[index];
+  });
+});

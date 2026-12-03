@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Omni Fitter を使い始めるための基本ガイド">
+  <meta name="theme-color" content="#080809">
+  <title>Omni Fitter ガイド — SHIKI Avatar Tools</title>
+  <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
+  <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; } catch {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/translations.js" defer></script>
+  <script src="../assets/js/script.js" defer></script>
+
+  <script src="../assets/js/pixel-effects.js" defer></script>
+</head>
+<body data-page="docs_omni">
+  <canvas class="site-field" data-pixel="ambient" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main"><span data-i18n="skip">本文へ移動</span></a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" aria-label="SHIKI Avatar Tools" href="../index.html"><img src="../assets/svg/shiki-header.svg" alt="" width="68" height="68"><span><span class="brand-detail">Avatar Tools</span></span></a>
+      <nav class="desktop-nav" data-i18n-label="nav_main" aria-label="メインナビゲーション">
+        <a class="nav-link" href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link is-active" href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+      </nav>
+      <div class="header-controls">
+        <label class="locale-control" data-enhanced hidden>
+          <span data-i18n="language" class="sr-only">言語</span>
+          <select id="language-select">
+            <option value="ja" lang="ja">日本語</option>
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="zh-CN" lang="zh-CN">简体中文</option>
+            <option value="zh-TW" lang="zh-TW">繁體中文</option>
+          </select>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#down"></use></svg>
+        </label>
+        <button id="theme-toggle" class="icon-button theme-toggle" type="button" data-i18n-label="theme_dark" aria-label="ダークテーマに切り替える" data-enhanced hidden>
+          <span class="when-light"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#moon"></use></svg></span><span class="when-dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#sun"></use></svg></span>
+        </button>
+        <button id="motion-toggle" class="icon-button motion-toggle" type="button" aria-label="アニメーションを一時停止" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+        <a class="btn btn-primary header-install" href="../install.html" ><span data-i18n="top_install">VCC に追加</span></a>
+        <details class="mobile-menu">
+          <summary class="icon-button" data-i18n-label="menu" aria-label="メニュー"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#menu"></use></svg></summary>
+          <nav data-i18n-label="nav_main" aria-label="メインナビゲーション">
+            <a class="nav-link" href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link is-active" href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+            <a class="nav-link" href="../install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page guide-page" tabindex="-1">
+  <div class="breadcrumb"><a href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a></div>
+  <div class="guide-grid">
+    <header class="guide-heading">
+      <div data-doc-locale="ja"><h1>Omni Fitter</h1><p class="lede">導入と衣装フィットの基本手順</p></div>
+      <div data-doc-locale="en" hidden><h1>Omni Fitter</h1><p class="lede">Installation and outfit fitting guide</p></div>
+      <div lang="ko" data-doc-locale="ko" hidden><h1>Omni Fitter</h1><p class="lede">설치와 의상 맞춤 가이드</p></div>
+      <div lang="zh-CN" data-doc-locale="zh-CN" hidden><h1>Omni Fitter</h1><p class="lede">安装与服装适配指南</p></div>
+      <div lang="zh-TW" data-doc-locale="zh-TW" hidden><h1>Omni Fitter</h1><p class="lede">安裝與服裝適配指南</p></div>
+    </header>
+    <nav class="guide-toc" aria-labelledby="toc-title">
+      <p data-i18n="toc" id="toc-title">このページ</p>
+      <ul>
+        <li><a href="#installation"><span data-i18n="installation">インストール</span></a></li>
+        <li><a href="#workflow"><span data-i18n="product_workflow">基本のワークフロー</span></a></li>
+      </ul>
+    </nav>
+    <div class="guide-content">
+<!-- guide:start -->
+<article class="markdown-body" lang="en" data-doc-locale="en" hidden>
+<h2 data-topic="installation">Install</h2>
+<ol>
+<li>Add Modular Avatar, your target avatar, and the outfit to a Unity 2022.3 project for VRChat.</li>
+<li>For the UPM edition, extract the ZIP and choose its package.json through Add package from disk. For the UnityPackage edition, import the unitypackage in Unity. Choose one installation method.</li>
+<li>Open Tools → SHIKI Avatar Tools → Omni Fitter in Unity.</li>
+</ol>
+<h2 data-topic="workflow">Workflow</h2>
+<ol>
+<li>Select the Modular Avatar outfit prefab and target avatar. You can also select the avatar the outfit was originally made for.</li>
+<li>Run automatic fitting and validation to fit the outfit to the target’s bones and surface.</li>
+<li>Check the fit and motion in the preview, then review the resulting prefab and diagnostic report.</li>
+</ol>
+</article>
+<article class="markdown-body" lang="ja" data-doc-locale="ja">
+<h2 id="installation" data-topic="installation">インストール</h2>
+<ol>
+<li>VRChat 用の Unity 2022.3 プロジェクトに、Modular Avatar、対象アバター、衣装を導入します。</li>
+<li>UPM 版は ZIP を展開し、Unity Package Manager の「Add package from disk」で package.json を選びます。UnityPackage 版は .unitypackage を Unity でインポートします。導入方法はどちらか一方を選んでください。</li>
+<li>Unity の「Tools → SHIKI Avatar Tools → Omni Fitter」を開きます。</li>
+</ol>
+<h2 id="workflow" data-topic="workflow">基本のワークフロー</h2>
+<ol>
+<li>MA 衣装 Prefab と着せたいアバターを指定します。衣装の対応元アバターも指定できます。</li>
+<li>「自動フィット・検証・MA衣装を保存」を押して、骨と体表へのフィットを行います。</li>
+<li>プレビューで衣装の形状と追従を確認し、生成した Prefab と診断レポートを確認してください。</li>
+</ol>
+</article>
+<article class="markdown-body" lang="ko" data-doc-locale="ko" hidden>
+<h2 data-topic="installation">설치</h2>
+<ol>
+<li>VRChat용 Unity 2022.3 프로젝트에 Modular Avatar, 대상 아바타, 의상을 추가합니다.</li>
+<li>UPM 버전은 ZIP을 풀고 Unity Package Manager의 Add package from disk에서 package.json을 선택합니다. UnityPackage 버전은 .unitypackage를 Unity에 가져옵니다. 두 방법 중 하나를 선택하세요.</li>
+<li>Unity에서 Tools → SHIKI Avatar Tools → Omni Fitter를 엽니다.</li>
+</ol>
+<h2 data-topic="workflow">기본 작업 흐름</h2>
+<ol>
+<li>Modular Avatar 의상 프리팹과 대상 아바타를 지정합니다. 의상이 원래 지원하는 아바타도 지정할 수 있습니다.</li>
+<li>자동 맞춤 및 검증을 실행해 의상을 대상 아바타의 뼈와 표면에 맞춥니다.</li>
+<li>미리보기에서 의상의 형태와 움직임을 확인하고, 생성된 프리팹과 진단 보고서를 검토합니다.</li>
+</ol>
+</article>
+<article class="markdown-body" lang="zh-CN" data-doc-locale="zh-CN" hidden>
+<h2 data-topic="installation">安装</h2>
+<ol>
+<li>在 VRChat 用的 Unity 2022.3 项目中添加 Modular Avatar、目标虚拟形象和服装。</li>
+<li>使用 UPM 版时，解压 ZIP，在 Unity Package Manager 中选择 Add package from disk 并打开 package.json。使用 UnityPackage 版时，将 .unitypackage 导入 Unity。请选择一种方式。</li>
+<li>在 Unity 中打开 Tools → SHIKI Avatar Tools → Omni Fitter。</li>
+</ol>
+<h2 data-topic="workflow">基本工作流程</h2>
+<ol>
+<li>指定 Modular Avatar 服装预制件和目标虚拟形象，也可以指定服装原本支持的虚拟形象。</li>
+<li>运行自动适配和验证，让服装贴合目标的骨骼和体表。</li>
+<li>在预览中检查服装的外形与动作跟随，并查看生成的预制件和诊断报告。</li>
+</ol>
+</article>
+<article class="markdown-body" lang="zh-TW" data-doc-locale="zh-TW" hidden>
+<h2 data-topic="installation">安裝</h2>
+<ol>
+<li>在 VRChat 用的 Unity 2022.3 專案中加入 Modular Avatar、目標虛擬角色與服裝。</li>
+<li>使用 UPM 版時，解壓縮 ZIP，在 Unity Package Manager 選擇 Add package from disk 並開啟 package.json。使用 UnityPackage 版時，將 .unitypackage 匯入 Unity。請選擇其中一種方式。</li>
+<li>在 Unity 中開啟 Tools → SHIKI Avatar Tools → Omni Fitter。</li>
+</ol>
+<h2 data-topic="workflow">基本工作流程</h2>
+<ol>
+<li>指定 Modular Avatar 服裝預製物與目標虛擬角色，也可以指定服裝原本支援的虛擬角色。</li>
+<li>執行自動適配與驗證，讓服裝配合目標的骨骼與體表。</li>
+<li>在預覽中檢查服裝的外形與動作跟隨，並查看產生的預製物與診斷報告。</li>
+</ol>
+</article>
+<!-- guide:end -->
+    </div>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="footer-field" aria-hidden="true">
+      <canvas data-pixel="horizon"></canvas>
+      <img src="../assets/svg/shiki-logo.svg" alt="" width="800" height="480">
+    </div>
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="brand" href="../index.html"><img src="../assets/svg/favicon.svg" alt="" width="24" height="30"><span>SHIKI <span class="brand-detail">Avatar Tools</span></span></a>
+        <nav data-i18n-label="nav_footer" aria-label="フッターナビゲーション">
+          <a href="../tools/avatar-transmute.html"><span data-i18n="nav_avatar_transmute">Omni Fitter</span></a>
+<a href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+<a href="../install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+<a href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+<a href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+<a href="../license.html"><span data-i18n="nav_license">ライセンス</span></a>
+<a href="../donate.html"><span data-i18n="nav_donate">寄付</span></a>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <small>© 2026 zukki</small>
+        <a href="#main"><span data-i18n="back_top">ページの先頭へ</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

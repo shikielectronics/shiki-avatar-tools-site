@@ -1,353 +1,229 @@
-<!-- Generated document shell. Edit Markdown in docs/markdown/ instead. -->
 <!doctype html>
-<html lang="ja" data-theme="dark">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#212121">
-    <meta name="description" content="SHIKI Avatar Tools。Unity 向けアバター制作ツールの概要、ニュース、ドキュメント、ライセンス、VCC インストール。">
-    <title>Avatar Transmute — SHIKI™</title>
-    <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <script src="../assets/js/translations.js" defer>
-    </script>
-    <script src="../assets/js/script.js" defer>
-    </script>
-  </head>
-  <body data-page="doc" data-doc-slug="avatar-transmute">
-    <a class="skip-link" href="#main">
-      <span data-i18n="skip" >本文へ移動</span>
-    </a>
-    <div class="cursor-glow" aria-hidden="true">
-    </div>
-    <aside class="sidebar" id="site-sidebar" aria-label="Site navigation">
-      <div class="sidebar-head">
-        <a class="brand" href="../index.html" aria-label="SHIKI Avatar Tools">
-          <img src="../assets/svg/shiki-logo.svg" alt="SHIKI Electronics">
-        </a>
-        <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="サイドバーを折りたたむ">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#sidebar"/>
-          </svg>
-        </button>
-      </div>
-      <nav class="side-nav" aria-label="Main navigation">
-        <a href="../index.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#home"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_overview" >概要</span>
-        </a>
-        <a href="../news.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#news"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_news" >ニュース</span>
-        </a>
-        <div class="nav-group" data-nav-group="products">
-          <button type="button" class="nav-disclosure" aria-controls="nav-products-items" aria-expanded="false" aria-label="Unity拡張">
-            <span class="nav-icon">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <use href="../assets/svg/icons.svg#cube"/>
-              </svg>
-            </span>
-            <span data-i18n="nav_products" >Unity拡張</span>
-            <svg class="nav-chevron" aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#down"/>
-            </svg>
-          </button>
-          <div class="nav-branch" id="nav-products-items" hidden>
-            <a href="../tools/avatar-transmute.html" class="nav-child" >
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#right"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_avatar_transmute" >Avatar Transmute</span>
-            </a>
-          </div>
-        </div>
-        <div class="nav-group" data-nav-group="docs">
-          <button type="button" class="nav-disclosure" aria-controls="nav-docs-items" aria-expanded="false" aria-label="ドキュメント">
-            <span class="nav-icon">
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <use href="../assets/svg/icons.svg#book"/>
-              </svg>
-            </span>
-            <span data-i18n="nav_docs" >ドキュメント</span>
-            <svg class="nav-chevron" aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#down"/>
-            </svg>
-          </button>
-          <div class="nav-branch" id="nav-docs-items" hidden>
-            <a href="../docs.html" class="nav-child " >
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#book"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_docs_all" >一覧を見る</span>
-            </a>
-            <a href="../docs/install.html" class="nav-child" >
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#download"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_docs_install" >共通 / インストール</span>
-            </a>
-            <a href="../docs/avatar-transmute.html" class="nav-child">
-              <span class="nav-icon">
-                <svg aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#book"/>
-                </svg>
-              </span>
-              <span data-i18n="nav_docs_at" >Avatar Transmute</span>
-            </a>
-          </div>
-        </div>
-        <a href="../license.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#license"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_license" >ライセンス</span>
-        </a>
-        <a href="https://shikielectronics.github.io/vpm-repository/" class="install-nav" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#download"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_install" >VCC インストール</span>
-        </a>
-        <a href="../donate.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#heart"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_donate" >寄付</span>
-        </a>
-        <a href="../support.html" class="" >
-          <span class="nav-icon">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#support"/>
-            </svg>
-          </span>
-          <span data-i18n="nav_support" >サポート</span>
-        </a>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Avatar Transmute を使い始めるための基本ガイド">
+  <meta name="theme-color" content="#080809">
+  <title>Avatar Transmute ガイド — SHIKI Avatar Tools</title>
+  <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
+  <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; } catch {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/translations.js" defer></script>
+  <script src="../assets/js/script.js" defer></script>
+
+  <script src="../assets/js/pixel-effects.js" defer></script>
+</head>
+<body data-page="docs_at">
+  <canvas class="site-field" data-pixel="ambient" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main"><span data-i18n="skip">本文へ移動</span></a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" aria-label="SHIKI Avatar Tools" href="../index.html"><img src="../assets/svg/shiki-header.svg" alt="" width="68" height="68"><span><span class="brand-detail">Avatar Tools</span></span></a>
+      <nav class="desktop-nav" data-i18n-label="nav_main" aria-label="メインナビゲーション">
+        <a class="nav-link" href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link is-active" href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="../support.html"><span data-i18n="nav_support">サポート</span></a>
       </nav>
-      <div class="sidebar-bottom">
-        <div class="settings-panel" id="settings-panel" hidden role="group" aria-label="Settings">
-          <div class="settings-heading">
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#settings"/>
-            </svg>
-            <strong data-i18n="settings" >設定</strong>
-          </div>
-          <div class="lang-select-wrap">
-            <label for="language-select">
-              <span data-i18n="language" >言語</span>
-            </label>
-            <select id="language-select" aria-label="Language">
-              <option value="ja">JP</option>
-              <option value="ko">KR</option>
-              <option value="zh-CN">CN</option>
-              <option value="zh-TW">CN-TW</option>
-              <option value="en">EN</option>
-            </select>
-          </div>
-          <div class="theme-row">
-            <span>
-              <span data-i18n="appearance" >表示</span>
-            </span>
-            <button class="scene-toggle" id="theme-toggle" type="button" aria-label="ライトテーマに切り替える" aria-pressed="true">
-              <span class="toggle-sky toggle-sky-day">
-              </span>
-              <span class="toggle-sky toggle-sky-night">
-              </span>
-              <span class="toggle-cloud">
-              </span>
-              <span class="toggle-stars">
-              </span>
-              <span class="toggle-orb">
-                <svg class="orb-sun" aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#sun"/>
-                </svg>
-                <svg class="orb-moon" aria-hidden="true" viewBox="0 0 24 24">
-                  <use href="../assets/svg/icons.svg#moon"/>
-                </svg>
-              </span>
-            </button>
-          </div>
-        </div>
-        <button type="button" class="settings-button" id="settings-button" aria-controls="settings-panel" aria-expanded="false" aria-label="設定を開く">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#settings"/>
-          </svg>
-          <span data-i18n="settings" >設定</span>
+      <div class="header-controls">
+        <label class="locale-control" data-enhanced hidden>
+          <span data-i18n="language" class="sr-only">言語</span>
+          <select id="language-select">
+            <option value="ja" lang="ja">日本語</option>
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="zh-CN" lang="zh-CN">简体中文</option>
+            <option value="zh-TW" lang="zh-TW">繁體中文</option>
+          </select>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#down"></use></svg>
+        </label>
+        <button id="theme-toggle" class="icon-button theme-toggle" type="button" data-i18n-label="theme_dark" aria-label="ダークテーマに切り替える" data-enhanced hidden>
+          <span class="when-light"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#moon"></use></svg></span><span class="when-dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#sun"></use></svg></span>
         </button>
+        <button id="motion-toggle" class="icon-button motion-toggle" type="button" aria-label="アニメーションを一時停止" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+        <a class="btn btn-primary header-install" href="../install.html" ><span data-i18n="top_install">VCC に追加</span></a>
+        <details class="mobile-menu">
+          <summary class="icon-button" data-i18n-label="menu" aria-label="メニュー"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg#menu"></use></svg></summary>
+          <nav data-i18n-label="nav_main" aria-label="メインナビゲーション">
+            <a class="nav-link" href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link is-active" href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+            <a class="nav-link" href="../install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+          </nav>
+        </details>
       </div>
-    </aside>
-    <div class="page-shell">
-      <header class="topbar">
-        <button class="mobile-menu-button" id="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="メニューを開く">
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#menu"/>
-          </svg>
-        </button>
-        <span class="topbar-path">SHIKI™ <span>/</span> DOCUMENTATION</span>
-        <div class="topbar-tools">
-          <a class="topbar-action" href="https://shikielectronics.github.io/vpm-repository/">
-            <span data-i18n="top_install" >VCC に追加</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <use href="../assets/svg/icons.svg#external"/>
-            </svg>
-          </a>
-        </div>
-      </header>
-      <main id="main">
-        <section class="page-section markdown-page">
-          <div class="markdown-header">
-            <a class="inline-link" href="../docs.html">← <span data-i18n="nav_docs_all">一覧を見る</span>
-            </a>
-          </div>
-          <article class="markdown-body" data-doc-locale="ja">
-<h1>Avatar Transmute</h1>
-<p>Avatar Transmute を使い始めるための基本ガイド</p>
-<h2>はじめに</h2>
-<p>Unity 2022.3 のアバタープロジェクトに VCC からパッケージを追加します。β版を導入する場合は、VCC の Settings → Packages → Show Pre-Release Packages を有効にしてください。</p>
-<p><a href="./install.html">VCC インストール手順</a></p>
-<h2>基本的な作業の流れ</h2>
-<h3>01 / アバターを診断</h3>
-<p>元のアバターと衣装、表情、揺れ物の状態を確認します。</p>
-<h3>02 / 必要な軽量化を選択</h3>
-<p>メッシュや隠れ面の処理を設定し、変換結果をプレビューします。</p>
-<h3>03 / 変換して検証</h3>
-<p>用途に合わせて VRM 0.x / 1.0 を出力し、マテリアル・表情・ボーンの動作を確認します。</p>
-<h2>変換できるもの</h2>
-<ul>
-<li>表情、揺れ物、コライダー</li>
-<li>lilToon から MToon へのマテリアル変換</li>
-<li>不要メッシュや隠れ面の整理</li>
-<li>他の Editor 拡張から呼び出す公開 API</li>
-</ul>
-<h2>変換前の確認</h2>
-<p>β版では変換前にプロジェクトをバックアップし、出力後に衣装の追従、表情、透明部分、揺れ物とコライダーを実機で確認してください。</p>
-</article>
-<article class="markdown-body" data-doc-locale="ko" hidden>
-<h1>Avatar Transmute</h1>
-<p>Avatar Transmute 시작을 위한 기본 안내</p>
-<h2>시작하기</h2>
-<p>VCC를 통해 Unity 2022.3 아바타 프로젝트에 패키지를 추가합니다. 베타 버전을 설치하려면 VCC의 Settings → Packages → Show Pre-Release Packages를 켜세요.</p>
-<p><a href="./install.html">VCC 설치 방법</a></p>
-<h2>기본 작업 흐름</h2>
-<h3>01 / 아바타 진단</h3>
-<p>원본 아바타와 의상, 표정, 흔들리는 파츠의 상태를 확인합니다.</p>
-<h3>02 / 최적화 설정</h3>
-<p>메시와 가려진 면의 처리 방식을 설정하고 결과를 미리 봅니다.</p>
-<h3>03 / 변환 및 확인</h3>
-<p>용도에 맞게 VRM 0.x / 1.0으로 내보내고 머티리얼, 표정, 본 동작을 확인합니다.</p>
-<h2>변환 기능</h2>
-<ul>
-<li>표정, 흔들리는 파츠, 콜라이더</li>
-<li>lilToon에서 MToon으로 머티리얼 변환</li>
-<li>불필요한 메시 및 가려진 면 정리</li>
-<li>다른 Editor 확장에서 사용할 수 있는 공개 API</li>
-</ul>
-<h2>내보내기 전 확인</h2>
-<p>베타 버전에서는 변환 전에 프로젝트를 백업하세요. 내보낸 뒤에는 대상 플랫폼에서 의상 본, 표정, 투명한 부분, 흔들리는 파츠와 콜라이더를 확인해 주세요.</p>
-</article>
-<article class="markdown-body" data-doc-locale="zh-CN" hidden>
-<h1>Avatar Transmute</h1>
-<p>Avatar Transmute 入门指南</p>
-<h2>开始使用</h2>
-<p>通过 VCC 将包添加到 Unity 2022.3 虚拟形象项目。安装测试版时，请在 VCC 中开启 Settings → Packages → Show Pre-Release Packages。</p>
-<p><a href="./install.html">VCC 安装步骤</a></p>
-<h2>基本流程</h2>
-<h3>01 / 检查虚拟形象</h3>
-<p>确认原始形象、服装、表情和动态部件的状态。</p>
-<h3>02 / 选择优化设置</h3>
-<p>配置网格和隐藏面处理，并预览结果。</p>
-<h3>03 / 转换并验证</h3>
-<p>按用途导出 VRM 0.x / 1.0，检查材质、表情和骨骼的运行情况。</p>
-<h2>转换功能</h2>
-<ul>
-<li>表情、动态骨骼和碰撞体</li>
-<li>将 lilToon 材质转换为 MToon</li>
-<li>清理无用网格和隐藏面</li>
-<li>供其他 Editor 扩展调用的公开 API</li>
-</ul>
-<h2>导出前请确认</h2>
-<p>使用测试版时，请在转换前备份项目。导出后在目标平台检查服装骨骼、表情、透明部分、动态部件和碰撞体。</p>
-</article>
-<article class="markdown-body" data-doc-locale="zh-TW" hidden>
-<h1>Avatar Transmute</h1>
-<p>Avatar Transmute 入門指南</p>
-<h2>開始使用</h2>
-<p>透過 VCC 將套件加入 Unity 2022.3 虛擬角色專案。安裝測試版時，請在 VCC 開啟 Settings → Packages → Show Pre-Release Packages。</p>
-<p><a href="./install.html">VCC 安裝步驟</a></p>
-<h2>基本流程</h2>
-<h3>01 / 檢查虛擬角色</h3>
-<p>確認原始角色、服裝、表情及動態部件的狀態。</p>
-<h3>02 / 選擇最佳化設定</h3>
-<p>設定網格與隱藏面處理，並預覽結果。</p>
-<h3>03 / 轉換並驗證</h3>
-<p>依用途匯出 VRM 0.x / 1.0，檢查材質、表情與骨骼的運作。</p>
-<h2>轉換功能</h2>
-<ul>
-<li>表情、動態骨骼與碰撞體</li>
-<li>將 lilToon 材質轉換為 MToon</li>
-<li>清理未使用的網格與隱藏面</li>
-<li>供其他 Editor 擴充功能呼叫的公開 API</li>
-</ul>
-<h2>匯出前請確認</h2>
-<p>使用測試版時，請在轉換前備份專案。匯出後在目標平台檢查服裝骨骼、表情、透明部分、動態部件與碰撞體。</p>
-</article>
-<article class="markdown-body" data-doc-locale="en" hidden>
-<h1>Avatar Transmute</h1>
-<p>A basic guide to getting started with Avatar Transmute</p>
-<h2>Getting started</h2>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page guide-page" tabindex="-1">
+  <div class="breadcrumb"><a href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a></div>
+  <div class="guide-grid">
+    <header class="guide-heading">
+      <div data-doc-locale="ja">
+        <h1>Avatar Transmute</h1>
+        <p class="lede">Avatar Transmute を使い始めるための基本ガイド</p>
+      </div>
+      <div data-doc-locale="ko" hidden>
+        <h1>Avatar Transmute</h1>
+        <p class="lede">Avatar Transmute 시작을 위한 기본 안내</p>
+      </div>
+      <div data-doc-locale="zh-CN" hidden>
+        <h1>Avatar Transmute</h1>
+        <p class="lede">Avatar Transmute 入门指南</p>
+      </div>
+      <div data-doc-locale="zh-TW" hidden>
+        <h1>Avatar Transmute</h1>
+        <p class="lede">Avatar Transmute 入門指南</p>
+      </div>
+      <div data-doc-locale="en" hidden>
+        <h1>Avatar Transmute</h1>
+        <p class="lede">A basic guide to getting started with Avatar Transmute</p>
+      </div>
+    </header>
+    <nav class="guide-toc" aria-labelledby="toc-title">
+      <p data-i18n="toc" id="toc-title">このページ</p>
+      <ul>
+        <li><a href="#getting-started"><span data-i18n="docs_start">はじめに</span></a></li>
+        <li><a href="#workflow"><span data-i18n="docs_flow">基本的な作業の流れ</span></a></li>
+        <li><a href="#conversion"><span data-i18n="docs_features">変換できるもの</span></a></li>
+        <li><a href="#before-export"><span data-i18n="docs_check">変換前の確認</span></a></li>
+      </ul>
+    </nav>
+    <div class="guide-content">
+<!-- guide:start -->
+<article class="markdown-body" lang="en" data-doc-locale="en" hidden>
+<h2 data-topic="getting-started">Getting started</h2>
 <p>Add the package to a Unity 2022.3 avatar project through VCC. For beta versions, enable Settings → Packages → Show Pre-Release Packages in VCC.</p>
 <p><a href="./install.html">VCC installation steps</a></p>
-<h2>Basic workflow</h2>
+<h2 data-topic="workflow">Basic workflow</h2>
 <h3>01 / Inspect the avatar</h3>
 <p>Check the original avatar, outfit, expressions, and moving parts.</p>
 <h3>02 / Choose optimization</h3>
 <p>Configure mesh and hidden-surface processing, then preview the result.</p>
 <h3>03 / Convert and verify</h3>
 <p>Export VRM 0.x / 1.0 for your target and check materials, expressions, and bones.</p>
-<h2>Conversion features</h2>
+<h2 data-topic="conversion">Conversion features</h2>
 <ul>
 <li>Expressions, spring bones, and colliders</li>
 <li>lilToon to MToon material conversion</li>
 <li>Unused meshes and hidden-surface cleanup</li>
 <li>Public API for other Editor extensions</li>
 </ul>
-<h2>Before export</h2>
+<h2 data-topic="before-export">Before export</h2>
 <p>For beta versions, back up your project before conversion. Check outfit rigging, expressions, transparency, moving parts, and colliders on the target platform after export.</p>
 </article>
-        </section>
-      </main>
-      <footer class="footer">
-        <span class="footer-brand">SHIKI™</span>
-        <span>© 2026 zukki</span>
-        <a href="#main">
-          <span data-i18n="back_top" >ページの先頭へ</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <use href="../assets/svg/icons.svg#up"/>
-          </svg>
-        </a>
-      </footer>
+<article class="markdown-body" lang="ja" data-doc-locale="ja">
+<h2 id="getting-started" data-topic="getting-started">はじめに</h2>
+<p>Unity 2022.3 のアバタープロジェクトに VCC からパッケージを追加します。β版を導入する場合は、VCC の Settings → Packages → Show Pre-Release Packages を有効にしてください。</p>
+<p><a href="./install.html">VCC インストール手順</a></p>
+<h2 id="workflow" data-topic="workflow">基本的な作業の流れ</h2>
+<h3>01 / アバターを診断</h3>
+<p>元のアバターと衣装、表情、揺れ物の状態を確認します。</p>
+<h3>02 / 必要な軽量化を選択</h3>
+<p>メッシュや隠れ面の処理を設定し、変換結果をプレビューします。</p>
+<h3>03 / 変換して検証</h3>
+<p>用途に合わせて VRM 0.x / 1.0 を出力し、マテリアル・表情・ボーンの動作を確認します。</p>
+<h2 id="conversion" data-topic="conversion">変換できるもの</h2>
+<ul>
+<li>表情、揺れ物、コライダー</li>
+<li>lilToon から MToon へのマテリアル変換</li>
+<li>不要メッシュや隠れ面の整理</li>
+<li>他の Editor 拡張から呼び出す公開 API</li>
+</ul>
+<h2 id="before-export" data-topic="before-export">変換前の確認</h2>
+<p>β版では変換前にプロジェクトをバックアップし、出力後に衣装の追従、表情、透明部分、揺れ物とコライダーを実機で確認してください。</p>
+</article>
+<article class="markdown-body" lang="ko" data-doc-locale="ko" hidden>
+<h2 data-topic="getting-started">시작하기</h2>
+<p>VCC를 통해 Unity 2022.3 아바타 프로젝트에 패키지를 추가합니다. 베타 버전을 설치하려면 VCC의 Settings → Packages → Show Pre-Release Packages를 켜세요.</p>
+<p><a href="./install.html">VCC 설치 방법</a></p>
+<h2 data-topic="workflow">기본 작업 흐름</h2>
+<h3>01 / 아바타 진단</h3>
+<p>원본 아바타와 의상, 표정, 흔들리는 파츠의 상태를 확인합니다.</p>
+<h3>02 / 최적화 설정</h3>
+<p>메시와 가려진 면의 처리 방식을 설정하고 결과를 미리 봅니다.</p>
+<h3>03 / 변환 및 확인</h3>
+<p>용도에 맞게 VRM 0.x / 1.0으로 내보내고 머티리얼, 표정, 본 동작을 확인합니다.</p>
+<h2 data-topic="conversion">변환 기능</h2>
+<ul>
+<li>표정, 흔들리는 파츠, 콜라이더</li>
+<li>lilToon에서 MToon으로 머티리얼 변환</li>
+<li>불필요한 메시 및 가려진 면 정리</li>
+<li>다른 Editor 확장에서 사용할 수 있는 공개 API</li>
+</ul>
+<h2 data-topic="before-export">내보내기 전 확인</h2>
+<p>베타 버전에서는 변환 전에 프로젝트를 백업하세요. 내보낸 뒤에는 대상 플랫폼에서 의상 본, 표정, 투명한 부분, 흔들리는 파츠와 콜라이더를 확인해 주세요.</p>
+</article>
+<article class="markdown-body" lang="zh-CN" data-doc-locale="zh-CN" hidden>
+<h2 data-topic="getting-started">开始使用</h2>
+<p>通过 VCC 将包添加到 Unity 2022.3 虚拟形象项目。安装测试版时，请在 VCC 中开启 Settings → Packages → Show Pre-Release Packages。</p>
+<p><a href="./install.html">VCC 安装步骤</a></p>
+<h2 data-topic="workflow">基本流程</h2>
+<h3>01 / 检查虚拟形象</h3>
+<p>确认原始形象、服装、表情和动态部件的状态。</p>
+<h3>02 / 选择优化设置</h3>
+<p>配置网格和隐藏面处理，并预览结果。</p>
+<h3>03 / 转换并验证</h3>
+<p>按用途导出 VRM 0.x / 1.0，检查材质、表情和骨骼的运行情况。</p>
+<h2 data-topic="conversion">转换功能</h2>
+<ul>
+<li>表情、动态骨骼和碰撞体</li>
+<li>将 lilToon 材质转换为 MToon</li>
+<li>清理无用网格和隐藏面</li>
+<li>供其他 Editor 扩展调用的公开 API</li>
+</ul>
+<h2 data-topic="before-export">导出前请确认</h2>
+<p>使用测试版时，请在转换前备份项目。导出后在目标平台检查服装骨骼、表情、透明部分、动态部件和碰撞体。</p>
+</article>
+<article class="markdown-body" lang="zh-TW" data-doc-locale="zh-TW" hidden>
+<h2 data-topic="getting-started">開始使用</h2>
+<p>透過 VCC 將套件加入 Unity 2022.3 虛擬角色專案。安裝測試版時，請在 VCC 開啟 Settings → Packages → Show Pre-Release Packages。</p>
+<p><a href="./install.html">VCC 安裝步驟</a></p>
+<h2 data-topic="workflow">基本流程</h2>
+<h3>01 / 檢查虛擬角色</h3>
+<p>確認原始角色、服裝、表情及動態部件的狀態。</p>
+<h3>02 / 選擇最佳化設定</h3>
+<p>設定網格與隱藏面處理，並預覽結果。</p>
+<h3>03 / 轉換並驗證</h3>
+<p>依用途匯出 VRM 0.x / 1.0，檢查材質、表情與骨骼的運作。</p>
+<h2 data-topic="conversion">轉換功能</h2>
+<ul>
+<li>表情、動態骨骼與碰撞體</li>
+<li>將 lilToon 材質轉換為 MToon</li>
+<li>清理未使用的網格與隱藏面</li>
+<li>供其他 Editor 擴充功能呼叫的公開 API</li>
+</ul>
+<h2 data-topic="before-export">匯出前請確認</h2>
+<p>使用測試版時，請在轉換前備份專案。匯出後在目標平台檢查服裝骨骼、表情、透明部分、動態部件與碰撞體。</p>
+</article>
+<!-- guide:end -->
     </div>
-  </body>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="footer-field" aria-hidden="true">
+      <canvas data-pixel="horizon"></canvas>
+      <img src="../assets/svg/shiki-logo.svg" alt="" width="800" height="480">
+    </div>
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="brand" href="../index.html"><img src="../assets/svg/favicon.svg" alt="" width="24" height="30"><span>SHIKI <span class="brand-detail">Avatar Tools</span></span></a>
+        <nav data-i18n-label="nav_footer" aria-label="フッターナビゲーション">
+          <a href="../tools/avatar-transmute.html"><span data-i18n="nav_avatar_transmute">Avatar Transmute</span></a>
+<a href="../docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+<a href="../install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+<a href="../news.html"><span data-i18n="nav_news">ニュース</span></a>
+<a href="../support.html"><span data-i18n="nav_support">サポート</span></a>
+<a href="../license.html"><span data-i18n="nav_license">ライセンス</span></a>
+<a href="../donate.html"><span data-i18n="nav_donate">寄付</span></a>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <small>© 2026 zukki</small>
+        <a href="#main"><span data-i18n="back_top">ページの先頭へ</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

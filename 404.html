@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <base href="/">
+  <script>if (location.pathname.startsWith('/shiki-avatar-tools-site/')) document.querySelector('base').href = '/shiki-avatar-tools-site/';</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#080809">
+  <title>404 — SHIKI Avatar Tools</title>
+  <link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml">
+  <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; } catch {}</script>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/translations.js" defer></script>
+  <script src="./assets/js/script.js" defer></script>
+
+  <script src="./assets/js/pixel-effects.js" defer></script>
+</head>
+<body data-page="not_found">
+  <canvas class="site-field" data-pixel="ambient" aria-hidden="true"></canvas>
+  <a class="skip-link" href="" data-page-anchor="main"><span data-i18n="skip">本文へ移動</span></a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" aria-label="SHIKI Avatar Tools" href="./index.html"><img src="./assets/svg/shiki-header.svg" alt="" width="68" height="68"><span><span class="brand-detail">Avatar Tools</span></span></a>
+      <nav class="desktop-nav" data-i18n-label="nav_main" aria-label="メインナビゲーション">
+        <a class="nav-link" href="./index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link" href="./docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="./news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="./support.html"><span data-i18n="nav_support">サポート</span></a>
+      </nav>
+      <div class="header-controls">
+        <label class="locale-control" data-enhanced hidden>
+          <span data-i18n="language" class="sr-only">言語</span>
+          <select id="language-select">
+            <option value="ja" lang="ja">日本語</option>
+            <option value="en" lang="en">English</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="zh-CN" lang="zh-CN">简体中文</option>
+            <option value="zh-TW" lang="zh-TW">繁體中文</option>
+          </select>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./assets/svg/icons.svg#down"></use></svg>
+        </label>
+        <button id="theme-toggle" class="icon-button theme-toggle" type="button" data-i18n-label="theme_dark" aria-label="ダークテーマに切り替える" data-enhanced hidden>
+          <span class="when-light"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./assets/svg/icons.svg#moon"></use></svg></span><span class="when-dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./assets/svg/icons.svg#sun"></use></svg></span>
+        </button>
+        <button id="motion-toggle" class="icon-button motion-toggle" type="button" aria-label="アニメーションを一時停止" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+        <a class="btn btn-primary header-install" href="./install.html" ><span data-i18n="top_install">VCC に追加</span></a>
+        <details class="mobile-menu">
+          <summary class="icon-button" data-i18n-label="menu" aria-label="メニュー"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./assets/svg/icons.svg#menu"></use></svg></summary>
+          <nav data-i18n-label="nav_main" aria-label="メインナビゲーション">
+            <a class="nav-link" href="./index.html#products"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="nav-link" href="./docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+      <a class="nav-link" href="./news.html"><span data-i18n="nav_news">ニュース</span></a>
+      <a class="nav-link" href="./support.html"><span data-i18n="nav_support">サポート</span></a>
+            <a class="nav-link" href="./install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap inner-page not-found" tabindex="-1">
+    <div class="page-head">
+      <p class="hero-category">404</p>
+      <h1 data-i18n="not_found_title">ページが見つかりません</h1>
+      <p class="lede" data-i18n="not_found_body">ホームやドキュメントから目的のページを探せます。</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="./index.html"><span data-i18n="nav_tools">ツール</span></a>
+      <a class="btn btn-secondary" href="./docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-field" aria-hidden="true">
+      <canvas data-pixel="horizon"></canvas>
+      <img src="./assets/svg/shiki-logo.svg" alt="" width="800" height="480">
+    </div>
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="brand" href="./index.html"><img src="./assets/svg/favicon.svg" alt="" width="24" height="30"><span>SHIKI <span class="brand-detail">Avatar Tools</span></span></a>
+        <nav data-i18n-label="nav_footer" aria-label="フッターナビゲーション">
+          <a href="./tools/avatar-transmute.html"><span data-i18n="nav_avatar_transmute">Avatar Transmute</span></a>
+<a href="./docs.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+<a href="./install.html"><span data-i18n="nav_install">VCC インストール</span></a>
+<a href="./news.html"><span data-i18n="nav_news">ニュース</span></a>
+<a href="./support.html"><span data-i18n="nav_support">サポート</span></a>
+<a href="./license.html"><span data-i18n="nav_license">ライセンス</span></a>
+<a href="./donate.html"><span data-i18n="nav_donate">寄付</span></a>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <small>© 2026 zukki</small>
+        <a href="" data-page-anchor="main"><span data-i18n="back_top">ページの先頭へ</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

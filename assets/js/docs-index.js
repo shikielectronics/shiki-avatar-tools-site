@@ -1,40 +1,44 @@
 (() => {
-  const list = document.getElementById('docs-list');
-  if (!list) return;
-  const entries = window.SHIKI_DOCS || [];
+  const input = document.getElementById('docs-search');
+  const clear = document.getElementById('docs-clear');
+  const status = document.getElementById('docs-count');
+  const empty = document.getElementById('docs-empty');
+  const entries = [...document.querySelectorAll('[data-guide]')];
 
-  // The build discovers Markdown files; cards follow the selected site language.
-  function render() {
-    const locale = document.documentElement.lang;
-    list.replaceChildren();
-    entries.forEach((entry, index) => {
-      const card = document.createElement('article');
-      card.className = 'card doc-index-card';
-      card.dataset.reveal = '';
-      card.style.setProperty('--reveal-delay', `${index * 70}ms`);
-      const label = document.createElement('span');
-      label.className = 'doc-label';
-      label.textContent = entry.slug === 'install' ? 'SHIKI AVATAR TOOLS / COMMON' : 'DOCUMENTATION';
-      const heading = document.createElement('h2');
-      heading.textContent = entry.titles[locale] || entry.titles.ja;
-      const summary = document.createElement('p');
-      summary.textContent = entry.summaries[locale] || entry.summaries.ja;
-      const link = document.createElement('a');
-      link.className = 'inline-link';
-      link.href = `./docs/${entry.slug}.html`;
-      link.append(document.createTextNode((window.SHIKI_TRANSLATIONS?.[locale]?.docs_open || 'ドキュメントを開く') + ' '));
-      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      svg.setAttribute('aria-hidden', 'true');
-      svg.setAttribute('viewBox', '0 0 24 24');
-      const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-      use.setAttribute('href', './assets/svg/icons.svg#right');
-      svg.append(use);
-      link.append(svg);
-      card.append(label, heading, summary, link);
-      list.append(card);
-      requestAnimationFrame(() => card.classList.add('is-visible'));
-    });
+  function normalize(value) {
+    return value.normalize('NFKC').toLocaleLowerCase(document.documentElement.lang);
   }
-  document.addEventListener('shiki:languagechange', render);
-  render();
+
+  function filter() {
+    const query = normalize(input.value).trim();
+    const terms = query ? query.split(/\s+/) : [];
+    let count = 0;
+    entries.forEach(entry => {
+      const content = normalize(entry.textContent);
+      entry.hidden = !terms.every(term => content.includes(term));
+      if (!entry.hidden) count += 1;
+    });
+    clear.hidden = !input.value;
+    empty.hidden = count !== 0;
+    const dictionary = window.SHIKI_TRANSLATIONS[document.documentElement.lang];
+    const results = count === 1 ? dictionary.docs_result_single : dictionary.docs_results.replace('{count}', count);
+    status.textContent = query ? results : '';
+  }
+
+  function reset() {
+    input.value = '';
+    filter();
+    input.focus();
+  }
+
+  input.addEventListener('input', filter);
+  input.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && input.value) {
+      event.preventDefault();
+      reset();
+    }
+  });
+  clear.addEventListener('click', reset);
+  document.addEventListener('shiki:languagechange', filter);
+  filter();
 })();
