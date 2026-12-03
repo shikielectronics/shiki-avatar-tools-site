@@ -641,8 +641,11 @@ const siteCopy = {
 const editorialCopy = {
   not_found_title: ['ページが見つかりません', 'Page not found', '페이지를 찾을 수 없습니다', '找不到页面', '找不到頁面'],
   not_found_body: ['ホームやドキュメントから目的のページを探せます。', 'Find the tool or guide you need from the home page or documentation.', '홈이나 문서에서 필요한 페이지를 찾아보세요.', '从首页或文档查找所需的页面。', '從首頁或文件尋找所需的頁面。'],
-  motion_resume: ['アニメーションを再開', 'Resume animation', '애니메이션 다시 시작', '继续动画', '繼續動畫'],
-  motion_pause: ['アニメーションを一時停止', 'Pause animation', '애니메이션 일시 정지', '暂停动画', '暫停動畫'],
+  nav_omni_fitter: ['Omni Fitter', 'Omni Fitter', 'Omni Fitter', 'Omni Fitter', 'Omni Fitter'],
+  pipeline_label: ['処理の流れ', 'Processing pipeline', '처리 과정', '处理流程', '處理流程'],
+  pipeline_avatar: ['アバター', 'Avatar', '아바타', '虚拟形象', '虛擬角色'],
+  pipeline_optimize: ['診断・最適化', 'Inspect & optimize', '진단 및 최적화', '检查与优化', '檢查與最佳化'],
+  pipeline_outfit: ['アバター＋衣装', 'Avatar + outfit', '아바타 + 의상', '虚拟形象＋服装', '虛擬角色＋服裝'],
   installation: ['インストール', 'Install', '설치', '安装', '安裝'],
 };
 ['ja', 'en', 'ko', 'zh-CN', 'zh-TW'].forEach((locale, index) => {
@@ -650,3 +653,9 @@ const editorialCopy = {
     window.SHIKI_TRANSLATIONS[locale][key] = values[index];
   });
 });
+
+for (const messages of Object.values(window.SHIKI_TRANSLATIONS)) {
+  for (const key of ['nav_install', 'button_install', 'install_button', 'open_vpm']) {
+    messages[key] = messages.top_install;
+  }
+}

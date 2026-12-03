@@ -25,7 +25,7 @@
     const label = translate(theme === 'dark' ? 'theme_light' : 'theme_dark');
     themeButton.setAttribute('aria-label', label);
     themeButton.title = label;
-    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#0a0911' : '#f6f4fb';
+    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#09090b' : '#f7f7f8';
   }
 
   function showGuide() {
@@ -96,18 +96,23 @@
   });
   matchMedia('(max-width: 54rem)').addEventListener('change', () => { menu.open = false; });
 
-  const copy = document.getElementById('copy-url');
-  if (copy) {
-    const url = document.getElementById('repo-url');
-    const feedback = document.getElementById('copy-feedback');
+  for (const group of document.querySelectorAll('[data-copy-group]')) {
+    const copy = group.querySelector('[data-copy-trigger]');
+    const url = group.querySelector('[data-copy-value]');
+    const feedback = group.querySelector('[data-copy-feedback]');
+    let resetCheck;
     let feedbackKey;
     function renderFeedback() {
       if (feedbackKey) feedback.textContent = translate(feedbackKey);
     }
     copy.addEventListener('click', async () => {
+      clearTimeout(resetCheck);
+      copy.removeAttribute('data-copied');
       try {
         await navigator.clipboard.writeText(url.textContent.trim());
         feedbackKey = 'copied';
+        copy.dataset.copied = '';
+        resetCheck = setTimeout(() => copy.removeAttribute('data-copied'), 1800);
       } catch {
         const selection = window.getSelection();
         const range = document.createRange();
@@ -119,6 +124,12 @@
       renderFeedback();
     });
     document.addEventListener('shiki:languagechange', renderFeedback);
+  }
+
+  for (const link of document.querySelectorAll('[data-page-anchor]')) {
+    const target = new URL(location.href);
+    target.hash = link.dataset.pageAnchor;
+    link.href = target.href;
   }
 
   document.querySelectorAll('[data-enhanced]').forEach(node => node.hidden = false);
