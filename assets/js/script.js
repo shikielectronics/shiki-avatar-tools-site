@@ -25,7 +25,7 @@
     const label = translate(theme === 'dark' ? 'theme_light' : 'theme_dark');
     themeButton.setAttribute('aria-label', label);
     themeButton.title = label;
-    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#050505' : '#f7f7f8';
+    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#08080a' : '#f9f8fa';
   }
 
   function showGuide() {
