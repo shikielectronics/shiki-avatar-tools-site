@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=cc0-walk-20261204">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=cc0-walk-20261204" defer></script>
+  <script src="../assets/js/translations.js?v=conversion-quality-1" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -148,7 +148,7 @@
       <article>
         <p class="motion-point-label" data-i18n="transmute_motion_point_one_label">01 / MOVEMENT</p>
         <h3 data-i18n="transmute_motion_point_one_title">PhysBoneからSpringBoneへ</h3>
-        <p data-i18n="transmute_motion_point_one_body">設定値を単純に写すのではなく、揺れ方が近づくようVRM向けに換算します。歩行時の髪や衣装の動きも、変換前後で確かめられます。</p>
+        <p data-i18n="transmute_motion_point_one_body">合成リグの検証で、揺れの振れ幅や収まり方を計測し、SpringBoneへの換算を調整しています。移し替えたときの見え方は、上の歩行映像で比較できます。</p>
       </article>
       <article>
         <p class="motion-point-label" data-i18n="transmute_motion_point_two_label">02 / COLLISION</p>
@@ -161,8 +161,9 @@
   <section class="wrap section workflow transmute-highlights" aria-labelledby="transmute-features-title">
     <div class="section-intro"><h2 id="transmute-features-title" data-i18n="transmute_features_title">アバターらしさを、次の環境へ。</h2></div>
     <ul class="steps">
-      <li><h3 data-i18n="transmute_material_title">髪や衣装の質感を引き継ぐ</h3><p data-i18n="transmute_material_body">lilToonの色やテクスチャをMToon向けに変換します。照明への反応や輪郭など、見え方はシェーダーとVRMビューアによって変わります。</p></li>
-      <li><h3 data-i18n="transmute_expression_title">表情を割り当てて確かめる</h3><p data-i18n="transmute_expression_body">まばたきや口の形を自動割り当てし、BlendShapeの表情をプレビューして調整できます。</p></li>
+      <li><h3 data-i18n="transmute_material_title">髪や衣装の質感を引き継ぐ</h3><p data-i18n="transmute_material_body">lilToonの多段影やリムをMToonで表現できる形に近似します。Poiyomi、UTS、Standard、URP Litの対応プロパティも読み取れます。見え方はシェーダーやビューアによって変わります。</p></li>
+      <li><h3 data-i18n="transmute_expression_title">表情を割り当てて確かめる</h3><p data-i18n="transmute_expression_body">まばたきの左右は、BlendShapeで動く頂点の位置も使って判定します。自動で決めきれない候補は警告し、プレビューで確認・調整できます。対応する表情が揃えば、既存の表情からPerfect Sync向けの形も補えます。</p></li>
+      <li><h3 data-i18n="transmute_initial_title">いつもの衣装で書き出す</h3><p data-i18n="transmute_initial_body">対応するVRChatのEXメニューやModular Avatarのトグルを読み取り、FXの初期状態を評価します。普段の起動時に表示される衣装や小物を、出力に反映できます。</p></li>
     </ul>
   </section>
   <section class="wrap section workflow" aria-labelledby="flow-title">
@@ -182,6 +183,17 @@
       <p data-i18n="transmute_opt_body">Avatar Transmuteから独立パッケージのAvatar Dynamics Optimizer（ADO）を実行し、生成した軽量化コピーを書き出しに使えます。MeshiaやAvatar Optimizer（AAO）で処理を確定したアバターも入力にできます。Modular Avatarの未処理構成を軽量化する場合は、先にNDMFで処理を確定してください。</p>
       <p data-i18n="transmute_distribution">現在VCCで配布しているのは1.0.0-beta.33です。上記のADO連携は次期版2.0.0-alpha.1の機能です。</p>
     </aside>
+  </section>
+  <section class="wrap section workflow" id="conversion-quality" aria-labelledby="transmute-quality-title">
+    <div class="section-intro">
+      <h2 id="transmute-quality-title" data-i18n="transmute_quality_title">書き出したVRMを確かめる</h2>
+      <p class="muted" data-i18n="transmute_quality_scope">2.0.0-alpha.1の変換機能と開発時の検証を紹介します。</p>
+    </div>
+    <ul class="steps">
+      <li><h3 data-i18n="transmute_quality_roundtrip_title">ファイル構造を検査し、読み戻す</h3><p data-i18n="transmute_quality_roundtrip_body">書き出し時にVRMの構造を検査します。読み戻し検証を有効にし、対応するUniVRMローダーがある場合は、出力したVRMを再読み込みして、メッシュやボーンの参照なども確認できます。</p></li>
+      <li><h3 data-i18n="transmute_quality_visual_title">色差と輪郭を計測する</h3><p data-i18n="transmute_quality_visual_body">開発時の回帰テストでは、元アバターと再読み込みしたVRMを同じカメラと照明で描画し、色差（CIE76 ΔE）、輪郭の重なり（IoU）、表情の差を確認します。</p></li>
+      <li><h3 data-i18n="transmute_quality_source_title">原本を保持して、変更を検証する</h3><p data-i18n="transmute_quality_source_body">変換は複製したアバターで行います。開発時の検証では、元データの設定やアセットのハッシュを処理前後で比較し、変更が入っていないか確認します。</p></li>
+    </ul>
   </section>
   <section class="wrap section workflow" id="benchmark" aria-labelledby="benchmark-title">
     <div class="section-intro">
