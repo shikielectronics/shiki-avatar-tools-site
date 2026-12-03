@@ -16,8 +16,8 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  aspect-ratio: 1;
-  background: #fff;
+  aspect-ratio: 15 / 16;
+  background: #13121a;
   border: 1px solid var(--strong-rule);
   border-radius: var(--radius);
 }
@@ -44,8 +44,8 @@
   position: absolute;
   inset: 0 auto 0 clamp(0px, var(--split), calc(100% - 1px));
   width: 1px;
-  background: #382445;
-  box-shadow: 0 0 0 1px #f6eefb80;
+  background: #f6eefb;
+  box-shadow: 0 0 0 1px #38244580;
   pointer-events: none;
 }
 .comparison-handle {
