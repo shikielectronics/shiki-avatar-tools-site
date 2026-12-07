@@ -11,8 +11,8 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=comparison-legend-20261207">
-  <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=shader-labels-20261207" defer></script>
+  <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=aligned-rows-20261207">
+  <script src="../assets/js/translations.js?v=aligned-rows-20261207" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -228,7 +228,7 @@
           <div class="export-benchmark__fill"></div>
         </div>
       </div>
-      <h3 class="export-benchmark__version">Avatar Transmute 2.0.0</h3>
+      <h3 class="export-benchmark__version">Avatar Transmute 2.0.0-alpha.1</h3>
       <div class="export-benchmark__row" style="--export-ratio: 0.07828">
         <div class="export-benchmark__reading">
           <span class="export-benchmark__identity"><span class="export-benchmark__profile">Manuka</span> <a href="https://jingo1016.booth.pm/items/5058077">©ジンゴ / STUDIO JINGO</a></span>
@@ -260,7 +260,11 @@
         </div>
       </div>
       <div class="export-benchmark__scale" aria-hidden="true"><span>0 s</span><span>10 s</span><span>20 s</span><span>30 s</span><span>40 s</span><span>50 s</span></div>
-      <figcaption class="muted" data-i18n="benchmark_scope">1.0.0の値は出力エンジンの高速化前に記録した概算で、測定手順が異なります。2.0.0の各バーは開発版2.0.0-alpha.1で初回を除いた成功5試行の中央値です（Unity 2022.3.22f1、VRM 1.0、Modular Avatarの自動ベイクなし、軽量化処理なし・VRM書き出し時間のみ）。</figcaption>
+      <figcaption class="export-benchmark__notes muted">
+        <p data-i18n="benchmark_scope_legacy">1.0.0は出力エンジン改修前の概算です。計測手順は開発版と異なります。</p>
+        <p data-i18n="benchmark_scope_current">開発版は初回を除き、成功した5回の書き出し時間の中央値です。</p>
+        <p data-i18n="benchmark_scope_environment">Unity 2022.3.22f1 · VRM 1.0。Modular Avatarの自動ベイクと軽量化を無効にし、書き出し時間のみ計測しました。</p>
+      </figcaption>
     </figure>
   </section>
   <section class="start-band" aria-labelledby="start-heading">

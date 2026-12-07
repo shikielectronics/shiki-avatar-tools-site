@@ -8,11 +8,10 @@
 .export-benchmark__row + .export-benchmark__row { margin-top: 1rem; }
 
 .export-benchmark__reading {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
   align-items: baseline;
-  gap: .25rem 1rem;
+  column-gap: .6rem;
   margin-bottom: .35rem;
 }
 
@@ -25,6 +24,8 @@
   font-weight: 700;
   line-height: 1.15;
   font-variant-numeric: tabular-nums;
+  text-align: end;
+  white-space: nowrap;
 }
 
 .export-benchmark__value small { font-size: .65em; }
@@ -51,7 +52,17 @@
   white-space: nowrap;
 }
 
-.export-benchmark figcaption { margin-top: 1rem; }
+.export-benchmark__notes {
+  display: grid;
+  gap: .35rem;
+  margin-top: 1rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--rule);
+  font-size: .8125rem;
+  line-height: 1.6;
+}
+
+.export-benchmark__notes p { margin: 0; }
 
 .export-benchmark__row--legacy .export-benchmark__fill {
   background: color-mix(in srgb, var(--ink) 55%, var(--surface));
@@ -77,7 +88,13 @@
 }
 
 .export-benchmark__identity a {
+  min-width: 0;
+  overflow-wrap: anywhere;
   font-size: .82rem;
   text-decoration: underline;
   text-underline-offset: .2em;
+}
+
+@media (max-width: 37.5rem) {
+  .export-benchmark__identity { display: grid; gap: .1rem; }
 }
