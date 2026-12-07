@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="VRChat向けアバターをUnityからVRMへ。見た目や表情、揺れものを確認しながら、VRM 0.x／1.0に手軽に書き出せるUnity拡張です。">
+  <meta name="description" content="VRChat向けに仕上げたアバターを、VRMでも使いたい人へ。見た目・表情・揺れものをUnity上で確認しながら、VRM 0.x／1.0へ書き出せるUnity拡張です。">
   <meta name="theme-color" content="#08080a">
   <title>Avatar Transmute — SHIKI Avatar Tools</title>
   <link rel="icon" href="../assets/svg/favicon.svg" type="image/svg+xml">
@@ -74,7 +74,7 @@
           <div class="tool-meta"><img class="tool-glyph" src="../assets/svg/avatar-transmute.svg" alt="" width="48" height="48"><span data-i18n="beta" class="beta">β版</span></div>
           <h1 id="page-title">Avatar Transmute</h1>
           <p class="tool-kind">VRM Exporter</p>
-          <p data-i18n="detail_lead" class="lede">VRChat向けアバターをUnityからVRMへ。見た目や表情、揺れものを確認しながら、VRM 0.x／1.0に手軽に書き出せます。</p>
+          <p data-i18n="detail_lead" class="lede">VRChat向けに仕上げたアバターを、VRMでも使いたい人へ。見た目・表情・揺れものをUnity上で確認しながら、VRM 0.x／1.0へ書き出せます。</p>
           <div class="actions">
             <a class="btn btn-primary" href="../install.html"><svg class="icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="../assets/svg/icons.svg#download"></use></svg><span data-i18n="nav_install">VCC に追加</span></a>
             <a class="btn btn-secondary" href="../docs/avatar-transmute.html"><svg class="icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><use href="../assets/svg/icons.svg#book"></use></svg><span data-i18n="button_docs">使い方を見る</span></a>
@@ -92,10 +92,10 @@
   <section class="wrap transmute-engine" aria-labelledby="transmute-engine-title">
     <div class="transmute-engine-copy">
       <p class="eyebrow" data-i18n="transmute_engine_eyebrow">AVATAR TRANSMUTE ENGINE</p>
-      <h2 id="transmute-engine-title" data-i18n="transmute_engine_title">独自エンジンで、VRM変換を新しい体験に。</h2>
-      <p class="lede" data-i18n="transmute_engine_body">Avatar Transmute最大の特徴は、独自のVRM変換エンジン。別のVRMエクスポーターを追加せず、Unity上でアバターの確認からVRM 0.x／1.0の書き出しまで完結します。</p>
+      <h2 id="transmute-engine-title" data-i18n="transmute_engine_title">別ツールを増やさず、UnityだけでVRMへ。</h2>
+      <p class="lede" data-i18n="transmute_engine_body">独自のVRM変換エンジンを内蔵しているため、別のVRMエクスポーターを追加する必要がありません。普段のVRChat用プロジェクトのまま、確認からVRM 0.x／1.0の書き出しまで一つで完結します。</p>
     </div>
-    <div class="transmute-engine-flow" role="img" data-i18n-label="transmute_engine_flow_label" aria-label="UnityのアバターをAvatar Transmute独自エンジンでVRMに変換">
+    <div class="transmute-engine-flow" role="img" data-i18n-label="transmute_engine_flow_label" aria-label="UnityのアバターをAvatar Transmute独自エンジンでVRM 0.xまたは1.0に変換">
       <span class="engine-flow-node"><small>INPUT</small><strong>Unity Avatar</strong></span>
       <span class="engine-flow-arrow" aria-hidden="true">→</span>
       <span class="engine-flow-node engine-core"><small>INDEPENDENT ENGINE</small><strong>Avatar Transmute</strong></span>
@@ -106,10 +106,10 @@
 
   <section class="wrap conversion-comparison" aria-labelledby="comparison-title">
     <div class="comparison-copy">
-      <h2 id="comparison-title" data-i18n="comparison_title">元の見た目に近づけるシェーダー変換</h2>
-      <p class="lede" data-i18n="comparison_body">lilToonの色や質感設定をMToonへ自動変換し、元の印象に近づけます。特別な設定は不要です。同じポーズと照明で撮影したManukaで、髪・衣装・瞳の質感をお確かめください。</p>
-      <h3 data-i18n="transmute_material_title">髪や衣装の質感を引き継ぐ</h3>
-      <p class="muted" data-i18n="transmute_material_body">lilToonの多段影やリムをMToonで表現できる形に近似します。Poiyomi、UTS、Standard、URP Litの対応プロパティも読み取れます。見え方はシェーダーやビューアによって変わります。</p>
+      <h2 id="comparison-title" data-i18n="comparison_title">元の雰囲気を保ったまま、MToonへ変換</h2>
+      <p class="lede" data-i18n="comparison_body">VRChat向けに整えた色味や質感を、MToonへ自動変換して元の印象に近づけます。境界線を動かして、同じ姿勢・照明で撮ったManukaの髪・瞳・エプロンの質感を見比べてみてください。</p>
+      <h3 data-i18n="transmute_material_title">主なアバター向けシェーダーに対応</h3>
+      <p class="muted" data-i18n="transmute_material_body">lilToonの多段影やリムライト、加算MatCapなどをMToonで表現できる形に近似します。Poiyomi、UTS、Standard、URP Litの対応プロパティも読み取れます。見え方はシェーダー仕様やビューアによって変わります。</p>
     </div>
     <figure>
       <div class="comparison-media">
@@ -124,8 +124,8 @@
           </div>
         </div>
         <div class="comparison-frame" data-comparison>
-          <img src="../assets/images/manuka-vrc.webp?v=standard-75-5" alt="変換前のManuka（VRC／lilToon）" data-i18n-alt="comparison_before_alt" width="1200" height="1280" loading="lazy" decoding="async">
-          <img class="comparison-after" src="../assets/images/manuka-vrm.webp?v=standard-75-5" alt="変換後のManuka（VRM／MToon）" data-i18n-alt="comparison_after_alt" width="1200" height="1280" loading="lazy" decoding="async">
+          <img src="../assets/images/manuka-vrc.webp?v=standard-75-5" alt="変換前のManuka（VRC／lilToon、正面Aポーズ）" data-i18n-alt="comparison_before_alt" width="1200" height="1280" loading="lazy" decoding="async">
+          <img class="comparison-after" src="../assets/images/manuka-vrm.webp?v=standard-75-5" alt="変換後のManuka（VRM／MToon、正面Aポーズ）" data-i18n-alt="comparison_after_alt" width="1200" height="1280" loading="lazy" decoding="async">
           <div class="comparison-divider" aria-hidden="true">
             <span class="comparison-handle" data-enhanced hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 8l-4 4 4 4m6-8 4 4-4 4"/></svg></span>
           </div>
@@ -133,7 +133,7 @@
         </div>
       </div>
       <figcaption class="comparison-caption">
-        <p class="comparison-hint" id="comparison-hint" data-i18n="comparison_hint" data-enhanced hidden>境界線をドラッグするか、矢印キーで動かしてください。</p>
+        <p class="comparison-hint" id="comparison-hint" data-i18n="comparison_hint" data-enhanced hidden>境界線をドラッグするか、矢印キーで変換前後を見比べてください。</p>
         <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a>
       </figcaption>
     </figure>
@@ -141,8 +141,8 @@
   <section class="wrap section transmute-motion" aria-labelledby="transmute-motion-title">
     <div class="section-intro">
       <p class="eyebrow" data-i18n="transmute_motion_eyebrow">VRC AVATAR / VRM CONVERSION</p>
-      <h2 id="transmute-motion-title" data-i18n="transmute_motion_title">VRCアバターを、そのままVRMへ。</h2>
-      <p class="lede" data-i18n="transmute_motion_intro">揺れものとコライダーを自然な形で変換。</p>
+      <h2 id="transmute-motion-title" data-i18n="transmute_motion_title">動いたときの揺れも、VRM側へ引き継ぐ。</h2>
+      <p class="lede" data-i18n="transmute_motion_intro">髪や衣装の揺れをVRM側でも確認できるよう、PhysBoneとコライダーをSpringBoneへ変換します。動画の左右で、ツインテール・尻尾・エプロンの動きを見比べてみてください。</p>
     </div>
     <figure class="motion-feature-visual">
       <div class="motion-video-frame">
@@ -160,62 +160,62 @@
           <source src="../assets/videos/manuka-walk-comparison.mp4?v=playmode-walk-20261207" type="video/mp4">
         </video>
       </div>
-    <figcaption><span data-i18n="transmute_motion_video_caption">同じ歩行クリップをUnityで再生し、画角と照明を揃えて撮影</span> · <a data-i18n="transmute_motion_video_credit" href="https://github.com/Kinemiq/free-game-animations" target="_blank" rel="noreferrer">歩行モーション：Quaternius / KinemIQ · CC0 1.0</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
+    <figcaption><span data-i18n="transmute_motion_video_caption">同じ歩行モーションをUnityで再生し、同じ画角・照明で撮影した比較映像</span> · <a data-i18n="transmute_motion_video_credit" href="https://github.com/Kinemiq/free-game-animations" target="_blank" rel="noreferrer">歩行モーション：Quaternius / KinemIQ · CC0 1.0</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
     </figure>
     <div class="motion-feature-points">
       <article>
         <p class="motion-point-label" data-i18n="transmute_motion_point_one_label">01 / MOTION</p>
-        <h3 data-i18n="transmute_motion_point_one_title">歩行中の揺れも、自然に。</h3>
-        <p data-i18n="transmute_motion_point_one_body">合成リグで揺れ幅と収まり方を検証し、PhysBoneからSpringBoneへの変換を調整。動画で変換前後を比べられます。</p>
+        <h3 data-i18n="transmute_motion_point_one_title">髪や尻尾の揺れ方を近づける</h3>
+        <p data-i18n="transmute_motion_point_one_body">PhysBoneの硬さ・減衰・重力などをSpringBoneへ変換し、合成リグで揺れ幅と収まり方を検証して調整しています。左右でツインテールや尻尾の揺れ返りを見比べられます。</p>
       </article>
       <article>
         <p class="motion-point-label" data-i18n="transmute_motion_point_two_label">02 / COLLISION</p>
-        <h3 data-i18n="transmute_motion_point_two_title">身体への貫通を抑える</h3>
-        <p data-i18n="transmute_motion_point_two_body">対応するコライダーを変換し、身体用コライダーも加えます。髪や衣装の動きと身体との接触を比べられます。</p>
+        <h3 data-i18n="transmute_motion_point_two_title">身体へのめり込みを抑える</h3>
+        <p data-i18n="transmute_motion_point_two_body">対応するPhysBoneコライダーを変換し、必要に応じて身体用コライダーも補います。歩行中のエプロンや髪が脚・胴体に触れる箇所を見比べられます。</p>
       </article>
-      <p class="motion-capture-note" data-i18n="transmute_motion_runtime_note">VRC側は元のPhysBoneコライダー、VRM側は書き出したSpringBoneとコライダーを使用しています。揺れ方は再生環境によって異なる場合があります。</p>
+      <p class="motion-capture-note" data-i18n="transmute_motion_runtime_note">左のVRC側は元のPhysBoneとコライダー、右のVRM 1.0側は書き出したSpringBoneとコライダーで撮影しています。実際の揺れ方や当たり方は再生アプリや環境によって異なります。</p>
     </div>
   </section>
   <section class="wrap section workflow transmute-highlights" aria-labelledby="transmute-features-title">
-    <div class="section-intro"><h2 id="transmute-features-title" data-i18n="transmute_features_title">アバターらしさを、次の環境へ。</h2></div>
+    <div class="section-intro"><h2 id="transmute-features-title" data-i18n="transmute_features_title">表情も、いつもの衣装も、そのまま次へ。</h2></div>
     <ul class="steps">
-      <li><h3 data-i18n="transmute_expression_title">表情を割り当てて確かめる</h3><p data-i18n="transmute_expression_body">まばたきの左右は、BlendShapeで動く頂点の位置も使って判定します。自動で決めきれない候補は警告し、プレビューで確認・調整できます。対応する表情が揃えば、既存の表情からPerfect Sync向けの形も補えます。</p></li>
-      <li><h3 data-i18n="transmute_initial_title">いつもの衣装で書き出す</h3><p data-i18n="transmute_initial_body">対応するVRChatのEXメニューやModular Avatarのトグルを読み取り、FXの初期状態を評価します。普段の起動時に表示される衣装や小物を、出力に反映できます。</p></li>
+      <li><h3 data-i18n="transmute_expression_title">表情やウィンクを迷わず割り当てる</h3><p data-i18n="transmute_expression_body">口形やまばたきを自動検出し、まばたきの左右はBlendShapeで動く頂点位置も使って判定します。判断が割れる候補は警告してプレビューで調整でき、条件を満たせばPerfect Sync向けの表情も補えます。</p></li>
+      <li><h3 data-i18n="transmute_initial_title">いつもの衣装・小物の状態で書き出す</h3><p data-i18n="transmute_initial_body">対応するVRChatのEXメニューやModular Avatarのトグルを読み取り、FXの初期状態を評価します。普段の起動時に表示される衣装や小物の組み合わせを、そのまま出力へ反映できます。</p></li>
     </ul>
   </section>
   <section class="wrap section workflow" aria-labelledby="flow-title">
-    <div class="section-intro"><h2 data-i18n="transmute_workflow_title" id="flow-title">Unityで確認して、そのまま書き出し</h2></div>
+    <div class="section-intro"><h2 data-i18n="transmute_workflow_title" id="flow-title">元アバターを保ったまま、3ステップで書き出し</h2></div>
     <ol class="steps">
-      <li><h3 data-i18n="transmute_source_title">今使っているアバターから始める</h3><p data-i18n="transmute_source_body">Unity上で対象を選び、書き出し前に構成を診断します。Modular Avatarでセットアップした衣装は、対応環境でNDMFによる前処理を経て書き出せます。</p></li>
-      <li><h3 data-i18n="transmute_preview_title">変換設定をプレビューする</h3><p data-i18n="transmute_preview_body">表情の割り当てやマテリアルを確認し、必要に応じて調整します。自動割り当てを起点に、手作業を減らせます。</p></li>
-      <li><h3 data-i18n="transmute_export_title">利用先に合ったVRMを出力する</h3><p data-i18n="transmute_export_body">用途に合わせてVRM 0.xまたは1.0を選びます。書き出したファイルを利用先で開き、外観・表情・動きを確認します。</p></li>
+      <li><h3 data-i18n="transmute_source_title">使っているアバターを選んで診断する</h3><p data-i18n="transmute_source_body">Unity上で変換したいアバターを選ぶと、衣装・表情・揺れものの構成を書き出し前に診断します。Modular Avatarで組んだ衣装は、対応環境があれば一時コピー上でNDMF前処理を行って入力にできます。</p></li>
+      <li><h3 data-i18n="transmute_preview_title">自動割り当てを確認・調整する</h3><p data-i18n="transmute_preview_body">自動割り当てされた表情やマテリアル設定をプレビューで確認し、気になるところだけ調整します。ゼロから手作業で設定し直す手間を減らせます。</p></li>
+      <li><h3 data-i18n="transmute_export_title">用途に合うVRM形式で書き出す</h3><p data-i18n="transmute_export_body">使いたいアプリや配信ツールに合わせてVRM 0.xまたは1.0を選んで書き出します。出力後は利用先のビューアで見た目・表情・動きを確認して仕上げます。</p></li>
     </ol>
     <aside class="note">
       <h3 data-i18n="detail_before">使う前に</h3>
-      <p data-i18n="transmute_check_body">Unity 2022.3に対応しています。アバターを複製して処理するため、元のアバターを保持したまま書き出せます。対応しないシェーダーやPhysBoneの設定は、利用先のビューアで確認してください。</p>
+      <p data-i18n="transmute_check_body">対応環境はUnity 2022.3です。変換は複製したアバター上で行うため、元のアバターやアセットは変更されません。VRM規格の制約があるシェーダー表現やPhysBone設定は、利用先のビューアで最終確認してください。</p>
       <a class="inline-link" href="../docs/avatar-transmute.html"><span data-i18n="button_docs">使い方を見る</span></a>
     </aside>
     <aside class="note">
-      <h3 data-i18n="transmute_opt_title">いまの軽量化フローにつなぐ</h3>
-      <p data-i18n="transmute_opt_body">Avatar Transmuteから独立パッケージのAvatar Dynamics Optimizer（ADO）を実行し、生成した軽量化コピーを書き出しに使えます。MeshiaやAvatar Optimizer（AAO）で処理を確定したアバターも入力にできます。Modular Avatarの未処理構成を軽量化する場合は、先にNDMFで処理を確定してください。</p>
-      <p data-i18n="transmute_distribution">現在VCCで配布しているのは1.0.0-beta.33です。上記のADO連携は次期版2.0.0-alpha.1の機能です。</p>
+      <h3 data-i18n="transmute_opt_title">軽量化ツールと組み合わせて使う</h3>
+      <p data-i18n="transmute_opt_body">次期版（2.0.0-alpha.1）では、別パッケージのAvatar Dynamics Optimizer（ADO）をAvatar Transmuteから呼び出し、軽量化したコピーをそのまま書き出せます。MeshiaやAvatar Optimizer（AAO）で確定したアバターも入力でき、Modular Avatarの未処理構成を軽量化する場合は先にNDMFで確定して使います。</p>
+      <p data-i18n="transmute_distribution">現在VCCで公開しているのは 1.0.0-beta.33 です。本ページの2.0.0-alpha.1向け機能（ADO連携・新出力エンジン・下記検証機能など）は開発中の次期版に含まれます。</p>
     </aside>
   </section>
   <section class="wrap section workflow" id="conversion-quality" aria-labelledby="transmute-quality-title">
     <div class="section-intro">
-      <h2 id="transmute-quality-title" data-i18n="transmute_quality_title">書き出したVRMを確かめる</h2>
-      <p class="muted" data-i18n="transmute_quality_scope">2.0.0-alpha.1の変換機能と開発時の検証を紹介します。</p>
+      <h2 id="transmute-quality-title" data-i18n="transmute_quality_title">書き出し後の不具合を、早い段階で見つける</h2>
+      <p class="muted" data-i18n="transmute_quality_scope">開発中の次期版 2.0.0-alpha.1 に含まれる出力検査と、開発時の自動検証です。</p>
     </div>
     <ul class="steps">
-      <li><h3 data-i18n="transmute_quality_roundtrip_title">ファイル構造を検査し、読み戻す</h3><p data-i18n="transmute_quality_roundtrip_body">書き出し時にVRMの構造を検査します。読み戻し検証を有効にし、対応するUniVRMローダーがある場合は、出力したVRMを再読み込みして、メッシュやボーンの参照なども確認できます。</p></li>
-      <li><h3 data-i18n="transmute_quality_visual_title">色差と輪郭を計測する</h3><p data-i18n="transmute_quality_visual_body">開発時の回帰テストでは、元アバターと再読み込みしたVRMを同じカメラと照明で描画し、色差（CIE76 ΔE）、輪郭の重なり（IoU）、表情の差を確認します。</p></li>
-      <li><h3 data-i18n="transmute_quality_source_title">原本を保持して、変更を検証する</h3><p data-i18n="transmute_quality_source_body">変換は複製したアバターで行います。開発時の検証では、元データの設定やアセットのハッシュを処理前後で比較し、変更が入っていないか確認します。</p></li>
+      <li><h3 data-i18n="transmute_quality_roundtrip_title">VRMの構造検査と読み戻し確認</h3><p data-i18n="transmute_quality_roundtrip_body">書き出し時にglTF／VRMの構造を検査します。読み戻し検証を有効にし、対応するUniVRMローダーが導入されている環境では、出力ファイルを再読み込みしてメッシュやボーン参照も確認できます。</p></li>
+      <li><h3 data-i18n="transmute_quality_visual_title">見た目と表情の差を数値で追う</h3><p data-i18n="transmute_quality_visual_body">開発時の回帰テストでは、元アバターと再読み込みしたVRMを同じカメラ・照明で描画し、色差（CIE76 ΔE）、輪郭の重なり（IoU）、表情の差を継続的に確認しています。</p></li>
+      <li><h3 data-i18n="transmute_quality_source_title">元アバターが変わっていないか検証</h3><p data-i18n="transmute_quality_source_body">変換処理は常に複製上で行います。開発時の検証でも、元アバターの設定やアセットのハッシュを処理前後で比較し、元データへ変更が入らないことを確認しています。</p></li>
     </ul>
   </section>
   <section class="wrap section workflow" id="benchmark" aria-labelledby="benchmark-title">
     <div class="section-intro">
-      <h2 id="benchmark-title" data-i18n="benchmark_title">最適化されたエンジンによる高速なVRM出力</h2>
-      <p class="muted" data-i18n="benchmark_method">Avatar Transmute 2.0.0では、VRM出力エンジンを見直しました。同じアバターの記録では、旧版の約45秒から3.606秒へ、出力時間が約92%短くなりました。</p>
+      <h2 id="benchmark-title" data-i18n="benchmark_title">待ち時間を減らし、確認と調整をテンポよく</h2>
+      <p class="muted" data-i18n="benchmark_method">次期版2.0.0-alpha.1ではVRM出力エンジンを見直しました。Linneでの記録では旧版の概算約45秒から3.606秒（約92%短縮）になり、調整と再書き出しを繰り返す負担を減らせます。</p>
     </div>
     <figure class="export-benchmark" aria-labelledby="benchmark-title" data-benchmark-max="50">
       <div class="export-benchmark__row export-benchmark__row--legacy" style="--export-ratio: 0.9">
@@ -260,7 +260,7 @@
         </div>
       </div>
       <div class="export-benchmark__scale" aria-hidden="true"><span>0 s</span><span>10 s</span><span>20 s</span><span>30 s</span><span>40 s</span><span>50 s</span></div>
-      <figcaption class="muted" data-i18n="benchmark_scope">旧版の値は、出力エンジンの高速化前に記録した概算です。2.0.0の各バーは、2.0.0-alpha.1で初回を除いた成功5試行の中央値です（Unity 2022.3.22f1、VRM 1.0、Modular Avatarの自動ベイクなし）。軽量化処理は実行せず、VRMを書き出す処理にかかった時間を計測しました。旧版とは測定手順が異なります。</figcaption>
+      <figcaption class="muted" data-i18n="benchmark_scope">1.0.0の値は出力エンジンの高速化前に記録した概算で、測定手順が異なります。2.0.0の各バーは開発版2.0.0-alpha.1で初回を除いた成功5試行の中央値です（Unity 2022.3.22f1、VRM 1.0、Modular Avatarの自動ベイクなし、軽量化処理なし・VRM書き出し時間のみ）。</figcaption>
     </figure>
   </section>
   <section class="start-band" aria-labelledby="start-heading">
