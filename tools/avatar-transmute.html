@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=compare-hint-position-20261204">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=avatar-copy-short-20261204" defer></script>
+  <script src="../assets/js/translations.js?v=playmode-walk-20261207" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -144,7 +144,7 @@
           <span data-i18n="transmute_motion_after_label">変換後 · VRM 1.0 / SpringBone</span>
         </div>
       </div>
-      <figcaption><span data-i18n="transmute_motion_video_caption">同じ歩行クリップを再生し、カメラ・照明を固定してUnityで別々に撮影</span> · <a data-i18n="transmute_motion_video_credit" href="https://github.com/Kinemiq/free-game-animations" target="_blank" rel="noreferrer">歩行モーション：Quaternius / KinemIQ · CC0 1.0</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
+    <figcaption><span data-i18n="transmute_motion_video_caption">同じ歩行クリップをUnityで再生し、画角と照明を揃えて撮影</span> · <a data-i18n="transmute_motion_video_credit" href="https://github.com/Kinemiq/free-game-animations" target="_blank" rel="noreferrer">歩行モーション：Quaternius / KinemIQ · CC0 1.0</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
     </figure>
     <div class="motion-feature-points">
       <article>
@@ -157,7 +157,7 @@
         <h3 data-i18n="transmute_motion_point_two_title">身体への貫通を抑える</h3>
         <p data-i18n="transmute_motion_point_two_body">対応するコライダーを変換し、身体用コライダーも加えます。髪や衣装の動きと身体との接触を比べられます。</p>
       </article>
-      <p class="motion-capture-note" data-i18n="transmute_motion_runtime_note">VRMのSpringBoneの動きは、再生アプリや物理演算の実装によって異なる場合があります。</p>
+      <p class="motion-capture-note" data-i18n="transmute_motion_runtime_note">VRC側は元のPhysBoneコライダー、VRM側は書き出したSpringBoneとコライダーを使用しています。揺れ方は再生環境によって異なる場合があります。</p>
     </div>
   </section>
   <section class="wrap section workflow transmute-highlights" aria-labelledby="transmute-features-title">
