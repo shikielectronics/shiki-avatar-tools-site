@@ -10,9 +10,9 @@
   <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; if (localStorage.getItem('shiki-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch {}</script>
   <link rel="stylesheet" href="../assets/css/style.css?v=footer-brand-20261207">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
-  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=comparison-legend-20261207">
+  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=engine-compatibility-20261207">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=aligned-rows-20261207">
-  <script src="../assets/js/translations.js?v=aligned-rows-20261207" defer></script>
+  <script src="../assets/js/translations.js?v=engine-compatibility-20261207" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -101,6 +101,23 @@
       <span class="engine-flow-node engine-core"><small>INDEPENDENT ENGINE</small><strong>Avatar Transmute</strong></span>
       <span class="engine-flow-arrow" aria-hidden="true">→</span>
       <span class="engine-flow-node"><small>OUTPUT</small><strong>VRM 0.x / 1.0</strong></span>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="transmute-compatibility-title">
+    <div class="section-intro">
+      <h2 id="transmute-compatibility-title" data-i18n="transmute_compatibility_title">安定した書き出しと、柔軟なツール連携</h2>
+      <p class="lede" data-i18n="transmute_compatibility_body">開発中の2.0.0-alpha.1では、通常のVRM変換はUnity上のSHIKI Avatar Toolsで完結します。使い慣れた制作ツールも、対応する工程で活かせます。</p>
+    </div>
+    <div class="transmute-compatibility-points">
+      <article>
+        <h3 data-i18n="transmute_compatibility_native_title">外部エクスポーターに依存しない</h3>
+        <p data-i18n="transmute_compatibility_native_body">マテリアル変換からVRMファイルの生成まで、内蔵エンジンが処理します。UniVRMなどの外部エクスポーターを追加せず、VRM 0.x／1.0を書き出せます。</p>
+      </article>
+      <article>
+        <h3 data-i18n="transmute_compatibility_workflow_title">Modular Avatarで組んだ衣装にも対応</h3>
+        <p data-i18n="transmute_compatibility_workflow_body">Modular Avatar（MA）とNDMFが入った対応環境で自動ベイクを有効にすると、元のアバターを保持したまま、複製上で衣装を適用して書き出せます。MeshiaやAvatar Optimizer（AAO）で処理済みのアバターも変換できます。</p>
+      </article>
     </div>
   </section>
 
