@@ -498,7 +498,7 @@ summary::-webkit-details-marker { display: none; }
 .footer-main nav { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem 2.15rem; }
 .footer-group { display: grid; align-content: start; gap: .45rem; }
 .footer-meta a:hover, .site-footer nav a:hover { color: var(--ink); text-decoration: underline; }
-.site-footer .brand img { filter: grayscale(1); }
+.site-footer .footer-brand img { width: 3rem; height: auto; flex: none; }
 
 @media (prefers-reduced-motion: no-preference) {
   .btn:is(:hover,:focus-visible) .action-arrow { animation: tick-arrow 145ms steps(2,end) both; }
