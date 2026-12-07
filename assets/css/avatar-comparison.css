@@ -52,24 +52,7 @@
 .comparison-copy h2 { font-weight: 650; }
 .comparison-copy .lede { margin-top: .9rem; text-wrap: pretty; }
 :lang(ja) .comparison-copy .lede { word-break: auto-phrase; }
-.comparison-hint { margin-top: 1rem; color: var(--muted); font-size: .875rem; }
-.comparison-frame .comparison-hint {
-  position: absolute;
-  z-index: 3;
-  right: .65rem;
-  bottom: .65rem;
-  max-width: calc(100% - 1.3rem);
-  margin: 0;
-  padding: .4rem .55rem;
-  border: 1px solid rgba(255, 255, 255, .22);
-  border-radius: 2px;
-  color: #f4f4f5;
-  background: rgba(9, 9, 11, .94);
-  font-size: .75rem;
-  line-height: 1.45;
-  text-align: right;
-  pointer-events: none;
-}
+.comparison-media { overflow: hidden; border: 1px solid var(--strong-rule); border-radius: var(--radius); }
 .comparison-frame {
   --split: 50%;
   position: relative;
@@ -77,28 +60,9 @@
   overflow: hidden;
   aspect-ratio: 15 / 16;
   background: #13121a;
-  border: 1px solid var(--strong-rule);
-  border-radius: var(--radius);
 }
 .comparison-frame img { width: 100%; height: 100%; object-fit: cover; image-rendering: auto; }
 .comparison-after { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--split)); }
-.comparison-labels {
-  position: absolute;
-  z-index: 1;
-  inset: .7rem .7rem auto;
-  display: flex;
-  justify-content: space-between;
-  gap: .4rem;
-  pointer-events: none;
-}
-.comparison-labels span {
-  padding: .28rem .45rem;
-  border: 1px solid #696170;
-  border-radius: var(--radius);
-  color: #f7f5f8;
-  background: #1b1723;
-  font: 560 .72rem/1.4 var(--mono);
-}
 .comparison-divider {
   position: absolute;
   inset: 0 auto 0 clamp(0px, var(--split), calc(100% - 1px));
@@ -120,7 +84,7 @@
   color: #f7f5f8;
   background: #1b1723;
 }
-.comparison-frame:has(.comparison-range:focus-visible) { outline: 2px solid var(--brand-violet-ink); outline-offset: 4px; }
+.comparison-media:has(.comparison-range:focus-visible) { outline: 2px solid var(--brand-violet-ink); outline-offset: 4px; }
 .comparison-range {
   position: absolute;
   z-index: 2;
@@ -135,8 +99,9 @@
 }
 .comparison-range::-webkit-slider-thumb { appearance: none; width: 2px; height: 2.75rem; }
 .comparison-range::-moz-range-thumb { width: 2px; height: 2.75rem; border: 0; }
-.comparison-credit { margin-top: .65rem; font-size: .8125rem; }
-.comparison-credit a { color: var(--muted); }
+.comparison-caption { display: grid; gap: .35rem; margin-top: .65rem; color: var(--muted); font-size: .8125rem; line-height: 1.5; }
+.comparison-caption a { justify-self: start; color: inherit; }
+.comparison-hint { margin: 0; text-align: end; }
 .transmute-motion { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(19rem, .95fr); gap: 1.25rem clamp(1.5rem, 4vw, 3.75rem); border-bottom: 1px solid var(--rule); }
 .transmute-motion .section-intro { grid-column: 1 / -1; margin-bottom: .2rem; }
 .transmute-motion .section-intro h2 { font-size: clamp(1.75rem, 3.4vw, 2.75rem); }
@@ -144,7 +109,7 @@
 .motion-feature-visual { align-self: start; min-width: 0; margin: 0; }
 .motion-video-frame { position: relative; overflow: hidden; border: 1px solid var(--rule); background: #08080a; }
 .motion-feature-visual video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #08080a; }
-.motion-video-labels {
+.comparison-labels {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   border-bottom: 1px solid var(--rule);
@@ -153,9 +118,9 @@
   text-align: center;
   font: 600 .75rem/1.4 var(--font);
 }
-.motion-video-labels > div { padding: .4rem .25rem; overflow-wrap: anywhere; }
-.motion-video-labels > div + div { border-inline-start: 1px solid var(--rule); }
-.motion-video-labels small { display: block; color: var(--muted); font: 500 .7rem/1.4 var(--mono); }
+.comparison-labels > div { padding: .4rem .25rem; overflow-wrap: anywhere; }
+.comparison-labels > div + div { border-inline-start: 1px solid var(--rule); }
+.comparison-labels small { display: block; color: var(--muted); font: 500 .7rem/1.4 var(--mono); }
 .motion-feature-visual figcaption { margin-top: .55rem; color: var(--meta); font-size: .78rem; }
 .motion-feature-visual figcaption a { color: inherit; }
 .motion-feature-points { display: grid; align-content: start; gap: 1.5rem; }
