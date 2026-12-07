@@ -10,9 +10,9 @@
   <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; if (localStorage.getItem('shiki-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch {}</script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
-  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=compare-hint-position-20261204">
+  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=walk-labels-20261207">
   <link rel="stylesheet" href="../assets/css/export-benchmark.css?v=avatars-3">
-  <script src="../assets/js/translations.js?v=playmode-walk-20261207" defer></script>
+  <script src="../assets/js/translations.js?v=walk-labels-20261207" defer></script>
   <script src="../assets/js/export-benchmark.js?v=avatars-2" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
@@ -136,13 +136,19 @@
     </div>
     <figure class="motion-feature-visual">
       <div class="motion-video-frame">
+        <div class="motion-video-labels">
+          <div>
+            <span data-i18n="transmute_motion_before_format">変換前 · VRC</span>
+            <small>PhysBone</small>
+          </div>
+          <div>
+            <span data-i18n="transmute_motion_after_format">変換後 · VRM 1.0</span>
+            <small>SpringBone</small>
+          </div>
+        </div>
         <video class="motion-demo-video" data-motion-demo autoplay loop muted playsinline controls preload="metadata" poster="../assets/images/manuka-walk-poster.webp?v=playmode-walk-20261207" aria-label="変換前後のManukaに同じ歩行サイクルを適用した比較映像" data-i18n-label="transmute_motion_video_alt">
           <source src="../assets/videos/manuka-walk-comparison.mp4?v=playmode-walk-20261207" type="video/mp4">
         </video>
-        <div class="comparison-labels motion-video-labels" aria-hidden="true">
-          <span data-i18n="transmute_motion_before_label">変換前 · VRC / PhysBone</span>
-          <span data-i18n="transmute_motion_after_label">変換後 · VRM 1.0 / SpringBone</span>
-        </div>
       </div>
     <figcaption><span data-i18n="transmute_motion_video_caption">同じ歩行クリップをUnityで再生し、画角と照明を揃えて撮影</span> · <a data-i18n="transmute_motion_video_credit" href="https://github.com/Kinemiq/free-game-animations" target="_blank" rel="noreferrer">歩行モーション：Quaternius / KinemIQ · CC0 1.0</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka · ©ジンゴ / STUDIO JINGO</a></figcaption>
     </figure>

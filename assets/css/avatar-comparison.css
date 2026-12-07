@@ -144,7 +144,18 @@
 .motion-feature-visual { align-self: start; min-width: 0; margin: 0; }
 .motion-video-frame { position: relative; overflow: hidden; border: 1px solid var(--rule); background: #08080a; }
 .motion-feature-visual video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #08080a; }
-.motion-video-labels { z-index: 1; }
+.motion-video-labels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--ink);
+  text-align: center;
+  font: 600 .75rem/1.4 var(--font);
+}
+.motion-video-labels > div { padding: .4rem .25rem; overflow-wrap: anywhere; }
+.motion-video-labels > div + div { border-inline-start: 1px solid var(--rule); }
+.motion-video-labels small { display: block; color: var(--muted); font: 500 .7rem/1.4 var(--mono); }
 .motion-feature-visual figcaption { margin-top: .55rem; color: var(--meta); font-size: .78rem; }
 .motion-feature-visual figcaption a { color: inherit; }
 .motion-feature-points { display: grid; align-content: start; gap: 1.5rem; }
