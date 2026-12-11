@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="アバターを軽くしたいけれど、見た目や表情、揺れものは崩したくない人へ。負荷の内訳を見ながら、元アバターを残したまま必要な項目だけ軽量化できるUnity拡張です。">
+  <meta name="description" content="見た目・表情・揺れものは崩さずに、アバターを軽く。負荷の内訳と目標ランクを見ながら、効くところだけを、元アバターを残したまま軽量化できるUnity拡張です。">
   <meta name="theme-color" content="#08080a">
   <title>Avatar Dynamics Optimizer — SHIKI Avatar Tools</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SHIKI Avatar Tools">
   <meta property="og:title" content="Avatar Dynamics Optimizer — SHIKI Avatar Tools">
-  <meta property="og:description" content="アバターを軽くしたいけれど、見た目や表情、揺れものは崩したくない人へ。負荷の内訳を見ながら、元アバターを残したまま必要な項目だけ軽量化できるUnity拡張です。">
+  <meta property="og:description" content="見た目・表情・揺れものは崩さずに、アバターを軽く。負荷の内訳と目標ランクを見ながら、効くところだけを、元アバターを残したまま軽量化できるUnity拡張です。">
   <meta property="og:url" content="https://shikielectronics.github.io/shiki-avatar-tools-site/tools/avatar-dynamics-optimizer.html">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:image" content="https://shikielectronics.github.io/shiki-avatar-tools-site/assets/images/social/avatar-dynamics-optimizer.png">
@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="../assets/css/style.css?v=footer-brand-20261207">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
   <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=comparison-legend-20261207">
-  <script src="../assets/js/translations.js?v=ado-page-20261207" defer></script>
+  <script src="../assets/js/translations.js?v=product-copy-20261211" defer></script>
   <script src="../assets/js/script.js?v=manuka-1" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
 </head>
@@ -84,7 +84,7 @@
             <div class="tool-meta"><img class="tool-glyph" src="../assets/images/avatar-dynamics-optimizer.png" alt="" width="48" height="48"><span data-i18n="alpha" class="beta">α版</span></div>
             <h1 id="page-title">Avatar Dynamics Optimizer</h1>
             <p class="tool-kind">Avatar Optimizer</p>
-            <p data-i18n="ado_lead" class="lede">アバターを軽くしたいけれど、見た目や表情、揺れものは崩したくない人へ。負荷の内訳を見ながら、元アバターを残したまま必要な項目だけ軽量化できるUnity拡張です。</p>
+            <p data-i18n="ado_lead" class="lede">見た目・表情・揺れものは崩さずに、アバターを軽く。負荷の内訳と目標ランクを見ながら、効くところだけを、元アバターを残したまま軽量化できるUnity拡張です。</p>
             <div class="actions">
               <p class="product-availability" data-i18n="product_release_pending">配布準備中</p>
               <a class="btn btn-secondary" href="./avatar-transmute.html"><span data-i18n="ado_transmute_link">Avatar Transmute を見る</span><svg class="icon action-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg?v=keyline-20261208#right"></use></svg></a>
@@ -102,8 +102,8 @@
     <section class="wrap transmute-engine" aria-labelledby="ado-engine-title">
       <div class="transmute-engine-copy">
         <p class="eyebrow" data-i18n="ado_engine_eyebrow">STANDALONE-FIRST OPTIMIZER</p>
-        <h2 id="ado-engine-title" data-i18n="ado_engine_title">特定のSDKに縛られず、元アバターを守って軽量化。</h2>
-        <p class="lede" data-i18n="ado_engine_body">最適化コアはVRCSDKやNDMFに直接依存せず、単体で軽量化コピーを生成できます。導入済みの環境では、VRCSDKビルドやNDMFのOptimizingフェーズでの自動適用にもそのまま接続できます。</p>
+        <h2 id="ado-engine-title" data-i18n="ado_engine_title">元アバターには触れずに、軽くしたコピーを作る。</h2>
+        <p class="lede" data-i18n="ado_engine_body">最適化の中核はVRCSDKやNDMFに依存せず、単体で軽量化コピーを作れます。導入済みの環境なら、VRCSDKのビルド時やNDMFのOptimizingフェーズで自動適用することもできます。</p>
       </div>
       <div class="transmute-engine-flow" role="img" data-i18n-label="ado_engine_flow_label" aria-label="UnityアバターをAvatar Dynamics Optimizerで非破壊に軽量化コピーまたはビルドへ適用">
         <span class="engine-flow-node"><small>INPUT</small><strong>Unity Avatar</strong></span>
@@ -116,49 +116,49 @@
 
     <section class="wrap section workflow transmute-highlights" aria-labelledby="ado-features-title">
       <div class="section-intro">
-        <h2 id="ado-features-title" data-i18n="ado_features_title">効くところから軽くして、崩れを防ぐ。</h2>
+        <h2 id="ado-features-title" data-i18n="ado_features_title">効くところから軽くして、崩れは防ぐ。</h2>
       </div>
       <ul class="steps">
         <li>
-          <h3 data-i18n="ado_decimate_title">ポリゴンを減らしつつ、境目の割れを抑える</h3>
-          <p data-i18n="ado_decimate_body">Burst対応のQEM削減とシーム同期縮約により、UV・法線・マテリアル境界のずれを抑えて面数を減らします。Fast／Balanced／HighQualityの品質モードを選べます。</p>
+          <h3 data-i18n="ado_decimate_title">ポリゴンを減らしても、継ぎ目は割れない</h3>
+          <p data-i18n="ado_decimate_body">見た目への影響が小さい面から減らし、UV・法線・マテリアルの境目はそろえたまま縮めます。速さ優先から品質優先まで3段階で選べます（Burst対応のQEM削減）。</p>
         </li>
         <li>
-          <h3 data-i18n="ado_occlusion_title">衣装に隠れた面だけを、動きも見て整理する</h3>
-          <p data-i18n="ado_occlusion_body">レイキャストによる遮蔽面解析で不可視の三角形を除去します。複数ポーズで露出する面は保護し、アニメーションで着脱・透過される衣装は遮蔽側から自動で外します。</p>
+          <h3 data-i18n="ado_occlusion_title">服に隠れた面だけを、動いても見えない範囲で削除</h3>
+          <p data-i18n="ado_occlusion_body">衣装の下で見えない三角形を探して取り除きます。ポーズを変えると見える面は残し、アニメーションで脱ぎ着や透過をする衣装は判定から自動で外します。</p>
         </li>
         <li>
-          <h3 data-i18n="ado_dynamics_title">PhysBone・ボーン・BlendShapeの負荷をまとめる</h3>
-          <p data-i18n="ado_dynamics_body">設定が一致するPhysBoneを安全条件つきで統合し、アニメーションや掴み・Constraint対象は自動で保持します。未使用ボーン整理や定数・ゼロ差分BlendShapeの最適化にも対応します。</p>
+          <h3 data-i18n="ado_dynamics_title">揺れもの・ボーン・シェイプキーの数をまとめて減らす</h3>
+          <p data-i18n="ado_dynamics_body">設定が同じPhysBoneを安全な条件の範囲で統合し、アニメーション・掴み・Constraintで使うものは自動で残します。使われていないボーンや、動かないBlendShapeも整理します。</p>
         </li>
         <li>
-          <h3 data-i18n="ado_vram_title">テクスチャとマテリアルのVRAM消費を抑える</h3>
-          <p data-i18n="ado_vram_body">未使用テクスチャスロットの削除、単色・フラット法線の簡略化、重複排除、UV安全クロップに加え、Standard／lilToon／MToonの等価統合と安全アトラス化で描画負荷を減らします。</p>
+          <h3 data-i18n="ado_vram_title">テクスチャとマテリアルを整理して、VRAMと描画負荷を下げる</h3>
+          <p data-i18n="ado_vram_body">使っていないテクスチャや単色の画像を簡略化し、重複を除いてUVに合わせて切り詰めます。Standard／lilToon／MToonは見た目が変わらない範囲でマテリアルを統合・アトラス化します。</p>
         </li>
       </ul>
     </section>
 
     <section class="wrap section workflow" aria-labelledby="ado-flow-title">
       <div class="section-intro">
-        <h2 id="ado-flow-title" data-i18n="ado_workflow_title">目標ランクに合わせて、3ステップで軽量化</h2>
+        <h2 id="ado-flow-title" data-i18n="ado_workflow_title">目標ランクを決めて、3ステップで軽量化</h2>
       </div>
       <ol class="steps">
         <li>
-          <h3 data-i18n="ado_step1_title">負荷の内訳を測り、目標を選ぶ</h3>
-          <p data-i18n="ado_step1_body">アバターを選ぶと三角形数・PhysBone・ボーン・VRAMなどの現在値を解析します。VRChat（PC／Android）のPerformance Rankやcluster、カスタム上限に対し、Auto-Planで最小限の最適化案を作成できます。</p>
+          <h3 data-i18n="ado_step1_title">今の重さを測り、目指すランクを選ぶ</h3>
+          <p data-i18n="ado_step1_body">アバターを選ぶと、三角形数・PhysBone・ボーン・VRAMなどの現在値を表示します。VRChat（PC／Android）のPerformance Rankやcluster、独自の上限を選べば、Auto-Planが必要最小限の最適化案を作ります。</p>
         </li>
         <li>
-          <h3 data-i18n="ado_step2_title">保護対象とメッシュ設定を調整する</h3>
-          <p data-i18n="ado_step2_body">Polygons・Covered・Bones・Structure・Meshesの各ページで、顔・表情の保護、除去箱、メッシュ別の削減率を調整します。安全制約で目標に届かない場合は理由を明示します。</p>
+          <h3 data-i18n="ado_step2_title">守りたいところを決めて微調整</h3>
+          <p data-i18n="ado_step2_body">顔や表情の保護、削除しない範囲、メッシュごとの削減率を各ページで調整できます。安全のために目標へ届かない場合は、その理由を表示します。</p>
         </li>
         <li>
-          <h3 data-i18n="ado_step3_title">コピー出力かビルド時適用を選ぶ</h3>
-          <p data-i18n="ado_step3_body">元アバターを残したまま軽量化Prefabコピーを出力できるほか、対応環境ではVRCSDK／NDMFビルド時の自動適用や、次期Avatar Transmute（2.0.0-alpha.1）からの呼び出しにも対応します。</p>
+          <h3 data-i18n="ado_step3_title">コピーで出力するか、ビルド時に自動適用</h3>
+          <p data-i18n="ado_step3_body">元アバターを残したまま、軽量化したPrefabのコピーを出力できます。対応環境ではVRCSDK／NDMFのビルド時に自動で適用したり、次期Avatar Transmute（2.0.0-alpha.1）から呼び出したりもできます。</p>
         </li>
       </ol>
       <aside class="note">
         <h3 data-i18n="detail_before">使う前に</h3>
-        <p data-i18n="ado_before_body">対応環境はUnity 2022.3（検証環境 2022.3.22f1）です。すべての処理はCopy-on-Writeの複製上で実行し、元アバター・Prefab・Animator・マテリアルは改変しません。出力後の見た目や揺れ、VRChat上のランク表示は実機環境で確認してください。</p>
+        <p data-i18n="ado_before_body">対応環境はUnity 2022.3（検証環境 2022.3.22f1）です。処理はすべて複製の上で行い、元のアバター・Prefab・Animator・マテリアルは変更しません。出力後の見た目や揺れ、VRChatでのランク表示は実際の環境で確認してください。</p>
       </aside>
       <aside class="note">
         <h3 data-i18n="ado_distribution_title">開発状況と配布予定</h3>
@@ -168,29 +168,29 @@
 
     <section class="wrap section workflow" id="ado-safety" aria-labelledby="ado-safety-title">
       <div class="section-intro">
-        <h2 id="ado-safety-title" data-i18n="ado_safety_title">ギミックや元データを壊さないための検証</h2>
+        <h2 id="ado-safety-title" data-i18n="ado_safety_title">ギミックを壊さず、元データも変えないための検証</h2>
         <p class="muted" data-i18n="ado_safety_scope">開発版 1.0.0-alpha.1 の参照保護と、Unityエディター上の検証状況です。</p>
       </div>
       <ul class="steps">
         <li>
-          <h3 data-i18n="ado_safety_ref_title">アニメーションと動的参照を自動走査</h3>
-          <p data-i18n="ado_safety_ref_body">AnimatorやVRChatのPlayable Layers（Override・SubStateMachine・BlendTree）を走査し、表示切替・材質変更・透過・BlendShape・Contact・Constraint・VRM表情の参照先を保護します。</p>
+          <h3 data-i18n="ado_safety_ref_title">アニメーションが使うものは自動で守る</h3>
+          <p data-i18n="ado_safety_ref_body">AnimatorとVRChatのPlayable Layers（Override・SubStateMachine・BlendTreeを含む）を調べ、表示切替・マテリアル変更・透過・BlendShape・Contact・Constraint・VRM表情が参照するものを保護します。</p>
         </li>
         <li>
-          <h3 data-i18n="ado_safety_crack_title">変形時のポリ割れ検査と自動ロールバック</h3>
-          <p data-i18n="ado_safety_crack_body">減面後は静止状態・±35°の曲げ姿勢・主要BlendShape適用状態で新規開口エッジを検査します。割れを検出したメッシュは減面結果を自動拒否し、元メッシュを安全に保持します。</p>
+          <h3 data-i18n="ado_safety_crack_title">割れたら、その減面は自動で取り消す</h3>
+          <p data-i18n="ado_safety_crack_body">減面後は、静止状態・±35°に曲げた姿勢・主なBlendShapeを適用した状態で、新しくできた穴を検査します。割れが見つかったメッシュは減面結果を採用せず、元のメッシュを残します。</p>
         </li>
         <li>
           <h3 data-i18n="ado_safety_test_title">自動回帰テストと3アバターでの実測</h3>
-          <p data-i18n="ado_safety_test_body">EditModeテスト123件の合格に加え、Linne・Linne_kisekae・MANUKAのバッチ計測でポリゴン数・PhysBone数・VRAMと減面パス内の割れ0件を確認しています。処理時間のさらなる高速化とVRChat実機確認は今後の課題です。</p>
+          <p data-i18n="ado_safety_test_body">EditModeテスト123件に合格し、Linne・Linne_kisekae・MANUKAでポリゴン数・PhysBone数・VRAMを計測、減面による割れ0件を確認しています。処理時間のさらなる短縮とVRChat上での確認は今後の課題です。</p>
         </li>
       </ul>
     </section>
 
     <section class="start-band" aria-labelledby="start-heading">
       <div class="wrap start-inner">
-        <div><h2 data-i18n="start_heading" id="start-heading">Unity プロジェクトに追加する</h2><p data-i18n="install_intro">VRChat Creator Companion から追加する</p></div>
-        <a class="btn btn-primary" href="../install.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg?v=keyline-20261208#download"></use></svg><span data-i18n="nav_install">VCC に追加</span></a>
+        <div><h2 data-i18n="ado_start_heading" id="start-heading">公開の準備を進めています</h2><p data-i18n="ado_start_body">公開後はVCCから追加できる予定です。配布開始はニュースでお知らせします。</p></div>
+        <a class="btn btn-primary" href="../news.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg?v=keyline-20261208#news"></use></svg><span data-i18n="ado_start_button">ニュースを見る</span></a>
       </div>
     </section>
   </main>

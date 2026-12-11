@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="非対応衣装を Modular Avatar 対応の Prefab に調整する Unity Editor 拡張。">
+  <meta name="description" content="着せたい衣装が、自分のアバターに対応していなくても。衣装とアバターを指定するだけで、骨格と体型に合わせて自動で調整し、Modular Avatar対応の衣装Prefabとして保存するUnity拡張です。">
   <meta name="theme-color" content="#08080a">
   <title>Omni Fitter — SHIKI Avatar Tools</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SHIKI Avatar Tools">
   <meta property="og:title" content="Omni Fitter — SHIKI Avatar Tools">
-  <meta property="og:description" content="非対応衣装を Modular Avatar 対応の Prefab に調整する Unity Editor 拡張。">
+  <meta property="og:description" content="着せたい衣装が、自分のアバターに対応していなくても。衣装とアバターを指定するだけで、骨格と体型に合わせて自動で調整し、Modular Avatar対応の衣装Prefabとして保存するUnity拡張です。">
   <meta property="og:url" content="https://shikielectronics.github.io/shiki-avatar-tools-site/tools/omni-fitter.html">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:image" content="https://shikielectronics.github.io/shiki-avatar-tools-site/assets/images/social/omni-fitter.png">
@@ -24,7 +24,8 @@
   <script>try { const theme = localStorage.getItem('shiki-theme'); document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark'; if (localStorage.getItem('shiki-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch {}</script>
   <link rel="stylesheet" href="../assets/css/style.css?v=footer-brand-20261207">
   <link rel="stylesheet" href="../assets/css/pixel-engineering.css">
-  <script src="../assets/js/translations.js?v=dynamics-2" defer></script>
+  <link rel="stylesheet" href="../assets/css/avatar-comparison.css?v=engine-compatibility-20261207">
+  <script src="../assets/js/translations.js?v=product-copy-20261211" defer></script>
   <script src="../assets/js/script.js" defer></script>
   <script src="../assets/js/pixel-effects.js" defer></script>
 
@@ -81,20 +82,53 @@
       <div class="tool-hero-grid"><div>
         <div class="tool-meta"><img class="tool-glyph" src="../assets/svg/omni-fitter.svg" alt="" width="48" height="48"><span class="beta" data-i18n="beta">β版</span></div>
         <h1 id="page-title">Omni Fitter</h1>
-        <p class="lede" data-i18n="omni_fitter_lead">非対応の衣装を対象アバター向けに調整する Unity Editor 拡張です。</p>
+        <p class="tool-kind">Outfit Fitter</p>
+        <p class="lede" data-i18n="of_lead">着せたい衣装が、自分のアバターに対応していなくても。衣装とアバターを指定するだけで、骨格と体型に合わせて自動で調整し、Modular Avatar対応の衣装Prefabとして保存するUnity拡張です。</p>
         <div class="actions">
           <p class="product-availability" data-i18n="product_release_pending">配布準備中</p>
-          <a class="btn btn-secondary" href="../docs/omni-fitter.html"><span data-i18n="nav_docs">ドキュメント</span></a>
+          <a class="btn btn-secondary" href="../docs/omni-fitter.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/svg/icons.svg?v=keyline-20261208#book"></use></svg><span data-i18n="button_docs">使い方を見る</span></a>
         </div>
-      </div><dl class="tool-spec"><div><dt>Unity</dt><dd>2022.3</dd></div><div><dt>Modular Avatar</dt><dd>Prefab</dd></div></dl></div>
+      </div><dl class="tool-spec"><div><dt>Unity</dt><dd>2022.3</dd></div><div><dt>Output</dt><dd>Modular Avatar Prefab</dd></div><div><dt>Version</dt><dd>0.1.0-beta.12</dd></div></dl></div>
     </div></div>
+    <section class="wrap transmute-engine" aria-labelledby="of-engine-title">
+      <div class="transmute-engine-copy">
+        <p class="eyebrow" data-i18n="of_engine_eyebrow">OUTFIT FITTING</p>
+        <h2 id="of-engine-title" data-i18n="of_engine_title">用意するのは、衣装とアバターだけ。</h2>
+        <p class="lede" data-i18n="of_engine_body">ボタン一つで、骨の向きと体表へのフィット、複数ポーズでの貫通チェックまでを行います。元の衣装アセットは変更せず、別のPrefabとして保存します。</p>
+      </div>
+      <div class="transmute-engine-flow" role="img" data-i18n-label="of_engine_flow_label" aria-label="衣装とアバターをOmni Fitterで自動フィット・検査し、Modular Avatar衣装Prefabとして出力">
+        <span class="engine-flow-node"><small>INPUT</small><strong>Outfit + Avatar</strong></span>
+        <span class="engine-flow-arrow" aria-hidden="true">→</span>
+        <span class="engine-flow-node engine-core"><small>AUTO FIT + CHECK</small><strong>Omni Fitter</strong></span>
+        <span class="engine-flow-arrow" aria-hidden="true">→</span>
+        <span class="engine-flow-node"><small>OUTPUT</small><strong>MA Prefab</strong></span>
+      </div>
+    </section>
+    <section class="wrap section workflow transmute-highlights" aria-labelledby="of-features-title">
+      <div class="section-intro"><h2 id="of-features-title" data-i18n="of_features_title">体型の違いを埋めて、衣装の形は守る。</h2></div>
+      <ul class="steps">
+        <li><h3 data-i18n="of_bone_title">骨格と全体の大きさを合わせる</h3><p data-i18n="of_bone_body">Humanoidの骨を名前・よく使われる別名・親子関係から対応付け、腕や脚の向きと全体のスケールをそろえます。対応元アバターを指定すれば、より正確に合わせられます。</p></li>
+        <li><h3 data-i18n="of_surface_title">ゆとりとシルエットを保ったまま、体に沿わせる</h3><p data-i18n="of_surface_body">元の素体から衣装までの距離を対象の素体へ移し、周りの形を保つ方式（ARAP）で近づけます。腕・脚・胴体・頭を区別するので、別の部位へ吸い寄せられる崩れも起きにくくなります。</p></li>
+        <li><h3 data-i18n="of_accessory_title">帽子や髪飾りは、形を変えずに頭へ</h3><p data-i18n="of_accessory_body">変形させてはいけない帽子や髪飾りを見分け、頭の位置と大きさに合わせて配置し、Headに追従する設定まで行います。服と同じPrefabに入っていても個別に扱います。</p></li>
+        <li><h3 data-i18n="of_check_title">保存する前に、ポーズを変えて貫通をチェック</h3><p data-i18n="of_check_body">静止姿勢とアニメーションの複数の瞬間で、衣装が素体に埋もれていないかを調べます。基準を満たせば自動で保存し、満たさなければプレビューを残して調整できます。</p></li>
+      </ul>
+    </section>
     <section class="wrap section workflow" aria-labelledby="flow-title">
-      <div class="section-intro"><h2 id="flow-title" data-i18n="product_workflow">基本のワークフロー</h2></div>
+      <div class="section-intro"><h2 id="flow-title" data-i18n="of_workflow_title">指定して、ワンクリック。仕上がりを見て保存。</h2></div>
       <ol class="steps">
-        <li><h3 data-i18n="omni_fitter_feature_01">準備</h3><p data-i18n="omni_fitter_feature_01_description">着せたいアバターと衣装を用意します。</p></li>
-        <li><h3 data-i18n="omni_fitter_feature_02">解析</h3><p data-i18n="omni_fitter_feature_02_description">衣装を解析します。</p></li>
-        <li><h3 data-i18n="omni_fitter_feature_03">変換</h3><p data-i18n="omni_fitter_feature_03_description">Modular Avatar 対応衣装として保存します。</p></li>
+        <li><h3 data-i18n="of_step1_title">衣装とアバターを選ぶ</h3><p data-i18n="of_step1_body">着せたい衣装のPrefabと対象のアバターを指定します。衣装が元々対応しているアバターがあれば、一緒に指定するとより正確になります。</p></li>
+        <li><h3 data-i18n="of_step2_title">ワンクリックで自動フィット</h3><p data-i18n="of_step2_body">「自動フィット・検証・MA衣装を保存」を押すと、骨と体表へのフィット、形と複数ポーズの検査までを続けて行います。</p></li>
+        <li><h3 data-i18n="of_step3_title">プレビューで確かめて保存</h3><p data-i18n="of_step3_body">アバターの横に作られるプレビューで、部位ごとの隙間や補正の強さを調整して再生成できます。納得したらModular Avatar衣装Prefabとして保存し、アバター直下に置くだけです。</p></li>
       </ol>
+      <aside class="note">
+        <h3 data-i18n="detail_before">使う前に</h3>
+        <p data-i18n="of_before_body">Unity 2022.3とModular Avatarが必要です。対象はHumanoidアバターで、衣装メッシュはRead/Writeを有効にしてください。ベータ版のため、すべての衣装での完全な対応は保証していません。胸・腰・肩幅の大きな差やスカートの内側などは、プレビューとVRChatでのビルド確認を行ってください。</p>
+        <a class="inline-link" href="../docs/omni-fitter.html"><span data-i18n="button_docs">使い方を見る</span></a>
+      </aside>
+      <aside class="note">
+        <h3 data-i18n="of_distribution_title">開発状況と配布予定</h3>
+        <p data-i18n="of_distribution_body">現在のバージョンは 0.1.0-beta.12 で、一般配布は準備中です。今後は部位ごとのより細かな合わせ込み、貫通箇所のScene上での表示、手動補正用のブラシなどを予定しています。</p>
+      </aside>
     </section>
   </main>
   <footer class="site-footer">
@@ -105,6 +139,7 @@
           <div class="footer-group">
             <a href="../index.html#products"><span data-i18n="nav_tools">ツール</span></a>
             <a href="../tools/avatar-transmute.html"><span data-i18n="nav_avatar_transmute">Avatar Transmute</span></a>
+            <a href="../tools/avatar-dynamics-optimizer.html"><span data-i18n="nav_avatar_dynamics_optimizer">Avatar Dynamics Optimizer</span></a>
             <a href="../tools/omni-fitter.html"><span data-i18n="nav_omni_fitter">Omni Fitter</span></a>
           </div>
           <div class="footer-group">
